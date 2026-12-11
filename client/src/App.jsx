@@ -226,7 +226,7 @@ export default function App() {
     }
   };
 
-  // Listen for View As Impersonation events
+  // Listen for View As Impersonation events & Supabase Auth session lifecycle
   useEffect(() => {
     const handleImp = () => {
       const user = authService.getCurrentUser();
@@ -234,7 +234,13 @@ export default function App() {
       setImpersonationState(authService.isImpersonating());
     };
     window.addEventListener(IMPERSONATION_EVENT, handleImp);
-    return () => window.removeEventListener(IMPERSONATION_EVENT, handleImp);
+    const unsubAuth = authService.initAuthListener((user) => {
+      setCurrentUser(user);
+    });
+    return () => {
+      window.removeEventListener(IMPERSONATION_EVENT, handleImp);
+      if (typeof unsubAuth === 'function') unsubAuth();
+    };
   }, []);
 
   // Periodic and focus-triggered session revocation check

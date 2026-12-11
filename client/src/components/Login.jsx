@@ -182,20 +182,20 @@ export default function Login({ onLoginSuccess }) {
             {/* Form */}
             <form onSubmit={handleSubmit} method="POST" className="space-y-4">
               
-              {/* Email */}
+              {/* Email or Username */}
               <div>
                 <label htmlFor="email" className="block text-xs font-medium text-slate-200 mb-1.5 drop-shadow-sm">
-                  Email
+                  Email or Username
                 </label>
                 <input
                   id="email"
                   name="email"
-                  type="email"
+                  type="text"
                   autoComplete="username email"
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   required
-                  placeholder="name@asquared.ae"
+                  placeholder="name@asquared.ae or username"
                   className="w-full rounded-lg px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-[#b7a990] focus:ring-1 focus:ring-[#b7a990]/50 transition-all placeholder-slate-400 font-sans backdrop-blur-md"
                   style={{
                     background: 'rgba(4, 8, 16, 0.45)',

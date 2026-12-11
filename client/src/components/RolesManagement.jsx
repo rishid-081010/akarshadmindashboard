@@ -98,6 +98,7 @@ export default function RolesManagement({ currentUser }) {
   // Add User Modal State
   const [isAddOpen, setIsAddOpen] = useState(false);
   const [newEmail, setNewEmail] = useState('');
+  const [newUsername, setNewUsername] = useState('');
   const [newPassword, setNewPassword] = useState('');
   const [newRole, setNewRole] = useState('agent');
   const [newName, setNewName] = useState('');
@@ -199,12 +200,18 @@ export default function RolesManagement({ currentUser }) {
   };
 
   const handlePasswordUpdate = async (userId, updatedPassword) => {
-    if (!updatedPassword || !updatedPassword.trim()) return;
+    const cleanPwd = (updatedPassword || '').trim();
+    if (!cleanPwd) return;
+    if (cleanPwd.length < 6) {
+      setError('Password must be at least 6 characters.');
+      setTimeout(() => setError(null), 3500);
+      return;
+    }
     setUpdatingId(userId);
-    const res = await authService.updateUser(userId, { password: updatedPassword.trim() });
+    setError(null);
+    const res = await authService.updateUser(userId, { password: cleanPwd });
     if (res.success) {
-      setUsers(prev => prev.map(u => u.id === userId ? { ...u, password: updatedPassword.trim() } : u));
-      setSuccessMsg('Password updated successfully.');
+      setSuccessMsg('Password updated in Supabase Auth successfully.');
       setTimeout(() => setSuccessMsg(null), 3000);
     } else {
       setError(res.error || 'Failed to update password.');
@@ -230,19 +237,24 @@ export default function RolesManagement({ currentUser }) {
     e.preventDefault();
     setAddError(null);
     if (!newEmail.trim() || !newPassword.trim()) {
-      setAddError('Please provide both Email and Password.');
+      setAddError('Please provide both Email/Username and Password.');
+      return;
+    }
+    if (newPassword.trim().length < 6) {
+      setAddError('Password must be at least 6 characters.');
       return;
     }
 
     setAddLoading(true);
-    const res = await authService.register(newEmail, newPassword, newName, newRole);
+    const res = await authService.register(newEmail, newPassword, newName, newRole, newUsername || null);
     if (res.success) {
       setIsAddOpen(false);
       setNewEmail('');
+      setNewUsername('');
       setNewPassword('');
       setNewName('');
       setNewRole('agent');
-      setSuccessMsg(`Account created and linked to Supabase.`);
+      setSuccessMsg(`Account created and linked to Supabase Auth.`);
       setTimeout(() => setSuccessMsg(null), 3500);
       fetchUsers();
     } else {
@@ -970,6 +982,11 @@ export default function RolesManagement({ currentUser }) {
                             <div className="font-sans tabular-nums text-white font-medium select-all">
                               {u.email}
                             </div>
+                            {u.username && (
+                              <div className="text-[11px] text-[#b7a990] font-mono mt-0.5 select-all">
+                                @{u.username}
+                              </div>
+                            )}
                           </td>
 
                           {/* Password */}
@@ -980,6 +997,7 @@ export default function RolesManagement({ currentUser }) {
                                   type="text"
                                   value={editPasswordVal}
                                   onChange={(e) => setEditPasswordVal(e.target.value)}
+                                  placeholder="New pass (6+)"
                                   className="bg-[#051833] border border-blue-500 rounded px-2 py-1 text-white font-sans tabular-nums text-xs w-32 focus:outline-none"
                                   autoFocus
                                 />
@@ -1003,24 +1021,17 @@ export default function RolesManagement({ currentUser }) {
                               </div>
                             ) : (
                               <div className="flex items-center gap-2">
-                                <span className="font-sans tabular-nums text-slate-300 bg-black/30 px-2 py-0.5 rounded border border-white/5">
-                                  {isVisible ? u.password : '••••••••••••'}
+                                <span className="font-sans tabular-nums text-slate-300 bg-black/30 px-2 py-0.5 rounded border border-white/5" title="Hashed by Supabase Auth">
+                                  ••••••••••••
                                 </span>
-                                <button
-                                  onClick={() => togglePasswordVisibility(u.id)}
-                                  className="text-slate-400 hover:text-white transition-colors cursor-pointer"
-                                  title={isVisible ? "Hide Password" : "Show Password (auto-hides in 10s)"}
-                                >
-                                  {isVisible ? <EyeOff className="w-3.5 h-3.5" /> : <Eye className="w-3.5 h-3.5" />}
-                                </button>
                                 {isSuperAdmin && (
                                   <button
                                     onClick={() => {
                                       setEditingPasswordId(u.id);
-                                      setEditPasswordVal(u.password || '');
+                                      setEditPasswordVal('');
                                     }}
                                     className="text-slate-400 hover:text-blue-400 transition-colors ml-1 cursor-pointer"
-                                    title="Edit Password"
+                                    title="Set New Password"
                                   >
                                     <Edit2 className="w-3 h-3" />
                                   </button>
@@ -1139,24 +1150,36 @@ export default function RolesManagement({ currentUser }) {
 
             <form onSubmit={handleCreateUser} className="space-y-4 text-xs">
               <div>
-                <label className="block text-slate-300 font-medium mb-1">Email Address</label>
+                <label className="block text-slate-300 font-medium mb-1">Email or Username</label>
                 <input
-                  type="email"
+                  type="text"
                   value={newEmail}
                   onChange={(e) => setNewEmail(e.target.value)}
-                  placeholder="name@asquared.ae"
+                  placeholder="name@asquared.ae or username"
                   required
                   className="ds-input"
                 />
               </div>
 
               <div>
-                <label className="block text-slate-300 font-medium mb-1">Password</label>
+                <label className="block text-slate-300 font-medium mb-1">Short Username (Optional)</label>
+                <input
+                  type="text"
+                  value={newUsername}
+                  onChange={(e) => setNewUsername(e.target.value)}
+                  placeholder="e.g. melanie (for quick sign-in)"
+                  className="ds-input"
+                />
+              </div>
+
+              <div>
+                <label className="block text-slate-300 font-medium mb-1">Password (min 6 characters)</label>
                 <input
                   type="text"
                   value={newPassword}
                   onChange={(e) => setNewPassword(e.target.value)}
-                  placeholder="Secure password"
+                  placeholder="Minimum 6 characters"
+                  minLength={6}
                   required
                   className="ds-input font-sans tabular-nums"
                 />

@@ -1,6 +1,18 @@
-export const SUPABASE_BASE_URL = 'https://qgxgtavkovqklijfpnfl.supabase.co/rest/v1';
-export const SUPABASE_STORAGE_URL = 'https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1';
+import { createClient } from '@supabase/supabase-js';
+
+export const SUPABASE_URL = 'https://qgxgtavkovqklijfpnfl.supabase.co';
+export const SUPABASE_BASE_URL = `${SUPABASE_URL}/rest/v1`;
+export const SUPABASE_STORAGE_URL = `${SUPABASE_URL}/storage/v1`;
+export const SUPABASE_FUNCTIONS_URL = `${SUPABASE_URL}/functions/v1`;
 export const SUPABASE_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InFneGd0YXZrb3Zxa2xpamZwbmZsIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzgwNjA1MzksImV4cCI6MjA5MzYzNjUzOX0.hbxMBy0qm8Q3WVQTE8218JhtGtdNm7a9rYCUisTRb08';
+
+export const supabase = createClient(SUPABASE_URL, SUPABASE_KEY, {
+  auth: {
+    persistSession: true,
+    autoRefreshToken: true,
+    detectSessionInUrl: true,
+  },
+});
 
 const defaultHeaders = {
   apikey: SUPABASE_KEY,
