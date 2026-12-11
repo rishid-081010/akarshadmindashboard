@@ -25,7 +25,6 @@ export default function LeadIngestionStudio({ initialOpenLibrary = false }) {
   const [activeTab, setActiveTab] = useState('clean');
   const [viewMode, setViewMode] = useState('all_columns'); // default to 'all_columns' for full transparency
   const [loading, setLoading] = useState(false);
-  const [sampleLoading, setSampleLoading] = useState(false);
   const [pushLoading, setPushLoading] = useState(false);
   const [downloadLoading, setDownloadLoading] = useState(false);
   const [error, setError] = useState(null);
@@ -487,26 +486,6 @@ export default function LeadIngestionStudio({ initialOpenLibrary = false }) {
     setLoading(false);
   };
 
-  const handleLoadSample = async () => {
-    setSampleLoading(true);
-    setError(null);
-    try {
-      const ts = Date.now().toString().slice(-4);
-      const sampleCSV = `property_number,Owner Name,Phone 1,Project,Master Location,beds,Actual Size,Transaction Amount
-JI24M${ts},AHMED NAEEM MUHAMMAD NAEEM,971|50-${ts}12,Entertainment Foyer,Jumeirah Islands,4,5285.02,15300000
-JI27O${ts},AHMED DARWISH ALKETBI,971|50-${ts}34,Entertainment Foyer,Jumeirah Islands,4,5340.00,16500000
-JI08EB${ts},SAMINA SADAF,0097150${ts}56,Entertainment Foyer,Jumeirah Islands,5,6100.50,18200000
-JI2BTH${ts},AMIR REZA GANJI,971|50-${ts}78,Entertainment Foyer,Jumeirah Islands,4,5285.02,15100000`;
-      const blob = new Blob([sampleCSV], { type: 'text/csv' });
-      const sampleFile = new File([blob], 'Jumeirah_Islands_Sample.csv', { type: 'text/csv' });
-      await handleFileUpload(sampleFile);
-    } catch (err) {
-      setError('Failed to load sample dataset');
-    } finally {
-      setSampleLoading(false);
-    }
-  };
-
   // ─── Export Cleaned Dataset (Preserves Exact Original Client Columns & In-Place Sanitization) ───
   const handleDownloadCleanCsv = (formatOverride = null) => {
     if (!previewData) return;
@@ -675,15 +654,6 @@ JI2BTH${ts},AMIR REZA GANJI,971|50-${ts}78,Entertainment Foyer,Jumeirah Islands,
             Data Cleaning &amp; Lead Import
           </h1>
         </div>
-
-        <button
-          onClick={handleLoadSample}
-          disabled={sampleLoading}
-          className="ds-btn-secondary self-start sm:self-auto"
-        >
-          <Sparkles className="w-3.5 h-3.5 text-blue-400" />
-          <span>{sampleLoading ? 'Loading...' : 'Load Jumeirah Islands Sample'}</span>
-        </button>
       </div>
 
       {/* Error Alert */}

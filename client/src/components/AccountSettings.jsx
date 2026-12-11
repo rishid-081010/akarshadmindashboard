@@ -1,12 +1,75 @@
 import React, { useState } from 'react';
-import { User, Shield, CheckCircle2, Database, Key, Bell, Globe, Phone, Server, Save, Users, LogOut, ExternalLink } from 'lucide-react';
+import { CheckCircle2, Key, Server, LogOut, ExternalLink } from 'lucide-react';
 import { authService } from '../utils/authService';
 
-export default function AccountSettings({ currentUser, onLogout, onUpdateUser }) {
-  const [saved, setSaved] = useState(false);
-  const [notifyEmail, setNotifyEmail] = useState('admin@asquared.ae');
-  const [autoSync, setAutoSync] = useState(true);
+const CLIENT_PIPELINE_TOOLS = [
+  {
+    id: 'bitrix24',
+    badge: 'CRM',
+    badgeClass: 'bg-blue-500/20 text-blue-400',
+    name: 'Bitrix24 CRM Pipeline',
+    subtitle: 'https://crm.asquared.ae',
+    url: 'https://crm.asquared.ae',
+  },
+  {
+    id: 'supabase',
+    badge: 'DB',
+    badgeClass: 'bg-emerald-500/20 text-emerald-400',
+    name: 'Supabase (PostgreSQL & Storage)',
+    subtitle: 'Cloud Database, Auth & Edge Functions',
+    url: 'https://supabase.com/dashboard/project/qgxgtavkovqklijfpnfl',
+  },
+  {
+    id: 'n8n',
+    badge: 'n8n',
+    badgeClass: 'bg-orange-500/20 text-orange-400',
+    name: 'n8n Automation Engine',
+    subtitle: 'https://n8n.asquared.ae',
+    url: 'https://n8n.asquared.ae',
+  },
+  {
+    id: 'vapi',
+    badge: 'AI',
+    badgeClass: 'bg-purple-500/20 text-purple-400',
+    name: 'Vapi Voice Agent Cluster',
+    subtitle: 'Production Outbound Telephony Engine',
+    url: 'https://dashboard.vapi.ai',
+  },
+  {
+    id: 'openai',
+    badge: 'GPT',
+    badgeClass: 'bg-teal-500/20 text-teal-400',
+    name: 'OpenAI Platform',
+    subtitle: 'Listing Copy, QA & Document Intelligence',
+    url: 'https://platform.openai.com',
+  },
+  {
+    id: 'whatsapp',
+    badge: 'WA',
+    badgeClass: 'bg-green-500/20 text-green-400',
+    name: 'WhatsApp Business Cloud API',
+    subtitle: 'Meta Business Suite & Automated Outreach',
+    url: 'https://business.facebook.com',
+  },
+  {
+    id: 'hostinger',
+    badge: 'WEB',
+    badgeClass: 'bg-indigo-500/20 text-indigo-400',
+    name: 'Hostinger Cloud Hosting',
+    subtitle: 'Frontend Hosting & Domain Management',
+    url: 'https://hpanel.hostinger.com',
+  },
+  {
+    id: 'transactional',
+    badge: 'DLD',
+    badgeClass: 'bg-amber-500/20 text-amber-400',
+    name: 'Transactional Dashboard',
+    subtitle: 'https://transactionaldashboard.asquared.ae',
+    url: 'https://transactionaldashboard.asquared.ae',
+  },
+];
 
+export default function AccountSettings({ currentUser, onLogout, onUpdateUser }) {
   // Change Password State
   const [isChangingPassword, setIsChangingPassword] = useState(false);
   const [newPassword, setNewPassword] = useState('');
@@ -14,11 +77,6 @@ export default function AccountSettings({ currentUser, onLogout, onUpdateUser })
   const [passwordLoading, setPasswordLoading] = useState(false);
   const [passwordMsg, setPasswordMsg] = useState(null);
   const [passwordError, setPasswordError] = useState(null);
-
-  const handleSave = () => {
-    setSaved(true);
-    setTimeout(() => setSaved(false), 3000);
-  };
 
   const handleSignOut = () => {
     if (onLogout) {
@@ -100,12 +158,6 @@ export default function AccountSettings({ currentUser, onLogout, onUpdateUser })
             Account &amp; Settings
           </h1>
         </div>
-        <button
-          onClick={handleSave}
-          className="ds-btn-primary"
-        >
-          {saved ? <><CheckCircle2 className="w-4 h-4 text-emerald-300" /> Saved Successfully</> : <><Save className="w-4 h-4" /> Save Settings</>}
-        </button>
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 pb-8">
@@ -250,82 +302,34 @@ export default function AccountSettings({ currentUser, onLogout, onUpdateUser })
             </h3>
 
             <div className="space-y-3">
-              {/* Bitrix24 */}
-              <div className="flex items-center justify-between p-4 ds-subcard">
-                <div className="flex items-center gap-3">
-                  <div className="w-10 h-10 rounded-xl bg-blue-500/20 text-blue-400 flex items-center justify-center font-bold text-xs">CRM</div>
-                  <div>
-                    <h4 className="text-sm font-semibold text-white">Bitrix24 CRM Pipeline</h4>
-                    <p className="text-xs text-slate-400 font-sans tabular-nums">https://crm.asquared.ae</p>
+              {CLIENT_PIPELINE_TOOLS.map((tool) => (
+                <div key={tool.id} className="flex items-center justify-between gap-3 p-4 ds-subcard">
+                  <div className="flex items-center gap-3 min-w-0">
+                    <div className={`w-10 h-10 rounded-xl flex items-center justify-center font-bold text-xs shrink-0 ${tool.badgeClass}`}>
+                      {tool.badge}
+                    </div>
+                    <div className="min-w-0">
+                      <h4 className="text-sm font-semibold text-white truncate">{tool.name}</h4>
+                      <p className="text-xs text-slate-400 font-sans tabular-nums truncate">{tool.subtitle}</p>
+                    </div>
+                  </div>
+                  <div className="flex items-center gap-2.5 shrink-0">
+                    <span className="px-2.5 py-0.5 rounded-full bg-emerald-500/10 border border-emerald-500/25 text-emerald-400 text-[11px] font-medium flex items-center gap-1.5">
+                      <span className="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> Active
+                    </span>
+                    <a
+                      href={tool.url}
+                      target="_blank"
+                      rel="noreferrer"
+                      title={`Open ${tool.name}`}
+                      className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white/[0.05] hover:bg-white/[0.12] border border-white/10 hover:border-[#b7a990]/40 text-xs font-semibold text-[#e2e0cc] hover:text-white transition-all"
+                    >
+                      <span>Open</span>
+                      <ExternalLink className="w-3.5 h-3.5 text-[#b7a990]" />
+                    </a>
                   </div>
                 </div>
-                <span className="px-2.5 py-0.5 rounded-full bg-emerald-500/10 border border-emerald-500/25 text-emerald-400 text-[11px] font-medium flex items-center gap-1.5">
-                  <span className="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> Active
-                </span>
-              </div>
-
-              {/* Supabase */}
-              <div className="flex items-center justify-between p-4 ds-subcard">
-                <div className="flex items-center gap-3">
-                  <div className="w-10 h-10 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center font-bold text-xs">DB</div>
-                  <div>
-                    <h4 className="text-sm font-semibold text-white">Primary PostgreSQL Database</h4>
-                    <p className="text-xs text-slate-400 font-sans tabular-nums">Cloud Database Cluster</p>
-                  </div>
-                </div>
-                <span className="px-2.5 py-0.5 rounded-full bg-emerald-500/10 border border-emerald-500/25 text-emerald-400 text-[11px] font-medium flex items-center gap-1.5">
-                  <span className="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> Active
-                </span>
-              </div>
-
-              {/* Vapi.ai */}
-              <div className="flex items-center justify-between p-4 ds-subcard">
-                <div className="flex items-center gap-3">
-                  <div className="w-10 h-10 rounded-xl bg-purple-500/20 text-purple-400 flex items-center justify-center font-bold text-xs">AI</div>
-                  <div>
-                    <h4 className="text-sm font-semibold text-white">Vapi Voice Agent Outbound API</h4>
-                    <p className="text-xs text-slate-400 font-sans tabular-nums">Production Telephony Engine</p>
-                  </div>
-                </div>
-                <span className="px-2.5 py-0.5 rounded-full bg-emerald-500/10 border border-emerald-500/25 text-emerald-400 text-[11px] font-medium flex items-center gap-1.5">
-                  <span className="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> Active
-                </span>
-              </div>
-            </div>
-          </div>
-
-          {/* Preferences Card */}
-          <div className="ds-card p-6">
-            <h3 className="text-base font-bold text-white mb-4 flex items-center gap-2">
-              <Bell className="w-4 h-4 text-purple-400" /> Notifications &amp; System Preferences
-            </h3>
-
-            <div className="space-y-4 text-xs">
-              <div className="flex items-center justify-between p-3.5 ds-subcard">
-                <div>
-                  <span className="font-semibold text-white block">Auto-Sync Leads to Bitrix24</span>
-                  <span className="text-slate-400 block mt-0.5">Automatically register new verified owner records in the Bitrix lead queue</span>
-                </div>
-                <input 
-                  type="checkbox" 
-                  checked={autoSync} 
-                  onChange={(e) => setAutoSync(e.target.checked)}
-                  className="w-4 h-4 accent-blue-500 cursor-pointer"
-                />
-              </div>
-
-              <div className="flex items-center justify-between p-3.5 rounded-xl bg-[#06111e] border border-[#1b2b3d]">
-                <div>
-                  <span className="font-semibold text-white block">Notification Dispatch Email</span>
-                  <span className="text-slate-400 block mt-0.5">Receives summaries of lead imports and calling performance</span>
-                </div>
-                <input 
-                  type="email" 
-                  value={notifyEmail} 
-                  onChange={(e) => setNotifyEmail(e.target.value)}
-                  className="bg-[#06111e] border border-[#1b2b3d] rounded-lg px-3 py-1.5 text-white font-sans tabular-nums text-xs focus:outline-none focus:border-[#385175]"
-                />
-              </div>
+              ))}
             </div>
           </div>
         </div>
