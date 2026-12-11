@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useMemo, useCallback, useRef } from 'react';
 import { RefreshCw, Eye } from 'lucide-react';
+import { supabase } from '../utils/supabaseClient';
 import {
   fetchVoiceOverview,
   fetchImmediateActivities,
@@ -399,6 +400,35 @@ export default function OverviewDashboard({
       if (typeof unsubscribe === 'function') unsubscribe();
     };
   }, [permMap.voice, role, selectedDate, applyVoiceStats]);
+
+  // Real-time subscription for Listing Studio (real_estate_listings)
+  useEffect(() => {
+    if (!permMap.listing) return undefined;
+
+    const syncListings = () => {
+      fetchListingsSnapshot(currentUser, null, true)
+        .then((res) => {
+          if (res) setListings(res);
+        })
+        .catch(() => {});
+    };
+
+    const channel = supabase
+      .channel('overview-listings-realtime')
+      .on(
+        'postgres_changes',
+        { event: '*', schema: 'public', table: 'real_estate_listings' },
+        syncListings
+      )
+      .subscribe();
+
+    window.addEventListener('focus', syncListings);
+
+    return () => {
+      window.removeEventListener('focus', syncListings);
+      supabase.removeChannel(channel);
+    };
+  }, [permMap.listing, currentUser]);
 
   const handleRefresh = async () => {
     setRefreshing(true);

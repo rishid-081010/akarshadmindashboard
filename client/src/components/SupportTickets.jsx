@@ -38,9 +38,17 @@ function isPdfAttachment(url = '') {
   return /\.pdf(\?|#|$)/i.test(String(url));
 }
 
+function isVideoAttachment(url = '') {
+  return /\.(mp4|webm|mov|m4v|avi)(\?|#|$)/i.test(String(url));
+}
+
+function isDocAttachment(url = '') {
+  return /\.(doc|docx|xls|xlsx|csv|txt)(\?|#|$)/i.test(String(url));
+}
+
 function AttachmentGalleryItem({ url, label, onOpenImage, compact = false }) {
-  if (isPdfAttachment(url)) {
-    const rawName = String(url).split('/').pop()?.split('?')[0] || 'document.pdf';
+  if (isPdfAttachment(url) || isDocAttachment(url)) {
+    const rawName = String(url).split('/').pop()?.split('?')[0] || 'document';
     let fileName = rawName;
     try {
       fileName = decodeURIComponent(rawName).replace(/^\d+_/, '');
@@ -63,6 +71,19 @@ function AttachmentGalleryItem({ url, label, onOpenImage, compact = false }) {
           {fileName || label}
         </span>
       </a>
+    );
+  }
+
+  if (isVideoAttachment(url)) {
+    return (
+      <div className={`ds-subcard overflow-hidden ${compact ? 'p-1 w-32' : 'p-1.5'}`}>
+        <video
+          src={url}
+          controls
+          preload="metadata"
+          className={`${compact ? 'h-16 w-full' : 'w-full h-24'} object-cover rounded-lg bg-black`}
+        />
+      </div>
     );
   }
 

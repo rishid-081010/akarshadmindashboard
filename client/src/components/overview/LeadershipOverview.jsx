@@ -78,20 +78,20 @@ export default function LeadershipOverview({
     }
 
     if (can('listing')) {
-      const activeListings = Number(bitrixListings?.activeCount || 0);
-      const published = Number(bitrixListings?.publishedCount || 0);
-      const pipeline = Number(bitrixListings?.pipelineCount || 0);
+      const totalListings = Number(listings?.totalCount || 0);
+      const published = Number(listings?.completedCount || 0);
+      const pipeline = Number(listings?.pipelineCount ?? Math.max(0, totalListings - published));
 
       kpiCards.push({
         key: 'superadmin-live-listings',
         label: 'Live Listings',
-        value: activeListings.toLocaleString(),
+        value: totalListings.toLocaleString(),
         metrics: [
           { label: 'Published', value: published.toLocaleString(), tone: 'emerald' },
           { label: 'Pipeline', value: pipeline.toLocaleString(), tone: 'gold' },
         ],
-        loading: loadingBitrixListings,
-        href: BITRIX_PROPERTY_LISTINGS_URL,
+        loading: loadingListings,
+        onClick: () => onNavigate && onNavigate('listing'),
       });
     }
 
@@ -178,13 +178,16 @@ export default function LeadershipOverview({
     }
 
     if (can('listing')) {
+      const totalListings = Number(listings?.totalCount || 0);
+      const completed = Number(listings?.completedCount || 0);
+      const pipeline = Number(listings?.pipelineCount ?? Math.max(0, totalListings - completed));
       kpiCards.push({
         key: 'listing',
         label: 'Listings Studio',
-        value: Number(listings?.totalCount || 0).toLocaleString(),
+        value: totalListings.toLocaleString(),
         metrics: [
-          { label: 'Active', value: Number(listings?.activeCount || 0).toLocaleString(), tone: 'emerald' },
-          { label: 'Done', value: Number(listings?.completedCount || 0).toLocaleString(), tone: 'default' },
+          { label: 'Published', value: completed.toLocaleString(), tone: 'emerald' },
+          { label: 'Pipeline', value: pipeline.toLocaleString(), tone: 'gold' },
         ],
         loading: loadingListings,
         onClick: () => onNavigate && onNavigate('listing'),
