@@ -1,8 +1,8 @@
 import React, { useState, useEffect } from 'react';
-import { ExternalLink, LogOut, LifeBuoy } from 'lucide-react';
+import { ExternalLink, LogOut } from 'lucide-react';
 import { featureAccessService, FEATURE_ACCESS_EVENT } from '../utils/featureAccessService';
 
-export default function Sidebar({ activeTab, setActiveTab, currentUser, onLogout, onOpenRaiseTicket, unreadTicketCount = 0 }) {
+export default function Sidebar({ activeTab, setActiveTab, currentUser, onLogout, unreadTicketCount = 0 }) {
   const isListingActive = activeTab === 'listing' || activeTab === 'dashboard' || activeTab === 'new' || activeTab === 'detail' || activeTab.startsWith('detail');
   const isLeadsActive = activeTab === 'leads' || activeTab === 'sources';
 
@@ -276,21 +276,6 @@ export default function Sidebar({ activeTab, setActiveTab, currentUser, onLogout
           </div>
         )}
       </nav>
-
-      {/* Quick Raise a Ticket Button */}
-      {currentUser && onOpenRaiseTicket && (
-        <div className="pt-2 pb-2 shrink-0 px-0.5">
-          <button
-            type="button"
-            onClick={onOpenRaiseTicket}
-            title="Report a bug, data issue, or suggestion from this page"
-            className="w-full flex items-center gap-2.5 px-3 py-2 rounded-xl text-[13px] font-medium tracking-wide bg-white/[0.03] hover:bg-white/[0.08] text-[#e2e0cc] border border-white/10 hover:border-[#b7a990]/40 transition-all cursor-pointer"
-          >
-            <LifeBuoy className="w-4 h-4 text-[#b7a990] shrink-0" />
-            <span className="truncate">Raise a Ticket</span>
-          </button>
-        </div>
-      )}
 
       {/* User Session & Logout Footer */}
       {currentUser && (

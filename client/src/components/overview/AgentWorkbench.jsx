@@ -7,7 +7,6 @@ import {
   SupportQueueCard,
   ListingsPulseCard,
   QuickAccessStrip,
-  VoiceImmediateActionCard,
   VoiceFleetCard,
   WorkflowsOverviewCard,
 } from './OverviewShared';
@@ -25,18 +24,15 @@ export default function AgentWorkbench({
   tickets,
   pipeline,
   voiceData,
-  immediateActivities,
   n8nData,
   loadingPortfolio,
   loadingListings,
   loadingTickets,
   loadingPipeline,
-  loadingActivities,
   loadingN8n,
   showAllWorkflows,
   setShowAllWorkflows,
   formatTimeAgo,
-  onCompleteLead,
   onNavigate,
   onSelectListing,
   onOpenRaiseTicket,
@@ -383,15 +379,7 @@ export default function AgentWorkbench({
 
       {/* Optional Dynamic Elevation: Only renders if SuperAdmin grants Voice or Workflows to Agent */}
       {can('voice') && (
-        <>
-          <VoiceImmediateActionCard
-            activities={immediateActivities}
-            loading={loadingActivities}
-            onNavigate={onNavigate}
-            onCompleteLead={onCompleteLead}
-          />
-          <VoiceFleetCard agents={voiceData?.agents || []} onNavigate={onNavigate} />
-        </>
+        <VoiceFleetCard agents={voiceData?.agents || []} onNavigate={onNavigate} />
       )}
 
       {can('workflows') && (

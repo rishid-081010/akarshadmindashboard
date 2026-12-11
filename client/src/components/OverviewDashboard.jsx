@@ -1,9 +1,7 @@
 import React, { useState, useEffect, useMemo, useCallback, useRef } from 'react';
-import { RefreshCw, Eye } from 'lucide-react';
+import { RefreshCw, Eye, LifeBuoy } from 'lucide-react';
 import {
   fetchVoiceOverview,
-  fetchImmediateActivities,
-  markLeadAsCompleted,
   AGENTS_CONFIG,
   AGENT_IDS,
   subscribeToVoiceTelemetry,
@@ -140,8 +138,6 @@ export default function OverviewDashboard({
     totalItems: 0,
   });
   const [loadingBitrixListings, setLoadingBitrixListings] = useState(false);
-  const [immediateActivities, setImmediateActivities] = useState([]);
-  const [loadingActivities, setLoadingActivities] = useState(false);
 
   const [n8nData, setN8nData] = useState({
     summary: { activeWorkflows: 0, totalExecutionsToday: 0, healthyWorkflows: 0, errorWorkflows: 0 },
@@ -253,16 +249,10 @@ export default function OverviewDashboard({
       }
 
       if (shouldFetchVoice) {
-        setLoadingActivities(true);
         tasks.push(
           fetchVoiceOverview({ timeFilter: 'Daily', selectedDate }).then((res) => {
             if (isCurrent() && res) applyVoiceStats(res);
-          }),
-          fetchImmediateActivities()
-            .then((acts) => {
-              if (isCurrent() && Array.isArray(acts)) setImmediateActivities(acts);
-            })
-            .finally(() => isCurrent() && setLoadingActivities(false))
+          })
         );
         if (role === 'superadmin') {
           setLoadingVoiceSummary(true);
@@ -277,7 +267,6 @@ export default function OverviewDashboard({
           setLoadingVoiceSummary(false);
         }
       } else {
-        setLoadingActivities(false);
         setLoadingVoiceSummary(false);
       }
 
@@ -387,12 +376,6 @@ export default function OverviewDashboard({
           })
           .catch(() => {});
       }
-
-      fetchImmediateActivities()
-        .then((acts) => {
-          if (Array.isArray(acts)) setImmediateActivities(acts);
-        })
-        .catch(() => {});
     });
 
     return () => {
@@ -406,19 +389,6 @@ export default function OverviewDashboard({
       await loadPermittedTelemetry(true);
     } finally {
       setTimeout(() => setRefreshing(false), 350);
-    }
-  };
-
-  const handleCompleteLead = async (leadId, phone, e) => {
-    if (e) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
-    setImmediateActivities((prev) => prev.filter((act) => act.id !== leadId));
-    try {
-      await markLeadAsCompleted(leadId, phone);
-    } catch (err) {
-      console.warn('Failed to mark lead as completed:', err);
     }
   };
 
@@ -442,15 +412,29 @@ export default function OverviewDashboard({
           )}
         </div>
 
-        <button
-          type="button"
-          onClick={handleRefresh}
-          disabled={refreshing}
-          className="ds-btn-secondary self-start sm:self-auto"
-        >
-          <RefreshCw className={`w-3.5 h-3.5 text-[#b7a990] ${refreshing ? 'animate-spin' : ''}`} />
-          <span>{refreshing ? 'Syncing...' : 'Refresh'}</span>
-        </button>
+        <div className="flex items-center gap-2.5 self-start sm:self-auto">
+          {currentUser && onOpenRaiseTicket && (
+            <button
+              type="button"
+              onClick={onOpenRaiseTicket}
+              title="Report a bug, data issue, or suggestion from this page"
+              className="ds-btn-secondary text-[#e2e0cc] hover:border-[#b7a990]/40"
+            >
+              <LifeBuoy className="w-4 h-4 text-[#b7a990] shrink-0" />
+              <span>Raise a Ticket</span>
+            </button>
+          )}
+
+          <button
+            type="button"
+            onClick={handleRefresh}
+            disabled={refreshing}
+            className="ds-btn-secondary"
+          >
+            <RefreshCw className={`w-3.5 h-3.5 text-[#b7a990] ${refreshing ? 'animate-spin' : ''}`} />
+            <span>{refreshing ? 'Syncing...' : 'Refresh'}</span>
+          </button>
+        </div>
       </div>
 
       {/* ─── ROLE-TAILORED BODY ────────────────────────────────────────────── */}
@@ -463,18 +447,15 @@ export default function OverviewDashboard({
           tickets={tickets}
           pipeline={pipeline}
           voiceData={voiceData}
-          immediateActivities={immediateActivities}
           n8nData={n8nData}
           loadingPortfolio={loadingPortfolio}
           loadingListings={loadingListings}
           loadingTickets={loadingTickets}
           loadingPipeline={loadingPipeline}
-          loadingActivities={loadingActivities}
           loadingN8n={loadingN8n}
           showAllWorkflows={showAllWorkflows}
           setShowAllWorkflows={setShowAllWorkflows}
           formatTimeAgo={formatTimeAgo}
-          onCompleteLead={handleCompleteLead}
           onNavigate={safeNavigate}
           onSelectListing={onSelectListing}
           onOpenRaiseTicket={onOpenRaiseTicket}
@@ -492,18 +473,15 @@ export default function OverviewDashboard({
           loadingVoiceSummary={loadingVoiceSummary}
           bitrixListings={bitrixListings}
           loadingBitrixListings={loadingBitrixListings}
-          immediateActivities={immediateActivities}
           n8nData={n8nData}
           loadingPortfolio={loadingPortfolio}
           loadingListings={loadingListings}
           loadingTickets={loadingTickets}
           loadingTeam={loadingTeam}
-          loadingActivities={loadingActivities}
           loadingN8n={loadingN8n}
           showAllWorkflows={showAllWorkflows}
           setShowAllWorkflows={setShowAllWorkflows}
           formatTimeAgo={formatTimeAgo}
-          onCompleteLead={handleCompleteLead}
           onNavigate={safeNavigate}
           onSelectListing={onSelectListing}
           onOpenRaiseTicket={onOpenRaiseTicket}

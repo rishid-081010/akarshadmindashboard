@@ -9,7 +9,6 @@ import {
   SupportQueueCard,
   ListingsPulseCard,
   QuickAccessStrip,
-  VoiceImmediateActionCard,
   VoiceFleetCard,
   WorkflowsOverviewCard,
 } from './OverviewShared';
@@ -39,18 +38,15 @@ export default function LeadershipOverview({
   loadingVoiceSummary,
   bitrixListings,
   loadingBitrixListings,
-  immediateActivities,
   n8nData,
   loadingPortfolio,
   loadingListings,
   loadingTickets,
   loadingTeam,
-  loadingActivities,
   loadingN8n,
   showAllWorkflows,
   setShowAllWorkflows,
   formatTimeAgo,
-  onCompleteLead,
   onNavigate,
   onSelectListing,
   onOpenRaiseTicket,
@@ -223,8 +219,8 @@ export default function LeadershipOverview({
   }
 
   const showGovernanceCard = isSuperAdmin || can('roles');
-  const hasLeftColumn = can('voice') || can('listing');
-  const hasRightColumn = can('tickets') || showGovernanceCard || (can('voice') && can('listing'));
+  const hasLeftColumn = can('listing');
+  const hasRightColumn = can('tickets') || showGovernanceCard;
 
   return (
     <div className="flex flex-col gap-6">
@@ -254,25 +250,15 @@ export default function LeadershipOverview({
       {/* Priority Command / Operations Split */}
       {(hasLeftColumn || hasRightColumn) && (
         <div className="grid grid-cols-1 xl:grid-cols-12 gap-6 items-start">
-          {/* Left: Voice Immediate Action (if Voice enabled), otherwise Listings Pulse */}
+          {/* Left: Listings Pulse */}
           {hasLeftColumn && (
             <div className={hasRightColumn ? 'xl:col-span-7' : 'xl:col-span-12'}>
-              {can('voice') ? (
-                <VoiceImmediateActionCard
-                  activities={immediateActivities}
-                  loading={loadingActivities}
-                  onNavigate={onNavigate}
-                  onCompleteLead={onCompleteLead}
-                  compactGrid={hasRightColumn}
-                />
-              ) : (
-                <ListingsPulseCard
-                  listingsState={listings}
-                  loading={loadingListings}
-                  onNavigate={onNavigate}
-                  onSelectListing={onSelectListing}
-                />
-              )}
+              <ListingsPulseCard
+                listingsState={listings}
+                loading={loadingListings}
+                onNavigate={onNavigate}
+                onSelectListing={onSelectListing}
+              />
             </div>
           )}
 
@@ -328,16 +314,6 @@ export default function LeadershipOverview({
                     ))}
                   </div>
                 </div>
-              )}
-
-              {/* When Voice is enabled on left, also surface recent Listings Studio pulse concisely */}
-              {can('voice') && can('listing') && (
-                <ListingsPulseCard
-                  listingsState={listings}
-                  loading={loadingListings}
-                  onNavigate={onNavigate}
-                  onSelectListing={onSelectListing}
-                />
               )}
             </div>
           )}

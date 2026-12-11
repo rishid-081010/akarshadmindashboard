@@ -434,7 +434,6 @@ export default function App() {
           setActiveTab={setActiveTab} 
           currentUser={currentUser}
           onLogout={handleLogout}
-          onOpenRaiseTicket={() => setIsRaiseTicketOpen(true)}
           unreadTicketCount={unreadTicketCount}
         />
 
