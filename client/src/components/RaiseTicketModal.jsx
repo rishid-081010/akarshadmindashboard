@@ -1,15 +1,33 @@
 import React, { useState, useEffect, useRef } from 'react';
 import {
   X, LifeBuoy, Bug, Lightbulb, Database, ShieldAlert,
-  Paperclip, Image as ImageIcon, CheckCircle2, Loader2, Send, Trash2, AlertCircle
+  Paperclip, Image as ImageIcon, Film, FileText, ChevronDown, Check,
+  CheckCircle2, Loader2, Send, Trash2, AlertCircle
 } from 'lucide-react';
 import {
   TICKET_CATEGORIES,
-  TICKET_PRIORITIES,
   TAB_LABELS,
   ticketService
 } from '../utils/ticketService';
 import { authService } from '../utils/authService';
+
+const PAGE_OPTIONS = [
+  { id: 'overview', label: 'Overview' },
+  { id: 'owners', label: 'Owners Data' },
+  { id: 'buildings', label: 'Buildings' },
+  { id: 'search', label: 'Search Engine' },
+  { id: 'workflows', label: 'Workflows' },
+  { id: 'leads', label: 'Data Cleaning' },
+  { id: 'sources', label: 'Data Library' },
+  { id: 'listing', label: 'Listing Studio' },
+  { id: 'voice', label: 'Voice Agent Centre' },
+  { id: 'agent', label: 'AI Agent' },
+  { id: 'activity', label: 'My Activity' },
+  { id: 'roles', label: 'Roles & Permissions' },
+  { id: 'settings', label: 'Account & Settings' },
+  { id: 'tickets', label: 'Support Tickets' },
+  { id: 'none', label: 'None of the above' },
+];
 
 const CATEGORY_ICONS = {
   bug: Bug,
@@ -20,10 +38,14 @@ const CATEGORY_ICONS = {
 
 export default function RaiseTicketModal({ isOpen, onClose, currentUser, activeTab, onViewTicket }) {
   const [category, setCategory] = useState('bug');
-  const [priority, setPriority] = useState('normal');
+  const [selectedPages, setSelectedPages] = useState(() => (activeTab ? [activeTab] : ['overview']));
+  const [pageDropdownOpen, setPageDropdownOpen] = useState(false);
+  const [teamUsers, setTeamUsers] = useState([]);
+  const [selectedAssignees, setSelectedAssignees] = useState([]);
+  const [assigneeDropdownOpen, setAssigneeDropdownOpen] = useState(false);
   const [subject, setSubject] = useState('');
   const [description, setDescription] = useState('');
-  const [attachments, setAttachments] = useState([]); // { id, file, previewUrl, name }
+  const [attachments, setAttachments] = useState([]); // { id, file, previewUrl, name, kind }
   const [submitting, setSubmitting] = useState(false);
   const [errorMsg, setErrorMsg] = useState('');
   const [submittedTicket, setSubmittedTicket] = useState(null);
@@ -31,6 +53,8 @@ export default function RaiseTicketModal({ isOpen, onClose, currentUser, activeT
 
   const fileInputRef = useRef(null);
   const subjectInputRef = useRef(null);
+  const pageDropdownRef = useRef(null);
+  const assigneeDropdownRef = useRef(null);
   const attachmentsRef = useRef([]);
   attachmentsRef.current = attachments;
 
@@ -48,20 +72,73 @@ export default function RaiseTicketModal({ isOpen, onClose, currentUser, activeT
       ? `${window.location.pathname}${window.location.search}${window.location.hash}`
       : '';
 
-  // Focus subject field on open
+  // Focus subject field & reset default page/assignees on open
   useEffect(() => {
     if (isOpen) {
       setErrorMsg('');
+      const validTab = PAGE_OPTIONS.some((p) => p.id === activeTab) ? activeTab : 'overview';
+      setSelectedPages([validTab]);
+      setPageDropdownOpen(false);
+      setAssigneeDropdownOpen(false);
       setTimeout(() => subjectInputRef.current?.focus(), 60);
+
+      authService.getUsers().then((res) => {
+        if (res?.success && Array.isArray(res.users)) {
+          const selfEmail = (currentUser?.email || '').toLowerCase();
+          const others = res.users.filter(
+            (u) => u.id !== currentUser?.id && (u.email || '').toLowerCase() !== selfEmail
+          );
+          setTeamUsers(others);
+          const akarsh =
+            others.find((u) => (u.email || '').toLowerCase() === 'akarsh@asquared.ae') ||
+            others.find((u) => (u.name || '').toLowerCase().includes('akarsh'));
+          setSelectedAssignees(akarsh ? [akarsh.id] : []);
+        }
+      }).catch(() => {});
     }
-  }, [isOpen]);
+  }, [isOpen, activeTab]);
+
+  useEffect(() => {
+    if (!pageDropdownOpen && !assigneeDropdownOpen) return undefined;
+    const handleOutside = (e) => {
+      if (pageDropdownOpen && pageDropdownRef.current && !pageDropdownRef.current.contains(e.target)) {
+        setPageDropdownOpen(false);
+      }
+      if (assigneeDropdownOpen && assigneeDropdownRef.current && !assigneeDropdownRef.current.contains(e.target)) {
+        setAssigneeDropdownOpen(false);
+      }
+    };
+    document.addEventListener('mousedown', handleOutside);
+    return () => document.removeEventListener('mousedown', handleOutside);
+  }, [pageDropdownOpen, assigneeDropdownOpen]);
+
+  const toggleAssigneeSelection = (userId) => {
+    setSelectedAssignees((prev) =>
+      prev.includes(userId) ? prev.filter((id) => id !== userId) : [...prev, userId]
+    );
+  };
+
+  const togglePageSelection = (pageId) => {
+    setSelectedPages((prev) => {
+      if (pageId === 'none') {
+        return prev.includes('none') ? [] : ['none'];
+      }
+      const withoutNone = prev.filter((id) => id !== 'none');
+      if (withoutNone.includes(pageId)) {
+        return withoutNone.filter((id) => id !== pageId);
+      }
+      return [...withoutNone, pageId];
+    });
+  };
 
   const resetForm = () => {
     attachmentsRef.current.forEach((a) => {
       if (a.previewUrl) URL.revokeObjectURL(a.previewUrl);
     });
     setCategory('bug');
-    setPriority('normal');
+    const validTab = PAGE_OPTIONS.some((p) => p.id === activeTab) ? activeTab : 'overview';
+    setSelectedPages([validTab]);
+    setPageDropdownOpen(false);
     setSubject('');
     setDescription('');
     setAttachments([]);
@@ -98,17 +175,20 @@ export default function RaiseTicketModal({ isOpen, onClose, currentUser, activeT
         setErrorMsg('Maximum 4 attachments allowed per ticket.');
         break;
       }
-      if (file.size > 5 * 1024 * 1024) {
-        setErrorMsg(`"${file.name}" exceeds the 5 MB limit.`);
+      if (file.size > 25 * 1024 * 1024) {
+        setErrorMsg(`"${file.name}" exceeds the 25 MB limit.`);
         continue;
       }
       const isImage = file.type.startsWith('image/');
+      const isVideo = file.type.startsWith('video/');
+      const kind = isImage ? 'image' : isVideo ? 'video' : 'doc';
       next.push({
         id: `${Date.now()}_${Math.random().toString(36).slice(2, 8)}`,
         file,
-        name: file.name || 'screenshot.png',
+        name: file.name || 'attachment',
         isImage,
-        previewUrl: isImage ? URL.createObjectURL(file) : null,
+        kind,
+        previewUrl: isImage || isVideo ? URL.createObjectURL(file) : null,
       });
     }
 
@@ -166,23 +246,39 @@ export default function RaiseTicketModal({ isOpen, onClose, currentUser, activeT
 
     try {
       const isImp = authService.isImpersonating();
+      const effectivePages = selectedPages.length > 0 ? selectedPages : ['none'];
+      const selectedLabels = effectivePages.map(
+        (id) => PAGE_OPTIONS.find((p) => p.id === id)?.label || id
+      );
       const contextMetadata = {
-        page_label: pageTabLabel,
+        page_label: selectedLabels.join(', '),
+        selected_pages: effectivePages,
+        selected_page_labels: selectedLabels,
         viewport: typeof window !== 'undefined' ? `${window.innerWidth}x${window.innerHeight}` : null,
         user_agent: typeof navigator !== 'undefined' ? navigator.userAgent : null,
         impersonated_by: isImp ? currentUser?.impersonatedBy || 'SuperAdmin' : null,
       };
 
+      const selectedAssigneeObjs = teamUsers.filter((u) => selectedAssignees.includes(u.id));
+      const assignedToName =
+        selectedAssigneeObjs.length > 0
+          ? selectedAssigneeObjs.map((u) => u.name || u.email).join(', ')
+          : null;
+      const assignedToEmail = selectedAssigneeObjs[0]?.email || null;
+
       const created = await ticketService.createTicket({
         user: currentUser,
         category,
-        priority,
+        priority: 'normal',
         subject: cleanSubject,
         description: cleanDesc,
-        pageTab: activeTab || 'overview',
+        pageTab: effectivePages.join(', '),
         pageUrl: currentUrl,
         attachments,
         contextMetadata,
+        assigneeIds: selectedAssignees,
+        assignedToName,
+        assignedToEmail,
       });
 
       setSubmittedTicket(created);
@@ -275,13 +371,10 @@ export default function RaiseTicketModal({ isOpen, onClose, currentUser, activeT
         ) : (
           <form onSubmit={handleSubmit} className="flex flex-col flex-1 min-h-0">
             <div className="p-5 space-y-3.5 overflow-y-auto custom-scrollbar flex-1">
-            {/* Auto-Captured Context Bar */}
+            {/* Reporter Context Bar */}
             <div className="ds-subcard px-3.5 py-2 flex items-center justify-between gap-2 text-[11px] text-slate-300">
               <span className="truncate">
                 From: <strong className="text-white">{currentUser?.name || currentUser?.email}</strong>
-              </span>
-              <span className="text-[#b7a990] font-semibold shrink-0">
-                Page: {pageTabLabel}
               </span>
             </div>
 
@@ -318,29 +411,114 @@ export default function RaiseTicketModal({ isOpen, onClose, currentUser, activeT
               </div>
             </div>
 
-            {/* Priority Selector */}
-            <div>
-              <label className="block ds-kicker mb-2">
-                Priority
+            {/* Affected Page(s) Multi-Select Dropdown */}
+            <div ref={pageDropdownRef} className="relative">
+              <label className="block ds-kicker mb-1.5">
+                Affected Page(s)
               </label>
-              <div className="ds-subcard p-1 grid grid-cols-4 gap-1">
-                {TICKET_PRIORITIES.map((p) => {
-                  const active = priority === p.id;
-                  return (
-                    <button
-                      key={p.id}
-                      type="button"
-                      onClick={() => setPriority(p.id)}
-                      className={`flex items-center justify-center gap-1.5 !py-1.5 !px-2 text-xs transition-all cursor-pointer ${
-                        active ? 'ds-filter-pill-active' : 'ds-filter-pill'
-                      }`}
-                    >
-                      <span className={`w-1.5 h-1.5 rounded-full ${p.dot}`} />
-                      <span>{p.label}</span>
-                    </button>
-                  );
-                })}
-              </div>
+              <button
+                type="button"
+                onClick={() => setPageDropdownOpen((o) => !o)}
+                className="ds-input !py-2.5 flex items-center justify-between text-left cursor-pointer"
+              >
+                <span className="truncate text-xs text-white">
+                  {selectedPages.length === 0
+                    ? 'Select page(s)...'
+                    : selectedPages
+                        .map((id) => PAGE_OPTIONS.find((p) => p.id === id)?.label || id)
+                        .join(', ')}
+                </span>
+                <ChevronDown className={`w-4 h-4 text-slate-400 shrink-0 transition-transform ${pageDropdownOpen ? 'rotate-180' : ''}`} />
+              </button>
+
+              {pageDropdownOpen && (
+                <div className="absolute left-0 right-0 mt-1.5 max-h-52 overflow-y-auto custom-scrollbar rounded-xl bg-[#071322] border border-[#233549] shadow-2xl z-30 p-1.5 space-y-0.5">
+                  {PAGE_OPTIONS.map((opt) => {
+                    const checked = selectedPages.includes(opt.id);
+                    return (
+                      <button
+                        key={opt.id}
+                        type="button"
+                        onClick={() => togglePageSelection(opt.id)}
+                        className={`w-full flex items-center gap-2.5 px-3 py-1.5 rounded-lg text-xs transition-colors cursor-pointer ${
+                          checked
+                            ? 'bg-[#183153] text-white font-medium'
+                            : 'text-slate-300 hover:bg-white/[0.06] hover:text-white'
+                        }`}
+                      >
+                        <span
+                          className={`w-4 h-4 rounded flex items-center justify-center border shrink-0 transition-colors ${
+                            checked
+                              ? 'bg-[#b7a990] border-[#b7a990] text-[#06111e]'
+                              : 'border-slate-500/60 bg-black/20'
+                          }`}
+                        >
+                          {checked && <Check className="w-3 h-3 stroke-[3]" />}
+                        </span>
+                        <span className="truncate">{opt.label}</span>
+                      </button>
+                    );
+                  })}
+                </div>
+              )}
+            </div>
+
+            {/* Raise Ticket To (Multi-Select Assignees, defaults to Akarsh Arora) */}
+            <div ref={assigneeDropdownRef} className="relative">
+              <label className="block ds-kicker mb-1.5">
+                Raise Ticket To
+              </label>
+              <button
+                type="button"
+                onClick={() => setAssigneeDropdownOpen((o) => !o)}
+                className="ds-input !py-2.5 flex items-center justify-between text-left cursor-pointer"
+              >
+                <span className="truncate text-xs text-white">
+                  {selectedAssignees.length === 0
+                    ? 'Select team member(s)...'
+                    : teamUsers
+                        .filter((u) => selectedAssignees.includes(u.id))
+                        .map((u) => u.name || u.email)
+                        .join(', ') || 'Akarsh Arora'}
+                </span>
+                <ChevronDown className={`w-4 h-4 text-slate-400 shrink-0 transition-transform ${assigneeDropdownOpen ? 'rotate-180' : ''}`} />
+              </button>
+
+              {assigneeDropdownOpen && (
+                <div className="absolute left-0 right-0 mt-1.5 max-h-52 overflow-y-auto custom-scrollbar rounded-xl bg-[#071322] border border-[#233549] shadow-2xl z-30 p-1.5 space-y-0.5">
+                  {teamUsers.map((u) => {
+                    const checked = selectedAssignees.includes(u.id);
+                    return (
+                      <button
+                        key={u.id}
+                        type="button"
+                        onClick={() => toggleAssigneeSelection(u.id)}
+                        className={`w-full flex items-center justify-between gap-2 px-3 py-1.5 rounded-lg text-xs transition-colors cursor-pointer ${
+                          checked
+                            ? 'bg-[#183153] text-white font-medium'
+                            : 'text-slate-300 hover:bg-white/[0.06] hover:text-white'
+                        }`}
+                      >
+                        <div className="flex items-center gap-2.5 min-w-0">
+                          <span
+                            className={`w-4 h-4 rounded flex items-center justify-center border shrink-0 transition-colors ${
+                              checked
+                                ? 'bg-[#b7a990] border-[#b7a990] text-[#06111e]'
+                                : 'border-slate-500/60 bg-black/20'
+                            }`}
+                          >
+                            {checked && <Check className="w-3 h-3 stroke-[3]" />}
+                          </span>
+                          <span className="truncate">{u.name || u.email}</span>
+                        </div>
+                        <span className="text-[10px] uppercase tracking-wider text-slate-400 shrink-0">
+                          {u.role || 'agent'}
+                        </span>
+                      </button>
+                    );
+                  })}
+                </div>
+              )}
             </div>
 
             {/* Subject */}
@@ -375,10 +553,10 @@ export default function RaiseTicketModal({ isOpen, onClose, currentUser, activeT
               />
             </div>
 
-            {/* Screenshot Paste / Dropzone */}
+            {/* Attachments (Images / Videos / Docs) */}
             <div>
               <label className="block ds-kicker mb-1.5">
-                Screenshots / Files (Optional)
+                Images, Videos &amp; Docs (Optional)
               </label>
 
               <div
@@ -403,7 +581,7 @@ export default function RaiseTicketModal({ isOpen, onClose, currentUser, activeT
                   ref={fileInputRef}
                   type="file"
                   multiple
-                  accept="image/*,.pdf"
+                  accept="image/*,video/*,.pdf,.doc,.docx,.xls,.xlsx,.csv,.txt"
                   className="hidden"
                   onChange={(e) => {
                     addFiles(e.target.files);
@@ -412,7 +590,7 @@ export default function RaiseTicketModal({ isOpen, onClose, currentUser, activeT
                 />
                 <div className="flex items-center justify-center gap-2 text-xs text-slate-400">
                   <Paperclip className="w-3.5 h-3.5 text-[#b7a990]" />
-                  <span>Click to attach, drag &amp; drop, or paste image (Ctrl + V)</span>
+                  <span>Attach images, videos, or docs — drag &amp; drop or paste (Ctrl + V)</span>
                 </div>
               </div>
 
@@ -423,15 +601,25 @@ export default function RaiseTicketModal({ isOpen, onClose, currentUser, activeT
                       key={att.id}
                       className="relative group ds-subcard p-1.5 flex flex-col items-center justify-center"
                     >
-                      {att.previewUrl ? (
+                      {att.kind === 'image' && att.previewUrl ? (
                         <img
                           src={att.previewUrl}
                           alt={att.name}
                           className="w-full h-16 object-cover rounded-lg"
                         />
+                      ) : att.kind === 'video' && att.previewUrl ? (
+                        <video
+                          src={att.previewUrl}
+                          className="w-full h-16 object-cover rounded-lg bg-black"
+                          muted
+                        />
                       ) : (
                         <div className="w-full h-16 flex flex-col items-center justify-center text-slate-400 text-[10px]">
-                          <ImageIcon className="w-5 h-5 mb-1 text-[#b7a990]" />
+                          {att.kind === 'video' ? (
+                            <Film className="w-5 h-5 mb-1 text-[#b7a990]" />
+                          ) : (
+                            <FileText className="w-5 h-5 mb-1 text-[#b7a990]" />
+                          )}
                           <span className="truncate max-w-full px-1">{att.name}</span>
                         </div>
                       )}

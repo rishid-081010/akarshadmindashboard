@@ -68,9 +68,20 @@ export const ticketService = {
       'image/png': 'png',
       'image/jpeg': 'jpg',
       'image/webp': 'webp',
+      'image/gif': 'gif',
+      'video/mp4': 'mp4',
+      'video/webm': 'webm',
+      'video/quicktime': 'mov',
       'application/pdf': 'pdf',
+      'application/msword': 'doc',
+      'application/vnd.openxmlformats-officedocument.wordprocessingml.document': 'docx',
+      'application/vnd.ms-excel': 'xls',
+      'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet': 'xlsx',
+      'text/csv': 'csv',
+      'text/plain': 'txt',
     };
-    const fallbackExt = mimeExtMap[file.type] || 'bin';
+    const nameExt = (file.name && file.name.includes('.')) ? file.name.split('.').pop().toLowerCase() : '';
+    const fallbackExt = mimeExtMap[file.type] || nameExt || 'bin';
     const rawName = file.name || `screenshot_${Date.now()}.${fallbackExt}`;
     const cleanName = rawName.replace(/[^a-zA-Z0-9._-]/g, '_');
     const path = `support-tickets/${cleanUser}/${Date.now()}_${cleanName}`;
@@ -105,6 +116,9 @@ export const ticketService = {
     pageUrl,
     attachments = [],
     contextMetadata = {},
+    assigneeIds = [],
+    assignedToName = null,
+    assignedToEmail = null,
   }) {
     const uploaderKey = user?.id || user?.email || 'agent';
     const uploadedUrls = [];
@@ -134,6 +148,9 @@ export const ticketService = {
       page_url: pageUrl || '',
       context_metadata: contextMetadata || {},
       attachment_urls: uploadedUrls,
+      assignee_ids: Array.isArray(assigneeIds) ? assigneeIds.filter(Boolean) : [],
+      assigned_to_name: assignedToName || null,
+      assigned_to_email: assignedToEmail || null,
       status: 'open',
       is_read_by_admin: isAdminCreator,
       is_read_by_reporter: true,

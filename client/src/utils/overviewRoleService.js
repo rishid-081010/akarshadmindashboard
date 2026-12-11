@@ -98,14 +98,24 @@ export async function fetchListingsSnapshot(currentUser, matchedBitrixAgentId = 
   try {
     const query =
       '/real_estate_listings?select=id,name,reference,property_type,status,price,purpose,bedrooms,building_name,unit_number,community,commercial_specs,created_at&order=created_at.desc.nullslast&limit=100';
-    const [rows, exactTotal] = await Promise.all([
+    const [rows, exactTotal, exactCompleted, exactActive] = await Promise.all([
       sbFetch(query, forceRefresh ? { noCache: true } : {}),
       fetchPostgrestCount('/real_estate_listings?select=id&limit=1', 'exact', null),
+      fetchPostgrestCount('/real_estate_listings?status=eq.completed&select=id&limit=1', 'exact', null),
+      fetchPostgrestCount('/real_estate_listings?status=eq.active&select=id&limit=1', 'exact', null),
     ]);
 
     const list = Array.isArray(rows) ? rows : [];
-    const activeCount = list.filter((item) => String(item.status || '').toLowerCase() === 'active').length;
-    const completedCount = list.filter((item) => String(item.status || '').toLowerCase() === 'completed').length;
+    const totalCount = exactTotal !== null ? exactTotal : list.length;
+    const completedCount =
+      exactCompleted !== null
+        ? exactCompleted
+        : list.filter((item) => String(item.status || '').toLowerCase() === 'completed').length;
+    const activeCount =
+      exactActive !== null
+        ? exactActive
+        : list.filter((item) => String(item.status || '').toLowerCase() === 'active').length;
+    const pipelineCount = Math.max(0, totalCount - completedCount);
     const assignedRows = list.filter((item) => isListingAssignedToUser(item, currentUser, matchedBitrixAgentId));
 
     const mapListingCard = (l) => {
@@ -132,9 +142,10 @@ export async function fetchListingsSnapshot(currentUser, matchedBitrixAgentId = 
       .map(mapListingCard);
 
     return {
-      totalCount: exactTotal !== null ? exactTotal : list.length,
+      totalCount,
       activeCount,
       completedCount,
+      pipelineCount,
       assignedCount: assignedRows.length,
       recentListings: prioritizedRecent,
     };
@@ -144,6 +155,7 @@ export async function fetchListingsSnapshot(currentUser, matchedBitrixAgentId = 
       totalCount: 0,
       activeCount: 0,
       completedCount: 0,
+      pipelineCount: 0,
       assignedCount: 0,
       recentListings: [],
     };
