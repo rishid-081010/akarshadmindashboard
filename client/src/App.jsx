@@ -20,7 +20,6 @@ const Buildings = lazy(() => import('./components/Buildings'));
 const OmniSearch = lazy(() => import('./components/OmniSearch'));
 const WorkflowsDirectory = lazy(() => import('./components/WorkflowsDirectory'));
 const SourcesDirectory = lazy(() => import('./components/SourcesDirectory'));
-const MyActivity = lazy(() => import('./components/MyActivity'));
 const VoiceAgent = lazy(() => import('./components/VoiceAgent'));
 const AIAgent = lazy(() => import('./components/AIAgent'));
 const AccountSettings = lazy(() => import('./components/AccountSettings'));
@@ -42,7 +41,6 @@ function TabLoadingSkeleton() {
 export const ROUTE_MAP = {
   overview: '/overview',
   owners: '/owners',
-  activity: '/myactivity',
   search: '/search',
   team: '/team',
   leads: '/leads',
@@ -95,7 +93,6 @@ export function getRouteInfo() {
   // Explicit hash route (e.g. #buildings?tower=...) must override current pathSegment for cross-tab navigation
   const target = (hashSegment || pathSegment || 'overview').toLowerCase();
   
-  if (target === 'myactivity' || target === 'activity') return { tab: 'activity', id: listingId, query: queryObj };
   if (target === 'datalibrary' || target === 'sources') return { tab: 'leads', id: listingId, autoOpenLibrary: true, query: queryObj };
   if (target === 'datacleaning' || target === 'leads') return { tab: 'leads', id: listingId, query: queryObj };
   if (target === 'voiceagent' || target === 'voice') return { tab: 'voice', id: listingId, query: queryObj };
@@ -489,8 +486,6 @@ export default function App() {
               {activeTab === 'sources' && isAllowed('leads') && (
                 <LeadIngestionStudio initialOpenLibrary={true} />
               )}
-
-              {activeTab === 'activity' && isAllowed('activity') && <MyActivity currentUser={currentUser} />}
 
               {activeTab === 'voice' && isAllowed('voice') && <VoiceAgent />}
 
