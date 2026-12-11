@@ -128,6 +128,8 @@ export default function SupportTickets({
   const [replyFiles, setReplyFiles] = useState([]);
   const [sendingReply, setSendingReply] = useState(false);
   const [updatingMeta, setUpdatingMeta] = useState(false);
+  const [rejectingTicketId, setRejectingTicketId] = useState(null);
+  const [rejectionReasonInput, setRejectionReasonInput] = useState('');
   const [handlers, setHandlers] = useState([]);
   const [lightboxUrl, setLightboxUrl] = useState(null);
   const [actionError, setActionError] = useState('');
@@ -680,6 +682,133 @@ export default function SupportTickets({
                       )}
                     </div>
                   )}
+
+                  {/* Approval / Rejection Controls & Status */}
+                  <div className="pt-2 border-t border-white/[0.06] flex flex-col gap-2">
+                    <div className="flex items-center justify-between gap-2 flex-wrap">
+                      <div className="flex items-center gap-2 text-xs">
+                        <span className="ds-kicker">Review:</span>
+                        {selectedTicket.approval_status === 'approved' ? (
+                          <span className="px-2.5 py-0.5 rounded-md border bg-emerald-500/15 text-emerald-300 border-emerald-500/35 font-semibold">
+                            Approved
+                          </span>
+                        ) : selectedTicket.approval_status === 'rejected' ? (
+                          <span className="px-2.5 py-0.5 rounded-md border bg-rose-500/15 text-rose-300 border-rose-500/35 font-semibold">
+                            Rejected
+                          </span>
+                        ) : (
+                          <span className="px-2.5 py-0.5 rounded-md border bg-slate-500/15 text-slate-300 border-slate-500/30 font-medium">
+                            Pending Review
+                          </span>
+                        )}
+                        {selectedTicket.reviewed_by_name && (
+                          <span className="text-[11px] text-slate-400">
+                            by <strong className="text-slate-200">{selectedTicket.reviewed_by_name}</strong>
+                          </span>
+                        )}
+                      </div>
+
+                      {isAdmin && (
+                        <div className="flex items-center gap-2">
+                          <button
+                            type="button"
+                            disabled={updatingMeta}
+                            onClick={async () => {
+                              setUpdatingMeta(true);
+                              setActionError('');
+                              try {
+                                const updated = await ticketService.reviewTicket({
+                                  ticketId: selectedTicket.id,
+                                  decision: 'approved',
+                                  user: currentUser,
+                                });
+                                setTickets((prev) => prev.map((t) => (t.id === updated.id ? updated : t)));
+                                setRejectingTicketId(null);
+                                setRejectionReasonInput('');
+                              } catch (err) {
+                                setActionError(err.message || 'Failed to approve ticket.');
+                              } finally {
+                                setUpdatingMeta(false);
+                              }
+                            }}
+                            className="px-3 py-1 rounded-lg text-xs font-semibold bg-emerald-500/20 hover:bg-emerald-500/30 text-emerald-300 border border-emerald-500/35 transition-colors cursor-pointer disabled:opacity-50"
+                          >
+                            Approve
+                          </button>
+                          <button
+                            type="button"
+                            disabled={updatingMeta}
+                            onClick={() => {
+                              setRejectingTicketId(selectedTicket.id);
+                              setRejectionReasonInput(selectedTicket.rejection_reason || '');
+                            }}
+                            className="px-3 py-1 rounded-lg text-xs font-semibold bg-rose-500/20 hover:bg-rose-500/30 text-rose-300 border border-rose-500/35 transition-colors cursor-pointer disabled:opacity-50"
+                          >
+                            Reject
+                          </button>
+                        </div>
+                      )}
+                    </div>
+
+                    {selectedTicket.approval_status === 'rejected' && selectedTicket.rejection_reason && rejectingTicketId !== selectedTicket.id && (
+                      <div className="p-2.5 rounded-lg bg-rose-500/10 border border-rose-500/25 text-xs text-rose-200">
+                        <strong className="text-rose-300">Rejection Reason:</strong> {selectedTicket.rejection_reason}
+                      </div>
+                    )}
+
+                    {isAdmin && rejectingTicketId === selectedTicket.id && (
+                      <div className="p-3 rounded-xl bg-[#071322] border border-rose-500/30 space-y-2">
+                        <label className="block text-[11px] font-semibold text-rose-300">
+                          Reason for Rejection (required)
+                        </label>
+                        <textarea
+                          rows={2}
+                          value={rejectionReasonInput}
+                          onChange={(e) => setRejectionReasonInput(e.target.value)}
+                          placeholder="Explain why this ticket is being rejected..."
+                          className="ds-input !py-2 text-xs resize-none"
+                        />
+                        <div className="flex items-center justify-end gap-2">
+                          <button
+                            type="button"
+                            onClick={() => {
+                              setRejectingTicketId(null);
+                              setRejectionReasonInput('');
+                            }}
+                            className="ds-btn-secondary !py-1 !px-3 text-xs"
+                          >
+                            Cancel
+                          </button>
+                          <button
+                            type="button"
+                            disabled={updatingMeta}
+                            onClick={async () => {
+                              setUpdatingMeta(true);
+                              setActionError('');
+                              try {
+                                const updated = await ticketService.reviewTicket({
+                                  ticketId: selectedTicket.id,
+                                  decision: 'rejected',
+                                  rejectionReason: rejectionReasonInput,
+                                  user: currentUser,
+                                });
+                                setTickets((prev) => prev.map((t) => (t.id === updated.id ? updated : t)));
+                                setRejectingTicketId(null);
+                                setRejectionReasonInput('');
+                              } catch (err) {
+                                setActionError(err.message || 'Failed to reject ticket.');
+                              } finally {
+                                setUpdatingMeta(false);
+                              }
+                            }}
+                            className="px-3 py-1 rounded-lg text-xs font-semibold bg-rose-600 hover:bg-rose-500 text-white transition-colors cursor-pointer disabled:opacity-50"
+                          >
+                            Confirm Reject
+                          </button>
+                        </div>
+                      </div>
+                    )}
+                  </div>
                 </div>
 
                 {/* Scrollable Body: Description, Screenshots, Replies */}

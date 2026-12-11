@@ -92,18 +92,30 @@ export default function LeadershipOverview({
     }
 
     if (can('tickets')) {
-      const totalTickets = Number(tickets?.total || 0);
-      const resolvedCount = Number(tickets?.resolvedCount || 0);
-      const unresolvedCount = Number(tickets?.openTotal || 0);
+      const raised = tickets?.raisedByMe || { total: 0, resolved: 0, unresolved: 0 };
+      const assigned = tickets?.assignedToMe || { total: 0, resolved: 0, unresolved: 0 };
 
       kpiCards.push({
         key: 'superadmin-tickets',
         label: 'Support Tickets',
         badge: tickets?.unreadCount > 0 ? `${tickets.unreadCount} unread` : undefined,
-        metrics: [
-          { label: 'Total', value: totalTickets.toLocaleString(), tone: 'default' },
-          { label: 'Resolved', value: resolvedCount.toLocaleString(), tone: 'emerald' },
-          { label: 'Unresolved', value: unresolvedCount.toLocaleString(), tone: 'amber' },
+        sections: [
+          {
+            title: 'Raised by You',
+            metrics: [
+              { label: 'Total', value: Number(raised.total || 0).toLocaleString(), tone: 'default' },
+              { label: 'Resolved', value: Number(raised.resolved || 0).toLocaleString(), tone: 'emerald' },
+              { label: 'Unresolved', value: Number(raised.unresolved || 0).toLocaleString(), tone: 'amber' },
+            ],
+          },
+          {
+            title: 'Raised to You',
+            metrics: [
+              { label: 'Total', value: Number(assigned.total || 0).toLocaleString(), tone: 'default' },
+              { label: 'Resolved', value: Number(assigned.resolved || 0).toLocaleString(), tone: 'emerald' },
+              { label: 'To Resolve', value: Number(assigned.unresolved || 0).toLocaleString(), tone: 'amber' },
+            ],
+          },
         ],
         loading: loadingTickets,
         onClick: () => onNavigate && onNavigate('tickets'),
@@ -240,6 +252,7 @@ export default function LeadershipOverview({
               label={card.label}
               value={card.value}
               metrics={card.metrics}
+              sections={card.sections}
               description={card.description}
               href={card.href}
               badge={card.badge}

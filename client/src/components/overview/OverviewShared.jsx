@@ -42,6 +42,7 @@ export function KpiStatCard({
   value,
   badge,
   metrics,
+  sections,
   description,
   href,
   onClick,
@@ -51,6 +52,7 @@ export function KpiStatCard({
   const interactive = isExternal || typeof onClick === 'function';
   const hasHeroValue = value !== undefined && value !== null && value !== '';
   const hasMetrics = Array.isArray(metrics) && metrics.length > 0;
+  const hasSections = Array.isArray(sections) && sections.length > 0;
 
   const content = (
     <>
@@ -77,6 +79,30 @@ export function KpiStatCard({
       <div className="flex-1 flex flex-col justify-center">
         {loading ? (
           <div className="h-[68px] w-full rounded-lg bg-white/10 animate-pulse" />
+        ) : hasSections ? (
+          <div className="grid grid-cols-2 gap-3 divide-x divide-white/10">
+            {sections.map((sec, sIdx) => (
+              <div key={sec.title || sIdx} className={sIdx > 0 ? 'pl-3' : ''}>
+                <div className="text-[10px] font-semibold uppercase tracking-wider text-slate-400 mb-1.5 truncate">
+                  {sec.title}
+                </div>
+                <div className="space-y-1">
+                  {(sec.metrics || []).map((m) => (
+                    <div key={m.label} className="flex items-center justify-between gap-2 text-xs leading-tight">
+                      <span className="text-slate-400 truncate">{m.label}</span>
+                      <span
+                        className={`font-sans font-bold tabular-nums whitespace-nowrap ${
+                          METRIC_TONE_CLASSES[m.tone] || METRIC_TONE_CLASSES.default
+                        }`}
+                      >
+                        {m.value}
+                      </span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            ))}
+          </div>
         ) : hasHeroValue && hasMetrics ? (
           <div className="flex items-center justify-between gap-3.5">
             <div className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight font-sans tabular-nums leading-none shrink-0">

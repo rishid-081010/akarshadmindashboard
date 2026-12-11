@@ -263,6 +263,24 @@ export async function fetchTicketsSummary(currentUser) {
       return new Date(b.created_at || 0).getTime() - new Date(a.created_at || 0).getTime();
     });
 
+    const myEmail = (currentUser?.email || '').trim().toLowerCase();
+    const myId = currentUser?.id ? String(currentUser.id) : '';
+    const isResolved = (t) => t.status === 'resolved' || t.status === 'closed';
+
+    const raisedList = list.filter(
+      (t) =>
+        (myEmail && (t.reporter_email || '').toLowerCase() === myEmail) ||
+        (myId && String(t.reporter_id || '') === myId)
+    );
+    const assignedList = list.filter(
+      (t) =>
+        (myId && Array.isArray(t.assignee_ids) && t.assignee_ids.map(String).includes(myId)) ||
+        (myEmail && (t.assigned_to_email || '').toLowerCase() === myEmail)
+    );
+
+    const raisedResolved = raisedList.filter(isResolved).length;
+    const assignedResolved = assignedList.filter(isResolved).length;
+
     return {
       total: list.length,
       openCount,
@@ -270,6 +288,16 @@ export async function fetchTicketsSummary(currentUser) {
       openTotal: openCount + inProgressCount,
       resolvedCount,
       unreadCount: Number(unreadCount || 0),
+      raisedByMe: {
+        total: raisedList.length,
+        resolved: raisedResolved,
+        unresolved: raisedList.length - raisedResolved,
+      },
+      assignedToMe: {
+        total: assignedList.length,
+        resolved: assignedResolved,
+        unresolved: assignedList.length - assignedResolved,
+      },
       recentTickets: sorted.slice(0, 4),
     };
   } catch (err) {

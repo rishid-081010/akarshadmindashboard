@@ -206,7 +206,11 @@ export const ticketService = {
     if (!isAdmin) {
       const cleanEmail = (user?.email || '').trim().toLowerCase();
       if (!cleanEmail) return [];
-      params.push(`reporter_email=eq.${encodeURIComponent(cleanEmail)}`);
+      const orParts = [`reporter_email.eq.${cleanEmail}`, `assigned_to_email.eq.${cleanEmail}`];
+      if (user?.id) {
+        orParts.push(`assignee_ids.cs.{${user.id}}`);
+      }
+      params.push(`or=(${orParts.join(',')})`);
     }
     if (status && status !== 'all') {
       params.push(`status=eq.${encodeURIComponent(status)}`);
@@ -372,5 +376,30 @@ export const ticketService = {
     } catch {
       return [];
     }
+  },
+
+  async reviewTicket({ ticketId, decision, rejectionReason = '', user }) {
+    if (!ticketId) throw new Error('ticketId is required.');
+    const cleanDecision = decision === 'approved' ? 'approved' : 'rejected';
+    const cleanReason = String(rejectionReason || '').trim();
+    if (cleanDecision === 'rejected' && cleanReason.length < 3) {
+      throw new Error('Please provide a reason for rejecting this ticket.');
+    }
+
+    const nowIso = new Date().toISOString();
+    const payload = {
+      approval_status: cleanDecision,
+      rejection_reason: cleanDecision === 'rejected' ? cleanReason : null,
+      reviewed_by_name: user?.name || user?.email?.split('@')[0] || 'Admin',
+      reviewed_by_email: (user?.email || '').toLowerCase() || null,
+      reviewed_at: nowIso,
+      status: cleanDecision === 'approved' ? 'resolved' : 'closed',
+      resolved_at: nowIso,
+      updated_at: nowIso,
+      is_read_by_reporter: false,
+      is_read_by_admin: true,
+    };
+
+    return this.updateTicket(ticketId, payload);
   },
 };
