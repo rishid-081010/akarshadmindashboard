@@ -1,4 +1,4 @@
-// Real raw vendor source files metadata (1382 files)
+// Deduplicated raw vendor source files metadata (983 unique files)
 export const SOURCES_DATA = [
   {
     "id": 1,
@@ -58,48 +58,6 @@ export const SOURCES_DATA = [
   },
   {
     "id": 5,
-    "filename": "akg building al quoz - Copy - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 4773,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 265672,
-    "size_formatted": "259.4 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/akg building al quoz - Copy - Copy.xlsx"
-  },
-  {
-    "id": 6,
-    "filename": "akg building al quoz - Copy (2).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 4773,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 265672,
-    "size_formatted": "259.4 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/akg building al quoz - Copy (2).xlsx"
-  },
-  {
-    "id": 7,
-    "filename": "akg building al quoz - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 4773,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 265672,
-    "size_formatted": "259.4 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/akg building al quoz - Copy.xlsx"
-  },
-  {
-    "id": 8,
     "filename": "akg building al quoz.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -113,49 +71,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/akg building al quoz.xlsx"
   },
   {
-    "id": 9,
-    "filename": "Al Satwa plots 2026 - Copy - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 1138,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 92687,
-    "size_formatted": "90.5 KB",
-    "date_modified": "2026-05-07 16:11",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Satwa plots 2026 - Copy - Copy.xlsx"
-  },
-  {
-    "id": 10,
-    "filename": "Al Satwa plots 2026 - Copy (2).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 1138,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 92687,
-    "size_formatted": "90.5 KB",
-    "date_modified": "2026-05-07 16:11",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Satwa plots 2026 - Copy (2).xlsx"
-  },
-  {
-    "id": 11,
-    "filename": "Al Satwa plots 2026 - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 1138,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 92687,
-    "size_formatted": "90.5 KB",
-    "date_modified": "2026-05-07 16:11",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Satwa plots 2026 - Copy.xlsx"
-  },
-  {
-    "id": 12,
+    "id": 6,
     "filename": "Al Satwa plots 2026.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -169,49 +85,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Satwa plots 2026.xlsx"
   },
   {
-    "id": 13,
-    "filename": "Al Wasl Plots 2026 - Copy - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 7209,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 378200,
-    "size_formatted": "369.3 KB",
-    "date_modified": "2026-05-07 16:11",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Wasl Plots 2026 - Copy - Copy.xlsx"
-  },
-  {
-    "id": 14,
-    "filename": "Al Wasl Plots 2026 - Copy (2).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 7209,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 378200,
-    "size_formatted": "369.3 KB",
-    "date_modified": "2026-05-07 16:11",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Wasl Plots 2026 - Copy (2).xlsx"
-  },
-  {
-    "id": 15,
-    "filename": "Al Wasl Plots 2026 - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 7209,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 378200,
-    "size_formatted": "369.3 KB",
-    "date_modified": "2026-05-07 16:11",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Wasl Plots 2026 - Copy.xlsx"
-  },
-  {
-    "id": 16,
+    "id": 7,
     "filename": "Al Wasl Plots 2026.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -225,49 +99,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Wasl Plots 2026.xlsx"
   },
   {
-    "id": 17,
-    "filename": "arjan plots - Copy - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 321,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 23840,
-    "size_formatted": "23.3 KB",
-    "date_modified": "2026-05-07 16:11",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/arjan plots - Copy - Copy.xlsx"
-  },
-  {
-    "id": 18,
-    "filename": "arjan plots - Copy (2).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 321,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 23840,
-    "size_formatted": "23.3 KB",
-    "date_modified": "2026-05-07 16:11",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/arjan plots - Copy (2).xlsx"
-  },
-  {
-    "id": 19,
-    "filename": "arjan plots - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 321,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 23840,
-    "size_formatted": "23.3 KB",
-    "date_modified": "2026-05-07 16:11",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/arjan plots - Copy.xlsx"
-  },
-  {
-    "id": 20,
+    "id": 8,
     "filename": "arjan plots.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -281,7 +113,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/arjan plots.xlsx"
   },
   {
-    "id": 21,
+    "id": 9,
     "filename": "ATHLON VILLAS.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -295,21 +127,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/ATHLON VILLAS.xlsx"
   },
   {
-    "id": 22,
-    "filename": "avant tower dubai marina 2026 - Copy - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 144,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 21111,
-    "size_formatted": "20.6 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/avant tower dubai marina 2026 - Copy - Copy.xlsx"
-  },
-  {
-    "id": 23,
+    "id": 10,
     "filename": "avant tower dubai marina 2026.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -323,35 +141,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/avant tower dubai marina 2026.xlsx"
   },
   {
-    "id": 24,
-    "filename": "Azizi Riviera - Copy - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 7904,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 451012,
-    "size_formatted": "440.4 KB",
-    "date_modified": "2026-05-07 16:11",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Azizi Riviera - Copy - Copy.xlsx"
-  },
-  {
-    "id": 25,
-    "filename": "Azizi Riviera - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 7904,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 451012,
-    "size_formatted": "440.4 KB",
-    "date_modified": "2026-05-07 16:11",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Azizi Riviera - Copy.xlsx"
-  },
-  {
-    "id": 26,
+    "id": 11,
     "filename": "Azizi Riviera.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -365,21 +155,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Azizi Riviera.xlsx"
   },
   {
-    "id": 27,
-    "filename": "bay square business bay - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 871,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 77459,
-    "size_formatted": "75.6 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/bay square business bay - Copy.xlsx"
-  },
-  {
-    "id": 28,
+    "id": 12,
     "filename": "bay square business bay.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -393,35 +169,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/bay square business bay.xlsx"
   },
   {
-    "id": 29,
-    "filename": "Baywater - Business Bay (2) - Copy - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 356,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 33724,
-    "size_formatted": "32.9 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Baywater - Business Bay (2) - Copy - Copy.xlsx"
-  },
-  {
-    "id": 30,
-    "filename": "Baywater - Business Bay (2) - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 356,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 33724,
-    "size_formatted": "32.9 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Baywater - Business Bay (2) - Copy.xlsx"
-  },
-  {
-    "id": 31,
+    "id": 13,
     "filename": "Baywater - Business Bay (2).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -435,63 +183,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Baywater - Business Bay (2).xlsx"
   },
   {
-    "id": 32,
-    "filename": "Baywater - Business Bay (3) - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 356,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 33724,
-    "size_formatted": "32.9 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Baywater - Business Bay (3) - Copy.xlsx"
-  },
-  {
-    "id": 33,
-    "filename": "Bianca 2026 - Copy - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 249,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 18571,
-    "size_formatted": "18.1 KB",
-    "date_modified": "2026-05-07 16:11",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Bianca 2026 - Copy - Copy.xlsx"
-  },
-  {
-    "id": 34,
-    "filename": "Bianca 2026 - Copy (2).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 249,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 18571,
-    "size_formatted": "18.1 KB",
-    "date_modified": "2026-05-07 16:11",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Bianca 2026 - Copy (2).xlsx"
-  },
-  {
-    "id": 35,
-    "filename": "Bianca 2026 - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 249,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 18571,
-    "size_formatted": "18.1 KB",
-    "date_modified": "2026-05-07 16:11",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Bianca 2026 - Copy.xlsx"
-  },
-  {
-    "id": 36,
+    "id": 14,
     "filename": "Bianca 2026.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -505,21 +197,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Bianca 2026.xlsx"
   },
   {
-    "id": 37,
-    "filename": "Binghatti Hills 2026 - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 1465,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 61328,
-    "size_formatted": "59.9 KB",
-    "date_modified": "2026-05-07 16:11",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Binghatti Hills 2026 - Copy.xlsx"
-  },
-  {
-    "id": 38,
+    "id": 15,
     "filename": "Binghatti Hills 2026.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -533,21 +211,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Binghatti Hills 2026.xlsx"
   },
   {
-    "id": 39,
-    "filename": "Binghatti Hillside 2026 - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 1465,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 16834,
-    "size_formatted": "16.4 KB",
-    "date_modified": "2026-05-07 16:11",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Binghatti Hillside 2026 - Copy.xlsx"
-  },
-  {
-    "id": 40,
+    "id": 16,
     "filename": "Binghatti Hillside 2026.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -561,49 +225,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Binghatti Hillside 2026.xlsx"
   },
   {
-    "id": 41,
-    "filename": "Binghatti Hillviews 2026 - Copy - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 1467,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 64354,
-    "size_formatted": "62.8 KB",
-    "date_modified": "2026-05-07 16:11",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Binghatti Hillviews 2026 - Copy - Copy.xlsx"
-  },
-  {
-    "id": 42,
-    "filename": "Binghatti Hillviews 2026 - Copy (2).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 1467,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 64354,
-    "size_formatted": "62.8 KB",
-    "date_modified": "2026-05-07 16:11",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Binghatti Hillviews 2026 - Copy (2).xlsx"
-  },
-  {
-    "id": 43,
-    "filename": "Binghatti Hillviews 2026 - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 1467,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 64354,
-    "size_formatted": "62.8 KB",
-    "date_modified": "2026-05-07 16:11",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Binghatti Hillviews 2026 - Copy.xlsx"
-  },
-  {
-    "id": 44,
+    "id": 17,
     "filename": "Binghatti Hillviews 2026.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -617,49 +239,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Binghatti Hillviews 2026.xlsx"
   },
   {
-    "id": 45,
-    "filename": "Bu Kadra Plots - Copy - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 98,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 18846,
-    "size_formatted": "18.4 KB",
-    "date_modified": "2026-05-07 16:11",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Bu Kadra Plots - Copy - Copy.xlsx"
-  },
-  {
-    "id": 46,
-    "filename": "Bu Kadra Plots - Copy (2).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 98,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 18846,
-    "size_formatted": "18.4 KB",
-    "date_modified": "2026-05-07 16:11",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Bu Kadra Plots - Copy (2).xlsx"
-  },
-  {
-    "id": 47,
-    "filename": "Bu Kadra Plots - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 98,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 18846,
-    "size_formatted": "18.4 KB",
-    "date_modified": "2026-05-07 16:11",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Bu Kadra Plots - Copy.xlsx"
-  },
-  {
-    "id": 48,
+    "id": 18,
     "filename": "Bu Kadra Plots.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -673,49 +253,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Bu Kadra Plots.xlsx"
   },
   {
-    "id": 49,
-    "filename": "Burj Al Nojoom - Copy - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 608,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 49991,
-    "size_formatted": "48.8 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Burj Al Nojoom - Copy - Copy.xlsx"
-  },
-  {
-    "id": 50,
-    "filename": "Burj Al Nojoom - Copy (2).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 608,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 49991,
-    "size_formatted": "48.8 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Burj Al Nojoom - Copy (2).xlsx"
-  },
-  {
-    "id": 51,
-    "filename": "Burj Al Nojoom - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 608,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 49991,
-    "size_formatted": "48.8 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Burj Al Nojoom - Copy.xlsx"
-  },
-  {
-    "id": 52,
+    "id": 19,
     "filename": "Burj Al Nojoom.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -729,49 +267,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Burj Al Nojoom.xlsx"
   },
   {
-    "id": 53,
-    "filename": "California Village - Copy - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 41,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 10277,
-    "size_formatted": "10.0 KB",
-    "date_modified": "2026-05-07 16:11",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/California Village - Copy - Copy.xlsx"
-  },
-  {
-    "id": 54,
-    "filename": "California Village - Copy (2).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 41,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 10277,
-    "size_formatted": "10.0 KB",
-    "date_modified": "2026-05-07 16:11",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/California Village - Copy (2).xlsx"
-  },
-  {
-    "id": 55,
-    "filename": "California Village - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 41,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 10277,
-    "size_formatted": "10.0 KB",
-    "date_modified": "2026-05-07 16:11",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/California Village - Copy.xlsx"
-  },
-  {
-    "id": 56,
+    "id": 20,
     "filename": "California Village.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -785,49 +281,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/California Village.xlsx"
   },
   {
-    "id": 57,
-    "filename": "Central Park (DIFC) @ (601 contacts) - Copy - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 611,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 550620,
-    "size_formatted": "537.7 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Central Park (DIFC) @ (601 contacts) - Copy - Copy.xlsx"
-  },
-  {
-    "id": 58,
-    "filename": "Central Park (DIFC) @ (601 contacts) - Copy (2).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 611,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 550620,
-    "size_formatted": "537.7 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Central Park (DIFC) @ (601 contacts) - Copy (2).xlsx"
-  },
-  {
-    "id": 59,
-    "filename": "Central Park (DIFC) @ (601 contacts) - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 611,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 550620,
-    "size_formatted": "537.7 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Central Park (DIFC) @ (601 contacts) - Copy.xlsx"
-  },
-  {
-    "id": 60,
+    "id": 21,
     "filename": "Central Park (DIFC) @ (601 contacts).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -841,49 +295,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Central Park (DIFC) @ (601 contacts).xlsx"
   },
   {
-    "id": 61,
-    "filename": "Churchill Towers (Business Bay) @  (1603 contacts) - Copy - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 1603,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 635751,
-    "size_formatted": "620.9 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Churchill Towers (Business Bay) @  (1603 contacts) - Copy - Copy.xlsx"
-  },
-  {
-    "id": 62,
-    "filename": "Churchill Towers (Business Bay) @  (1603 contacts) - Copy (2).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 1603,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 635751,
-    "size_formatted": "620.9 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Churchill Towers (Business Bay) @  (1603 contacts) - Copy (2).xlsx"
-  },
-  {
-    "id": 63,
-    "filename": "Churchill Towers (Business Bay) @  (1603 contacts) - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 1603,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 635751,
-    "size_formatted": "620.9 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Churchill Towers (Business Bay) @  (1603 contacts) - Copy.xlsx"
-  },
-  {
-    "id": 64,
+    "id": 22,
     "filename": "Churchill Towers (Business Bay) @  (1603 contacts).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -897,7 +309,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Churchill Towers (Business Bay) @  (1603 contacts).xlsx"
   },
   {
-    "id": 65,
+    "id": 23,
     "filename": "Commercial Area.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -911,49 +323,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Commercial Area.xlsx"
   },
   {
-    "id": 66,
-    "filename": "Coral Tower (Business Bay) @(263 contacts) - Copy - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 263,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 516946,
-    "size_formatted": "504.8 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Coral Tower (Business Bay) @(263 contacts) - Copy - Copy.xlsx"
-  },
-  {
-    "id": 67,
-    "filename": "Coral Tower (Business Bay) @(263 contacts) - Copy (2).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 263,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 516946,
-    "size_formatted": "504.8 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Coral Tower (Business Bay) @(263 contacts) - Copy (2).xlsx"
-  },
-  {
-    "id": 68,
-    "filename": "Coral Tower (Business Bay) @(263 contacts) - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 263,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 516946,
-    "size_formatted": "504.8 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Coral Tower (Business Bay) @(263 contacts) - Copy.xlsx"
-  },
-  {
-    "id": 69,
+    "id": 24,
     "filename": "Coral Tower (Business Bay) @(263 contacts).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -967,49 +337,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Coral Tower (Business Bay) @(263 contacts).xlsx"
   },
   {
-    "id": 70,
-    "filename": "D3 (Dubai Design District) @ J(1249 contacts) - Copy - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 1249,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 561196,
-    "size_formatted": "548.0 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/D3 (Dubai Design District) @ J(1249 contacts) - Copy - Copy.xlsx"
-  },
-  {
-    "id": 71,
-    "filename": "D3 (Dubai Design District) @ J(1249 contacts) - Copy (2).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 1249,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 561196,
-    "size_formatted": "548.0 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/D3 (Dubai Design District) @ J(1249 contacts) - Copy (2).xlsx"
-  },
-  {
-    "id": 72,
-    "filename": "D3 (Dubai Design District) @ J(1249 contacts) - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 1249,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 561196,
-    "size_formatted": "548.0 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/D3 (Dubai Design District) @ J(1249 contacts) - Copy.xlsx"
-  },
-  {
-    "id": 73,
+    "id": 25,
     "filename": "D3 (Dubai Design District) @ J(1249 contacts).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -1023,49 +351,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/D3 (Dubai Design District) @ J(1249 contacts).xlsx"
   },
   {
-    "id": 74,
-    "filename": "Damac Islands - Copy - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 828260,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 4519130,
-    "size_formatted": "4.31 MB",
-    "date_modified": "2026-05-07 16:11",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac Islands - Copy - Copy.xlsx"
-  },
-  {
-    "id": 75,
-    "filename": "Damac Islands - Copy (2).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 828260,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 4519130,
-    "size_formatted": "4.31 MB",
-    "date_modified": "2026-05-07 16:11",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac Islands - Copy (2).xlsx"
-  },
-  {
-    "id": 76,
-    "filename": "Damac Islands - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 828260,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 4519130,
-    "size_formatted": "4.31 MB",
-    "date_modified": "2026-05-07 16:11",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac Islands - Copy.xlsx"
-  },
-  {
-    "id": 77,
+    "id": 26,
     "filename": "Damac Islands.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -1079,49 +365,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac Islands.xlsx"
   },
   {
-    "id": 78,
-    "filename": "Damac Riverside 2026 - Copy - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 6,
-    "accepted_rows": 623,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 143306,
-    "size_formatted": "139.9 KB",
-    "date_modified": "2026-05-07 16:11",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac Riverside 2026 - Copy - Copy.xlsx"
-  },
-  {
-    "id": 79,
-    "filename": "Damac Riverside 2026 - Copy (2).xlsx",
-    "extension": "XLSX",
-    "tabs": 6,
-    "accepted_rows": 623,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 143306,
-    "size_formatted": "139.9 KB",
-    "date_modified": "2026-05-07 16:11",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac Riverside 2026 - Copy (2).xlsx"
-  },
-  {
-    "id": 80,
-    "filename": "Damac Riverside 2026 - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 6,
-    "accepted_rows": 623,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 143306,
-    "size_formatted": "139.9 KB",
-    "date_modified": "2026-05-07 16:11",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac Riverside 2026 - Copy.xlsx"
-  },
-  {
-    "id": 81,
+    "id": 27,
     "filename": "Damac Riverside 2026.xlsx",
     "extension": "XLSX",
     "tabs": 6,
@@ -1135,49 +379,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac Riverside 2026.xlsx"
   },
   {
-    "id": 82,
-    "filename": "Deira Islands - Copy - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 574,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 59919,
-    "size_formatted": "58.5 KB",
-    "date_modified": "2026-05-07 16:11",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Deira Islands - Copy - Copy.xlsx"
-  },
-  {
-    "id": 83,
-    "filename": "Deira Islands - Copy (2).xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 574,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 59919,
-    "size_formatted": "58.5 KB",
-    "date_modified": "2026-05-07 16:11",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Deira Islands - Copy (2).xlsx"
-  },
-  {
-    "id": 84,
-    "filename": "Deira Islands - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 574,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 59919,
-    "size_formatted": "58.5 KB",
-    "date_modified": "2026-05-07 16:11",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Deira Islands - Copy.xlsx"
-  },
-  {
-    "id": 85,
+    "id": 28,
     "filename": "Deira Islands.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -1191,49 +393,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Deira Islands.xlsx"
   },
   {
-    "id": 86,
-    "filename": "Diamond Tower - Sport City - Copy - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 291,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 29934,
-    "size_formatted": "29.2 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Diamond Tower - Sport City - Copy - Copy.xlsx"
-  },
-  {
-    "id": 87,
-    "filename": "Diamond Tower - Sport City - Copy (2).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 291,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 29934,
-    "size_formatted": "29.2 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Diamond Tower - Sport City - Copy (2).xlsx"
-  },
-  {
-    "id": 88,
-    "filename": "Diamond Tower - Sport City - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 291,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 29934,
-    "size_formatted": "29.2 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Diamond Tower - Sport City - Copy.xlsx"
-  },
-  {
-    "id": 89,
+    "id": 29,
     "filename": "Diamond Tower - Sport City.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -1247,49 +407,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Diamond Tower - Sport City.xlsx"
   },
   {
-    "id": 90,
-    "filename": "Discovery Gardens - Copy - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 7456,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 480504,
-    "size_formatted": "469.2 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Discovery Gardens - Copy - Copy.xlsx"
-  },
-  {
-    "id": 91,
-    "filename": "Discovery Gardens - Copy (2).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 7456,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 480504,
-    "size_formatted": "469.2 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Discovery Gardens - Copy (2).xlsx"
-  },
-  {
-    "id": 92,
-    "filename": "Discovery Gardens - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 7456,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 480504,
-    "size_formatted": "469.2 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Discovery Gardens - Copy.xlsx"
-  },
-  {
-    "id": 93,
+    "id": 30,
     "filename": "Discovery Gardens.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -1303,49 +421,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Discovery Gardens.xlsx"
   },
   {
-    "id": 94,
-    "filename": "Dubai silicon oasis 2025 - Copy - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 1149,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 131570,
-    "size_formatted": "128.5 KB",
-    "date_modified": "2026-05-07 16:11",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Dubai silicon oasis 2025 - Copy - Copy.xlsx"
-  },
-  {
-    "id": 95,
-    "filename": "Dubai silicon oasis 2025 - Copy (2).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 1149,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 131570,
-    "size_formatted": "128.5 KB",
-    "date_modified": "2026-05-07 16:11",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Dubai silicon oasis 2025 - Copy (2).xlsx"
-  },
-  {
-    "id": 96,
-    "filename": "Dubai silicon oasis 2025 - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 1149,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 131570,
-    "size_formatted": "128.5 KB",
-    "date_modified": "2026-05-07 16:11",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Dubai silicon oasis 2025 - Copy.xlsx"
-  },
-  {
-    "id": 97,
+    "id": 31,
     "filename": "Dubai silicon oasis 2025.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -1359,7 +435,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Dubai silicon oasis 2025.xlsx"
   },
   {
-    "id": 98,
+    "id": 32,
     "filename": "Dubai_silicon_oasis_2025.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -1373,7 +449,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Dubai_silicon_oasis_2025.xlsx"
   },
   {
-    "id": 99,
+    "id": 33,
     "filename": "Dubai_Sports_City_2024c-2.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -1387,49 +463,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Dubai_Sports_City_2024c-2.xlsx"
   },
   {
-    "id": 100,
-    "filename": "Executive heights tecom - Copy - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 1037013,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 2775430,
-    "size_formatted": "2.65 MB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Executive heights tecom - Copy - Copy.xlsx"
-  },
-  {
-    "id": 101,
-    "filename": "Executive heights tecom - Copy (2).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 1037013,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 2775430,
-    "size_formatted": "2.65 MB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Executive heights tecom - Copy (2).xlsx"
-  },
-  {
-    "id": 102,
-    "filename": "Executive heights tecom - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 1037013,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 2775430,
-    "size_formatted": "2.65 MB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Executive heights tecom - Copy.xlsx"
-  },
-  {
-    "id": 103,
+    "id": 34,
     "filename": "Executive heights tecom.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -1443,49 +477,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Executive heights tecom.xlsx"
   },
   {
-    "id": 104,
-    "filename": "Executive Towers (Business Bay) @ 3800 contacts) - Copy - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 3800,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 837908,
-    "size_formatted": "818.3 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Executive Towers (Business Bay) @ 3800 contacts) - Copy - Copy.xlsx"
-  },
-  {
-    "id": 105,
-    "filename": "Executive Towers (Business Bay) @ 3800 contacts) - Copy (2).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 3800,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 837908,
-    "size_formatted": "818.3 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Executive Towers (Business Bay) @ 3800 contacts) - Copy (2).xlsx"
-  },
-  {
-    "id": 106,
-    "filename": "Executive Towers (Business Bay) @ 3800 contacts) - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 3800,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 837908,
-    "size_formatted": "818.3 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Executive Towers (Business Bay) @ 3800 contacts) - Copy.xlsx"
-  },
-  {
-    "id": 107,
+    "id": 35,
     "filename": "Executive Towers (Business Bay) @ 3800 contacts).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -1499,49 +491,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Executive Towers (Business Bay) @ 3800 contacts).xlsx"
   },
   {
-    "id": 108,
-    "filename": "Fairmont residence (The Palm) _ (540 contacts) - Copy - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 540,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 547009,
-    "size_formatted": "534.2 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Fairmont residence (The Palm) _ (540 contacts) - Copy - Copy.xlsx"
-  },
-  {
-    "id": 109,
-    "filename": "Fairmont residence (The Palm) _ (540 contacts) - Copy (2).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 540,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 547009,
-    "size_formatted": "534.2 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Fairmont residence (The Palm) _ (540 contacts) - Copy (2).xlsx"
-  },
-  {
-    "id": 110,
-    "filename": "Fairmont residence (The Palm) _ (540 contacts) - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 540,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 547009,
-    "size_formatted": "534.2 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Fairmont residence (The Palm) _ (540 contacts) - Copy.xlsx"
-  },
-  {
-    "id": 111,
+    "id": 36,
     "filename": "Fairmont residence (The Palm) _ (540 contacts).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -1555,7 +505,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Fairmont residence (The Palm) _ (540 contacts).xlsx"
   },
   {
-    "id": 112,
+    "id": 37,
     "filename": "Furjan (Special 2024).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -1569,7 +519,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Furjan (Special 2024).xlsx"
   },
   {
-    "id": 113,
+    "id": 38,
     "filename": "Furjan (Special 2025).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -1583,49 +533,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Furjan (Special 2025).xlsx"
   },
   {
-    "id": 114,
-    "filename": "ghafwood - Copy - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 821,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 118513,
-    "size_formatted": "115.7 KB",
-    "date_modified": "2026-05-07 16:12",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/ghafwood - Copy - Copy.xlsx"
-  },
-  {
-    "id": 115,
-    "filename": "ghafwood - Copy (2).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 821,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 118513,
-    "size_formatted": "115.7 KB",
-    "date_modified": "2026-05-07 16:12",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/ghafwood - Copy (2).xlsx"
-  },
-  {
-    "id": 116,
-    "filename": "ghafwood - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 821,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 118513,
-    "size_formatted": "115.7 KB",
-    "date_modified": "2026-05-07 16:12",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/ghafwood - Copy.xlsx"
-  },
-  {
-    "id": 117,
+    "id": 39,
     "filename": "ghafwood.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -1639,49 +547,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/ghafwood.xlsx"
   },
   {
-    "id": 118,
-    "filename": "Ghoroob (Mirdiff) @  (2210 contacts) - Copy - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 2210,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 626648,
-    "size_formatted": "612.0 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Ghoroob (Mirdiff) @  (2210 contacts) - Copy - Copy.xlsx"
-  },
-  {
-    "id": 119,
-    "filename": "Ghoroob (Mirdiff) @  (2210 contacts) - Copy (2).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 2210,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 626648,
-    "size_formatted": "612.0 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Ghoroob (Mirdiff) @  (2210 contacts) - Copy (2).xlsx"
-  },
-  {
-    "id": 120,
-    "filename": "Ghoroob (Mirdiff) @  (2210 contacts) - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 2210,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 626648,
-    "size_formatted": "612.0 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Ghoroob (Mirdiff) @  (2210 contacts) - Copy.xlsx"
-  },
-  {
-    "id": 121,
+    "id": 40,
     "filename": "Ghoroob (Mirdiff) @  (2210 contacts).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -1695,49 +561,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Ghoroob (Mirdiff) @  (2210 contacts).xlsx"
   },
   {
-    "id": 122,
-    "filename": "Golden Mile (The Palm) _ (722 contacts) - Copy - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 722,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 566259,
-    "size_formatted": "553.0 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Golden Mile (The Palm) _ (722 contacts) - Copy - Copy.xlsx"
-  },
-  {
-    "id": 123,
-    "filename": "Golden Mile (The Palm) _ (722 contacts) - Copy (2).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 722,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 566259,
-    "size_formatted": "553.0 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Golden Mile (The Palm) _ (722 contacts) - Copy (2).xlsx"
-  },
-  {
-    "id": 124,
-    "filename": "Golden Mile (The Palm) _ (722 contacts) - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 722,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 566259,
-    "size_formatted": "553.0 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Golden Mile (The Palm) _ (722 contacts) - Copy.xlsx"
-  },
-  {
-    "id": 125,
+    "id": 41,
     "filename": "Golden Mile (The Palm) _ (722 contacts).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -1751,49 +575,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Golden Mile (The Palm) _ (722 contacts).xlsx"
   },
   {
-    "id": 126,
-    "filename": "Grandeur Residences Palm Jumeirah - Copy - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 416,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 38215,
-    "size_formatted": "37.3 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Grandeur Residences Palm Jumeirah - Copy - Copy.xlsx"
-  },
-  {
-    "id": 127,
-    "filename": "Grandeur Residences Palm Jumeirah - Copy (2).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 416,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 38215,
-    "size_formatted": "37.3 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Grandeur Residences Palm Jumeirah - Copy (2).xlsx"
-  },
-  {
-    "id": 128,
-    "filename": "Grandeur Residences Palm Jumeirah - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 416,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 38215,
-    "size_formatted": "37.3 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Grandeur Residences Palm Jumeirah - Copy.xlsx"
-  },
-  {
-    "id": 129,
+    "id": 42,
     "filename": "Grandeur Residences Palm Jumeirah.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -1807,7 +589,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Grandeur Residences Palm Jumeirah.xlsx"
   },
   {
-    "id": 130,
+    "id": 43,
     "filename": "GREENLIST.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -1821,49 +603,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/GREENLIST.xlsx"
   },
   {
-    "id": 131,
-    "filename": "JBR - Copy - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 3,
-    "accepted_rows": 10749,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 629593,
-    "size_formatted": "614.8 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/JBR - Copy - Copy.xlsx"
-  },
-  {
-    "id": 132,
-    "filename": "JBR - Copy (2).xlsx",
-    "extension": "XLSX",
-    "tabs": 3,
-    "accepted_rows": 10749,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 629593,
-    "size_formatted": "614.8 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/JBR - Copy (2).xlsx"
-  },
-  {
-    "id": 133,
-    "filename": "JBR - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 3,
-    "accepted_rows": 10749,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 629593,
-    "size_formatted": "614.8 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/JBR - Copy.xlsx"
-  },
-  {
-    "id": 134,
+    "id": 44,
     "filename": "JBR.xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -1877,49 +617,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/JBR.xlsx"
   },
   {
-    "id": 135,
-    "filename": "jge plots - Copy - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 635,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 43364,
-    "size_formatted": "42.3 KB",
-    "date_modified": "2026-05-07 16:11",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/jge plots - Copy - Copy.xlsx"
-  },
-  {
-    "id": 136,
-    "filename": "jge plots - Copy (2).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 635,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 43364,
-    "size_formatted": "42.3 KB",
-    "date_modified": "2026-05-07 16:11",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/jge plots - Copy (2).xlsx"
-  },
-  {
-    "id": 137,
-    "filename": "jge plots - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 635,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 43364,
-    "size_formatted": "42.3 KB",
-    "date_modified": "2026-05-07 16:11",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/jge plots - Copy.xlsx"
-  },
-  {
-    "id": 138,
+    "id": 45,
     "filename": "jge plots.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -1933,49 +631,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/jge plots.xlsx"
   },
   {
-    "id": 139,
-    "filename": "JLT _ (18 towers) - Copy - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 15,
-    "accepted_rows": 385,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 1147701,
-    "size_formatted": "1.09 MB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/JLT _ (18 towers) - Copy - Copy.xlsx"
-  },
-  {
-    "id": 140,
-    "filename": "JLT _ (18 towers) - Copy (2).xlsx",
-    "extension": "XLSX",
-    "tabs": 15,
-    "accepted_rows": 385,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 1147701,
-    "size_formatted": "1.09 MB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/JLT _ (18 towers) - Copy (2).xlsx"
-  },
-  {
-    "id": 141,
-    "filename": "JLT _ (18 towers) - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 15,
-    "accepted_rows": 385,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 1147701,
-    "size_formatted": "1.09 MB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/JLT _ (18 towers) - Copy.xlsx"
-  },
-  {
-    "id": 142,
+    "id": 46,
     "filename": "JLT _ (18 towers).xlsx",
     "extension": "XLSX",
     "tabs": 15,
@@ -1989,49 +645,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/JLT _ (18 towers).xlsx"
   },
   {
-    "id": 143,
-    "filename": "JLT - Copy - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 3,
-    "accepted_rows": 8165,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 582881,
-    "size_formatted": "569.2 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/JLT - Copy - Copy.xlsx"
-  },
-  {
-    "id": 144,
-    "filename": "JLT - Copy (2).xlsx",
-    "extension": "XLSX",
-    "tabs": 3,
-    "accepted_rows": 8165,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 582881,
-    "size_formatted": "569.2 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/JLT - Copy (2).xlsx"
-  },
-  {
-    "id": 145,
-    "filename": "JLT - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 3,
-    "accepted_rows": 8165,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 582881,
-    "size_formatted": "569.2 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/JLT - Copy.xlsx"
-  },
-  {
-    "id": 146,
+    "id": 47,
     "filename": "JLT.xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -2045,35 +659,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/JLT.xlsx"
   },
   {
-    "id": 147,
-    "filename": "Jumeirah Bay New (1) - Copy - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 119,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 16584,
-    "size_formatted": "16.2 KB",
-    "date_modified": "2026-05-07 16:12",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Bay New (1) - Copy - Copy.xlsx"
-  },
-  {
-    "id": 148,
-    "filename": "Jumeirah Bay New (1) - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 119,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 16584,
-    "size_formatted": "16.2 KB",
-    "date_modified": "2026-05-07 16:12",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Bay New (1) - Copy.xlsx"
-  },
-  {
-    "id": 149,
+    "id": 48,
     "filename": "Jumeirah Bay New (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -2087,63 +673,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Bay New (1).xlsx"
   },
   {
-    "id": 150,
-    "filename": "Jumeirah Bay New (2) - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 119,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 16584,
-    "size_formatted": "16.2 KB",
-    "date_modified": "2026-05-07 16:12",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Bay New (2) - Copy.xlsx"
-  },
-  {
-    "id": 151,
-    "filename": "Jumeirah Lakes Towers Al Seef Tower 2 (U2) - Copy - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 393,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 37059,
-    "size_formatted": "36.2 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Al Seef Tower 2 (U2) - Copy - Copy.xlsx"
-  },
-  {
-    "id": 152,
-    "filename": "Jumeirah Lakes Towers Al Seef Tower 2 (U2) - Copy (2).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 393,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 37059,
-    "size_formatted": "36.2 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Al Seef Tower 2 (U2) - Copy (2).xlsx"
-  },
-  {
-    "id": 153,
-    "filename": "Jumeirah Lakes Towers Al Seef Tower 2 (U2) - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 393,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 37059,
-    "size_formatted": "36.2 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Al Seef Tower 2 (U2) - Copy.xlsx"
-  },
-  {
-    "id": 154,
+    "id": 49,
     "filename": "Jumeirah Lakes Towers Al Seef Tower 2 (U2).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -2157,49 +687,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Al Seef Tower 2 (U2).xlsx"
   },
   {
-    "id": 155,
-    "filename": "Jumeirah Lakes Towers Al Seef Tower 3 (U1) - Copy - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 336,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 33262,
-    "size_formatted": "32.5 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Al Seef Tower 3 (U1) - Copy - Copy.xlsx"
-  },
-  {
-    "id": 156,
-    "filename": "Jumeirah Lakes Towers Al Seef Tower 3 (U1) - Copy (2).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 336,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 33262,
-    "size_formatted": "32.5 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Al Seef Tower 3 (U1) - Copy (2).xlsx"
-  },
-  {
-    "id": 157,
-    "filename": "Jumeirah Lakes Towers Al Seef Tower 3 (U1) - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 336,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 33262,
-    "size_formatted": "32.5 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Al Seef Tower 3 (U1) - Copy.xlsx"
-  },
-  {
-    "id": 158,
+    "id": 50,
     "filename": "Jumeirah Lakes Towers Al Seef Tower 3 (U1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -2213,49 +701,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Al Seef Tower 3 (U1).xlsx"
   },
   {
-    "id": 159,
-    "filename": "Jumeirah Lakes Towers Bonnington Tower (J3) - Copy - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 498,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 40489,
-    "size_formatted": "39.5 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Bonnington Tower (J3) - Copy - Copy.xlsx"
-  },
-  {
-    "id": 160,
-    "filename": "Jumeirah Lakes Towers Bonnington Tower (J3) - Copy (2).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 498,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 40489,
-    "size_formatted": "39.5 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Bonnington Tower (J3) - Copy (2).xlsx"
-  },
-  {
-    "id": 161,
-    "filename": "Jumeirah Lakes Towers Bonnington Tower (J3) - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 498,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 40489,
-    "size_formatted": "39.5 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Bonnington Tower (J3) - Copy.xlsx"
-  },
-  {
-    "id": 162,
+    "id": 51,
     "filename": "Jumeirah Lakes Towers Bonnington Tower (J3).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -2269,49 +715,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Bonnington Tower (J3).xlsx"
   },
   {
-    "id": 163,
-    "filename": "Jumeirah Lakes Towers Dome Tower (N1) - Copy - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 354,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 25153,
-    "size_formatted": "24.6 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Dome Tower (N1) - Copy - Copy.xlsx"
-  },
-  {
-    "id": 164,
-    "filename": "Jumeirah Lakes Towers Dome Tower (N1) - Copy (2).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 354,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 25153,
-    "size_formatted": "24.6 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Dome Tower (N1) - Copy (2).xlsx"
-  },
-  {
-    "id": 165,
-    "filename": "Jumeirah Lakes Towers Dome Tower (N1) - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 354,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 25153,
-    "size_formatted": "24.6 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Dome Tower (N1) - Copy.xlsx"
-  },
-  {
-    "id": 166,
+    "id": 52,
     "filename": "Jumeirah Lakes Towers Dome Tower (N1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -2325,49 +729,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Dome Tower (N1).xlsx"
   },
   {
-    "id": 167,
-    "filename": "Jumeirah Lakes Towers Dubai Arch Tower (G1) - Copy - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 736,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 57688,
-    "size_formatted": "56.3 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Dubai Arch Tower (G1) - Copy - Copy.xlsx"
-  },
-  {
-    "id": 168,
-    "filename": "Jumeirah Lakes Towers Dubai Arch Tower (G1) - Copy (2).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 736,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 57688,
-    "size_formatted": "56.3 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Dubai Arch Tower (G1) - Copy (2).xlsx"
-  },
-  {
-    "id": 169,
-    "filename": "Jumeirah Lakes Towers Dubai Arch Tower (G1) - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 736,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 57688,
-    "size_formatted": "56.3 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Dubai Arch Tower (G1) - Copy.xlsx"
-  },
-  {
-    "id": 170,
+    "id": 53,
     "filename": "Jumeirah Lakes Towers Dubai Arch Tower (G1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -2381,49 +743,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Dubai Arch Tower (G1).xlsx"
   },
   {
-    "id": 171,
-    "filename": "Jumeirah Lakes Towers Gemplex I (DMCC) - Copy - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 106,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 14954,
-    "size_formatted": "14.6 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Gemplex I (DMCC) - Copy - Copy.xlsx"
-  },
-  {
-    "id": 172,
-    "filename": "Jumeirah Lakes Towers Gemplex I (DMCC) - Copy (2).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 106,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 14954,
-    "size_formatted": "14.6 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Gemplex I (DMCC) - Copy (2).xlsx"
-  },
-  {
-    "id": 173,
-    "filename": "Jumeirah Lakes Towers Gemplex I (DMCC) - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 106,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 14954,
-    "size_formatted": "14.6 KB",
-    "date_modified": "2026-05-07 16:20",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Gemplex I (DMCC) - Copy.xlsx"
-  },
-  {
-    "id": 174,
+    "id": 54,
     "filename": "Jumeirah Lakes Towers Gemplex I (DMCC).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -2437,49 +757,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Gemplex I (DMCC).xlsx"
   },
   {
-    "id": 175,
-    "filename": "Jumeirah Lakes Towers Gemplex II (DMCC) - Copy - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 150,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 16893,
-    "size_formatted": "16.5 KB",
-    "date_modified": "2026-05-07 16:21",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Gemplex II (DMCC) - Copy - Copy.xlsx"
-  },
-  {
-    "id": 176,
-    "filename": "Jumeirah Lakes Towers Gemplex II (DMCC) - Copy (2).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 150,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 16893,
-    "size_formatted": "16.5 KB",
-    "date_modified": "2026-05-07 16:21",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Gemplex II (DMCC) - Copy (2).xlsx"
-  },
-  {
-    "id": 177,
-    "filename": "Jumeirah Lakes Towers Gemplex II (DMCC) - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 150,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 16893,
-    "size_formatted": "16.5 KB",
-    "date_modified": "2026-05-07 16:21",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Gemplex II (DMCC) - Copy.xlsx"
-  },
-  {
-    "id": 178,
+    "id": 55,
     "filename": "Jumeirah Lakes Towers Gemplex II (DMCC).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -2493,49 +771,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Gemplex II (DMCC).xlsx"
   },
   {
-    "id": 179,
-    "filename": "Jumeirah Lakes Towers Gemplex III (DMCC) - Copy - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 79,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 13627,
-    "size_formatted": "13.3 KB",
-    "date_modified": "2026-05-07 16:21",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Gemplex III (DMCC) - Copy - Copy.xlsx"
-  },
-  {
-    "id": 180,
-    "filename": "Jumeirah Lakes Towers Gemplex III (DMCC) - Copy (2).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 79,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 13627,
-    "size_formatted": "13.3 KB",
-    "date_modified": "2026-05-07 16:21",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Gemplex III (DMCC) - Copy (2).xlsx"
-  },
-  {
-    "id": 181,
-    "filename": "Jumeirah Lakes Towers Gemplex III (DMCC) - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 79,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 13627,
-    "size_formatted": "13.3 KB",
-    "date_modified": "2026-05-07 16:21",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Gemplex III (DMCC) - Copy.xlsx"
-  },
-  {
-    "id": 182,
+    "id": 56,
     "filename": "Jumeirah Lakes Towers Gemplex III (DMCC).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -2549,49 +785,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Gemplex III (DMCC).xlsx"
   },
   {
-    "id": 183,
-    "filename": "Jumeirah Lakes Towers Global Lake View Tower 1 (E1) - Copy - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 700,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 56336,
-    "size_formatted": "55.0 KB",
-    "date_modified": "2026-05-07 16:21",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Global Lake View Tower 1 (E1) - Copy - Copy.xlsx"
-  },
-  {
-    "id": 184,
-    "filename": "Jumeirah Lakes Towers Global Lake View Tower 1 (E1) - Copy (2).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 700,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 56336,
-    "size_formatted": "55.0 KB",
-    "date_modified": "2026-05-07 16:21",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Global Lake View Tower 1 (E1) - Copy (2).xlsx"
-  },
-  {
-    "id": 185,
-    "filename": "Jumeirah Lakes Towers Global Lake View Tower 1 (E1) - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 700,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 56336,
-    "size_formatted": "55.0 KB",
-    "date_modified": "2026-05-07 16:21",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Global Lake View Tower 1 (E1) - Copy.xlsx"
-  },
-  {
-    "id": 186,
+    "id": 57,
     "filename": "Jumeirah Lakes Towers Global Lake View Tower 1 (E1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -2605,21 +799,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Global Lake View Tower 1 (E1).xlsx"
   },
   {
-    "id": 187,
-    "filename": "Jumeirah Lakes Towers Gold Crest Executive (C2) - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 1058,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 78968,
-    "size_formatted": "77.1 KB",
-    "date_modified": "2026-05-07 16:21",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Gold Crest Executive (C2) - Copy.xlsx"
-  },
-  {
-    "id": 188,
+    "id": 58,
     "filename": "Jumeirah Lakes Towers Gold Crest Executive (C2).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -2633,21 +813,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Gold Crest Executive (C2).xlsx"
   },
   {
-    "id": 189,
-    "filename": "Jumeirah Lakes Towers Gold Crest View (V2) - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 784,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 63525,
-    "size_formatted": "62.0 KB",
-    "date_modified": "2026-05-07 16:21",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Gold Crest View (V2) - Copy.xlsx"
-  },
-  {
-    "id": 190,
+    "id": 59,
     "filename": "Jumeirah Lakes Towers Gold Crest View (V2).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -2661,21 +827,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Gold Crest View (V2).xlsx"
   },
   {
-    "id": 191,
-    "filename": "Jumeirah Lakes Towers Gold Crest View 2 (J1) - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 976,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 76094,
-    "size_formatted": "74.3 KB",
-    "date_modified": "2026-05-07 16:21",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Gold Crest View 2 (J1) - Copy.xlsx"
-  },
-  {
-    "id": 192,
+    "id": 60,
     "filename": "Jumeirah Lakes Towers Gold Crest View 2 (J1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -2689,21 +841,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Gold Crest View 2 (J1).xlsx"
   },
   {
-    "id": 193,
-    "filename": "Jumeirah Lakes Towers Ibrahim Obaidalla Tower (J2) - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 481,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 40038,
-    "size_formatted": "39.1 KB",
-    "date_modified": "2026-05-07 16:21",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Ibrahim Obaidalla Tower (J2) - Copy.xlsx"
-  },
-  {
-    "id": 194,
+    "id": 61,
     "filename": "Jumeirah Lakes Towers Ibrahim Obaidalla Tower (J2).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -2717,21 +855,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Ibrahim Obaidalla Tower (J2).xlsx"
   },
   {
-    "id": 195,
-    "filename": "Jumeirah Lakes Towers Icon Tower 1 - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 706,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 59132,
-    "size_formatted": "57.7 KB",
-    "date_modified": "2026-05-07 16:21",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Icon Tower 1 - Copy.xlsx"
-  },
-  {
-    "id": 196,
+    "id": 62,
     "filename": "Jumeirah Lakes Towers Icon Tower 1.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -2745,21 +869,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Icon Tower 1.xlsx"
   },
   {
-    "id": 197,
-    "filename": "Jumeirah Lakes Towers Icon Tower 2 - Copy.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 685,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 56835,
-    "size_formatted": "55.5 KB",
-    "date_modified": "2026-05-07 16:21",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Icon Tower 2 - Copy.xlsx"
-  },
-  {
-    "id": 198,
+    "id": 63,
     "filename": "Jumeirah Lakes Towers Icon Tower 2.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -2773,7 +883,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Icon Tower 2.xlsx"
   },
   {
-    "id": 199,
+    "id": 64,
     "filename": "Jumeirah Lakes Towers Indigo Icon Tower (F3).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -2787,7 +897,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Indigo Icon Tower (F3).xlsx"
   },
   {
-    "id": 200,
+    "id": 65,
     "filename": "Jumeirah Lakes Towers Indigo Tower (D1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -2801,7 +911,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Indigo Tower (D1).xlsx"
   },
   {
-    "id": 201,
+    "id": 66,
     "filename": "Jumeirah Lakes Towers Laguna Tower Hotel Residences (A2).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -2815,7 +925,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Laguna Tower Hotel Residences (A2).xlsx"
   },
   {
-    "id": 202,
+    "id": 67,
     "filename": "Jumeirah Lakes Towers Lake Side Residence (A3).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -2829,7 +939,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Lake Side Residence (A3).xlsx"
   },
   {
-    "id": 203,
+    "id": 68,
     "filename": "Jumeirah Lakes Towers Lake Terrace.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -2843,7 +953,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Lake Terrace.xlsx"
   },
   {
-    "id": 204,
+    "id": 69,
     "filename": "Jumeirah Lakes Towers Lake View Tower (B2).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -2857,7 +967,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Lake View Tower (B2).xlsx"
   },
   {
-    "id": 205,
+    "id": 70,
     "filename": "Jumeirah Lakes Towers Lakepoint (N2).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -2871,7 +981,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Lakepoint (N2).xlsx"
   },
   {
-    "id": 206,
+    "id": 71,
     "filename": "Jumeirah Lakes Towers Palladium Tower (C3).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -2885,7 +995,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Palladium Tower (C3).xlsx"
   },
   {
-    "id": 207,
+    "id": 72,
     "filename": "Jumeirah Lakes Towers Platinum Tower (I2).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -2899,7 +1009,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Platinum Tower (I2).xlsx"
   },
   {
-    "id": 208,
+    "id": 73,
     "filename": "Jumeirah Lakes Towers Saba 2 Tower (Q3).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -2913,7 +1023,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Saba 2 Tower (Q3).xlsx"
   },
   {
-    "id": 209,
+    "id": 74,
     "filename": "Jumeirah Lakes Towers Saba 3 Tower (Q1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -2927,7 +1037,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Saba 3 Tower (Q1).xlsx"
   },
   {
-    "id": 210,
+    "id": 75,
     "filename": "Jumeirah Lakes Towers Sherah Tower (E2).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -2941,7 +1051,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Sherah Tower (E2).xlsx"
   },
   {
-    "id": 211,
+    "id": 76,
     "filename": "Jumeirah Lakes Towers Tamweel Tower (U3).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -2955,7 +1065,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Tamweel Tower (U3).xlsx"
   },
   {
-    "id": 212,
+    "id": 77,
     "filename": "Jumeirah Lakes Towers Tiffany Tower (W2).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -2969,7 +1079,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Tiffany Tower (W2).xlsx"
   },
   {
-    "id": 213,
+    "id": 78,
     "filename": "jvc plot.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -2983,7 +1093,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/jvc plot.xlsx"
   },
   {
-    "id": 214,
+    "id": 79,
     "filename": "jvt plot.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -2997,7 +1107,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/jvt plot.xlsx"
   },
   {
-    "id": 215,
+    "id": 80,
     "filename": "Kempinski (The Palm) _(274 contacts).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -3011,7 +1121,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Kempinski (The Palm) _(274 contacts).xlsx"
   },
   {
-    "id": 216,
+    "id": 81,
     "filename": "La Mer Plots.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -3025,7 +1135,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/La Mer Plots.xlsx"
   },
   {
-    "id": 217,
+    "id": 82,
     "filename": "Lakeside (IMPZ) @  (2781 contacts).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -3039,7 +1149,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Lakeside (IMPZ) @  (2781 contacts).xlsx"
   },
   {
-    "id": 218,
+    "id": 83,
     "filename": "Majan Plots.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -3053,7 +1163,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Majan Plots.xlsx"
   },
   {
-    "id": 219,
+    "id": 84,
     "filename": "Marina residence (The Palm) @ (909 contacts).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -3067,7 +1177,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Marina residence (The Palm) @ (909 contacts).xlsx"
   },
   {
-    "id": 220,
+    "id": 85,
     "filename": "MASTER DUBAI NEW TRANSACTIONS.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -3081,7 +1191,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/MASTER DUBAI NEW TRANSACTIONS.xlsx"
   },
   {
-    "id": 221,
+    "id": 86,
     "filename": "meydan plot.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -3095,7 +1205,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/meydan plot.xlsx"
   },
   {
-    "id": 222,
+    "id": 87,
     "filename": "Meydan Plots New.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -3109,7 +1219,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Meydan Plots New.xlsx"
   },
   {
-    "id": 223,
+    "id": 88,
     "filename": "MUDON p1.xls",
     "extension": "XLS",
     "tabs": 1,
@@ -3123,7 +1233,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/MUDON p1.xls"
   },
   {
-    "id": 224,
+    "id": 89,
     "filename": "MUDON p2.xls",
     "extension": "XLS",
     "tabs": 1,
@@ -3137,7 +1247,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/MUDON p2.xls"
   },
   {
-    "id": 225,
+    "id": 90,
     "filename": "MUDON p3 - Arabella.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -3151,7 +1261,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/MUDON p3 - Arabella.xlsx"
   },
   {
-    "id": 226,
+    "id": 91,
     "filename": "New 2026.xlsx",
     "extension": "XLSX",
     "tabs": 68,
@@ -3165,7 +1275,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/New 2026.xlsx"
   },
   {
-    "id": 227,
+    "id": 92,
     "filename": "Oceanic Tower - Dubai Marina.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -3179,7 +1289,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Oceanic Tower - Dubai Marina.xlsx"
   },
   {
-    "id": 228,
+    "id": 93,
     "filename": "OCF_List_of_Current_Unit_Owners_1WC5I.XLSX",
     "extension": "XLSX",
     "tabs": 1,
@@ -3193,7 +1303,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/OCF_List_of_Current_Unit_Owners_1WC5I.XLSX"
   },
   {
-    "id": 229,
+    "id": 94,
     "filename": "One by Omniyat - Business Bay.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -3207,7 +1317,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/One by Omniyat - Business Bay.xlsx"
   },
   {
-    "id": 230,
+    "id": 95,
     "filename": "Opal Tower (Business Bay) @ (260 contacts).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -3221,7 +1331,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Opal Tower (Business Bay) @ (260 contacts).xlsx"
   },
   {
-    "id": 231,
+    "id": 96,
     "filename": "Palm Jumeirah Royal Amwaj Residences.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -3235,7 +1345,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Palm Jumeirah Royal Amwaj Residences.xlsx"
   },
   {
-    "id": 232,
+    "id": 97,
     "filename": "palm plot.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -3249,7 +1359,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/palm plot.xlsx"
   },
   {
-    "id": 233,
+    "id": 98,
     "filename": "PALM tr.xls",
     "extension": "XLS",
     "tabs": 1,
@@ -3263,7 +1373,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/PALM tr.xls"
   },
   {
-    "id": 234,
+    "id": 99,
     "filename": "Park Central (Business Bay) @ 208 contacts).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -3277,7 +1387,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Park Central (Business Bay) @ 208 contacts).xlsx"
   },
   {
-    "id": 235,
+    "id": 100,
     "filename": "Park Tower (DIFC) @ (994 contacts).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -3291,7 +1401,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Park Tower (DIFC) @ (994 contacts).xlsx"
   },
   {
-    "id": 236,
+    "id": 101,
     "filename": "SAAS hills 2026.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -3305,7 +1415,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/SAAS hills 2026.xlsx"
   },
   {
-    "id": 237,
+    "id": 102,
     "filename": "Sky Gardens - DIFC.XLSX",
     "extension": "XLSX",
     "tabs": 1,
@@ -3319,7 +1429,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Sky Gardens - DIFC.XLSX"
   },
   {
-    "id": 238,
+    "id": 103,
     "filename": "Sobha Sub Communities Master File.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -3333,7 +1443,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Sobha Sub Communities Master File.xlsx"
   },
   {
-    "id": 239,
+    "id": 104,
     "filename": "South_Bay_-_Dubai_South.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -3347,7 +1457,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/South_Bay_-_Dubai_South.xlsx"
   },
   {
-    "id": 240,
+    "id": 105,
     "filename": "The Fields.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -3361,7 +1471,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/The Fields.xlsx"
   },
   {
-    "id": 241,
+    "id": 106,
     "filename": "THE LANA.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -3375,7 +1485,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/THE LANA.xlsx"
   },
   {
-    "id": 242,
+    "id": 107,
     "filename": "THE VISIONS.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -3389,7 +1499,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/THE VISIONS.xlsx"
   },
   {
-    "id": 243,
+    "id": 108,
     "filename": "tiffeny tower.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -3403,7 +1513,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/tiffeny tower.xlsx"
   },
   {
-    "id": 244,
+    "id": 109,
     "filename": "towers  data.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -3417,7 +1527,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/towers  data.xlsx"
   },
   {
-    "id": 245,
+    "id": 110,
     "filename": "UNIT TYPES.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -3431,7 +1541,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/UNIT TYPES.xlsx"
   },
   {
-    "id": 246,
+    "id": 111,
     "filename": "V3 Tower - JLT.XLSX",
     "extension": "XLSX",
     "tabs": 1,
@@ -3445,7 +1555,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/V3 Tower - JLT.XLSX"
   },
   {
-    "id": 247,
+    "id": 112,
     "filename": "VINCENT AI 21052026.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -3459,7 +1569,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/VINCENT AI 21052026.xlsx"
   },
   {
-    "id": 248,
+    "id": 113,
     "filename": "Wadi Al Safa 5 (dlrc ) plots.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -3473,7 +1583,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Wadi Al Safa 5 (dlrc ) plots.xlsx"
   },
   {
-    "id": 249,
+    "id": 114,
     "filename": "West Burry Tower - Business Bay.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -3487,7 +1597,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/West Burry Tower - Business Bay.xlsx"
   },
   {
-    "id": 250,
+    "id": 115,
     "filename": "windsor tower.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -3501,21 +1611,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/windsor tower.xlsx"
   },
   {
-    "id": 251,
-    "filename": "Bu Kadra Plots.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 98,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 17204,
-    "size_formatted": "16.8 KB",
-    "date_modified": "2026-09-30 18:46",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Bu Kadra Plots.xlsx"
-  },
-  {
-    "id": 252,
+    "id": 116,
     "filename": "Deira Islands 2025.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -3529,7 +1625,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Deira Islands 2025.xlsx"
   },
   {
-    "id": 253,
+    "id": 117,
     "filename": "Jumeirah First Plots.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -3543,21 +1639,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah First Plots.xlsx"
   },
   {
-    "id": 254,
-    "filename": "La Mer Plots.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 101,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 22013,
-    "size_formatted": "21.5 KB",
-    "date_modified": "2026-09-30 18:46",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/La Mer Plots.xlsx"
-  },
-  {
-    "id": 255,
+    "id": 118,
     "filename": "Madinat Hind 2,3,4 Plots.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -3571,21 +1653,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Madinat Hind 2,3,4 Plots.xlsx"
   },
   {
-    "id": 256,
-    "filename": "Majan Plots.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 301,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 36016,
-    "size_formatted": "35.2 KB",
-    "date_modified": "2026-09-30 18:46",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Majan Plots.xlsx"
-  },
-  {
-    "id": 257,
+    "id": 119,
     "filename": "Meydan Avenue 1.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -3599,21 +1667,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Meydan Avenue 1.xlsx"
   },
   {
-    "id": 258,
-    "filename": "Meydan Plots New.xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 876,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 309601,
-    "size_formatted": "302.3 KB",
-    "date_modified": "2026-09-30 18:46",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Meydan Plots New.xlsx"
-  },
-  {
-    "id": 259,
+    "id": 120,
     "filename": "Palm Jebel Ali.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -3627,7 +1681,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Palm Jebel Ali.xlsx"
   },
   {
-    "id": 260,
+    "id": 121,
     "filename": "Al Barari (2025 PLOTS ONLY).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -3641,7 +1695,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Barari (2025 PLOTS ONLY).xlsx"
   },
   {
-    "id": 261,
+    "id": 122,
     "filename": "Arabian Ranches 1, 2, 3 (2025 PLOTS ONLY).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -3655,7 +1709,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Arabian Ranches 1, 2, 3 (2025 PLOTS ONLY).xlsx"
   },
   {
-    "id": 262,
+    "id": 123,
     "filename": "Arjan (2025 PLOTS ONLY).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -3669,7 +1723,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Arjan (2025 PLOTS ONLY).xlsx"
   },
   {
-    "id": 263,
+    "id": 124,
     "filename": "Business Bay (2025 PLOTS ONLY).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -3683,7 +1737,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Business Bay (2025 PLOTS ONLY).xlsx"
   },
   {
-    "id": 264,
+    "id": 125,
     "filename": "Damac Hills 1 (2025 PLOTS ONLY).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -3697,7 +1751,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac Hills 1 (2025 PLOTS ONLY).xlsx"
   },
   {
-    "id": 265,
+    "id": 126,
     "filename": "Damac Hills 2 (2025 PLOTS ONLY).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -3711,7 +1765,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac Hills 2 (2025 PLOTS ONLY).xlsx"
   },
   {
-    "id": 266,
+    "id": 127,
     "filename": "Damac Lagoon (2025 PLOTS ONLY).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -3725,7 +1779,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac Lagoon (2025 PLOTS ONLY).xlsx"
   },
   {
-    "id": 267,
+    "id": 128,
     "filename": "Downtown (2025 PLOTS ONLY).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -3739,7 +1793,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Downtown (2025 PLOTS ONLY).xlsx"
   },
   {
-    "id": 268,
+    "id": 129,
     "filename": "Dubai Hills (2025 PLOTS ONLY).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -3753,7 +1807,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Dubai Hills (2025 PLOTS ONLY).xlsx"
   },
   {
-    "id": 269,
+    "id": 130,
     "filename": "Dubai Marina (2025 PLOTS ONLY).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -3767,7 +1821,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Dubai Marina (2025 PLOTS ONLY).xlsx"
   },
   {
-    "id": 270,
+    "id": 131,
     "filename": "Dubai South (2025 PLOTS ONLY).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -3781,7 +1835,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Dubai South (2025 PLOTS ONLY).xlsx"
   },
   {
-    "id": 271,
+    "id": 132,
     "filename": "Emaar South (2025 Plots Only).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -3795,7 +1849,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Emaar South (2025 Plots Only).xlsx"
   },
   {
-    "id": 272,
+    "id": 133,
     "filename": "Emirates Living (2025 Plots Only).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -3809,7 +1863,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Emirates Living (2025 Plots Only).xlsx"
   },
   {
-    "id": 273,
+    "id": 134,
     "filename": "Furjan (2025 Plots Only).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -3823,7 +1877,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Furjan (2025 Plots Only).xlsx"
   },
   {
-    "id": 274,
+    "id": 135,
     "filename": "JLT (2025 Plots Only).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -3837,7 +1891,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/JLT (2025 Plots Only).xlsx"
   },
   {
-    "id": 275,
+    "id": 136,
     "filename": "Jumeirah Bay (2025 Plots Only).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -3851,7 +1905,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Bay (2025 Plots Only).xlsx"
   },
   {
-    "id": 276,
+    "id": 137,
     "filename": "Jumeirah Golf Estates (2025 Plots Only).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -3865,7 +1919,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Golf Estates (2025 Plots Only).xlsx"
   },
   {
-    "id": 277,
+    "id": 138,
     "filename": "Jumeirah Island (2025 Plots Only).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -3879,7 +1933,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Island (2025 Plots Only).xlsx"
   },
   {
-    "id": 278,
+    "id": 139,
     "filename": "Jumeirah Park (2025 Plots Only).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -3893,7 +1947,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Park (2025 Plots Only).xlsx"
   },
   {
-    "id": 279,
+    "id": 140,
     "filename": "JVC (2025 Plots Only).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -3907,7 +1961,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/JVC (2025 Plots Only).xlsx"
   },
   {
-    "id": 280,
+    "id": 141,
     "filename": "JVT (2025 Plots Only).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -3921,7 +1975,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/JVT (2025 Plots Only).xlsx"
   },
   {
-    "id": 281,
+    "id": 142,
     "filename": "Lakes (2025 Plots Only).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -3935,7 +1989,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Lakes (2025 Plots Only).xlsx"
   },
   {
-    "id": 282,
+    "id": 143,
     "filename": "Meydan (2025 Plots Only).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -3949,7 +2003,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Meydan (2025 Plots Only).xlsx"
   },
   {
-    "id": 283,
+    "id": 144,
     "filename": "Motor City (2025 Plots Only).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -3963,7 +2017,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Motor City (2025 Plots Only).xlsx"
   },
   {
-    "id": 284,
+    "id": 145,
     "filename": "Nad Al Shiba (2025 Plots Only).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -3977,7 +2031,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Nad Al Shiba (2025 Plots Only).xlsx"
   },
   {
-    "id": 285,
+    "id": 146,
     "filename": "Palm Jumeirah (2025 Plots Only).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -3991,7 +2045,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Palm Jumeirah (2025 Plots Only).xlsx"
   },
   {
-    "id": 286,
+    "id": 147,
     "filename": "Tilal Al Ghaf (2025 Plots Only).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -4005,7 +2059,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Tilal Al Ghaf (2025 Plots Only).xlsx"
   },
   {
-    "id": 287,
+    "id": 148,
     "filename": "Town Square (2025 Plots Only).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -4019,7 +2073,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Town Square (2025 Plots Only).xlsx"
   },
   {
-    "id": 288,
+    "id": 149,
     "filename": "Azizi riviera 59 (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -4033,7 +2087,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Azizi riviera 59 (1).xlsx"
   },
   {
-    "id": 289,
+    "id": 150,
     "filename": "Binghatti Aurora.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -4047,7 +2101,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Binghatti Aurora.xlsx"
   },
   {
-    "id": 290,
+    "id": 151,
     "filename": "Binghatti Ivory.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -4061,7 +2115,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Binghatti Ivory.xlsx"
   },
   {
-    "id": 291,
+    "id": 152,
     "filename": "Binghatti phantom.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -4075,7 +2129,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Binghatti phantom.xlsx"
   },
   {
-    "id": 292,
+    "id": 153,
     "filename": "Binghatti royal.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -4089,7 +2143,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Binghatti royal.xlsx"
   },
   {
-    "id": 293,
+    "id": 154,
     "filename": "Maple-V-1.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -4103,7 +2157,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Maple-V-1.xlsx"
   },
   {
-    "id": 294,
+    "id": 155,
     "filename": "Palace Residences - North.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -4117,7 +2171,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Palace Residences - North.xlsx"
   },
   {
-    "id": 295,
+    "id": 156,
     "filename": "SAMANA SANTORINI.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -4131,7 +2185,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/SAMANA SANTORINI.xlsx"
   },
   {
-    "id": 296,
+    "id": 157,
     "filename": "~\ufffdTilal Al Ghaf - Aura_Harmony_Alaya.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -4145,7 +2199,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/~\ufffdTilal Al Ghaf - Aura_Harmony_Alaya.xlsx"
   },
   {
-    "id": 297,
+    "id": 158,
     "filename": "A Ranches 3 Elie Saab & Caya-1.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -4159,7 +2213,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/A Ranches 3 Elie Saab & Caya-1.xlsx"
   },
   {
-    "id": 298,
+    "id": 159,
     "filename": "A Ranches 3-.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -4173,7 +2227,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/A Ranches 3-.xlsx"
   },
   {
-    "id": 299,
+    "id": 160,
     "filename": "Address Residences Zabeel.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -4187,7 +2241,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Address Residences Zabeel.xlsx"
   },
   {
-    "id": 300,
+    "id": 161,
     "filename": "ATHLON_1.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -4201,7 +2255,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/ATHLON_1.xlsx"
   },
   {
-    "id": 301,
+    "id": 162,
     "filename": "ATHLON_2.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -4215,7 +2269,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/ATHLON_2.xlsx"
   },
   {
-    "id": 302,
+    "id": 163,
     "filename": "Bellevue.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -4229,7 +2283,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Bellevue.xlsx"
   },
   {
-    "id": 303,
+    "id": 164,
     "filename": "Boulevard Plaza.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -4243,21 +2297,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Boulevard Plaza.xlsx"
   },
   {
-    "id": 304,
-    "filename": "Bu Kadra Plots.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 98,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 17076,
-    "size_formatted": "16.7 KB",
-    "date_modified": "2026-05-08 11:44",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Bu Kadra Plots.xlsx"
-  },
-  {
-    "id": 305,
+    "id": 165,
     "filename": "Burj Crown.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -4271,7 +2311,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Burj Crown.xlsx"
   },
   {
-    "id": 306,
+    "id": 166,
     "filename": "Burj Lake Hotel - The Address DownTown & THE DUBAI MALL RESIDENCES.xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -4285,7 +2325,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Burj Lake Hotel - The Address DownTown & THE DUBAI MALL RESIDENCES.xlsx"
   },
   {
-    "id": 307,
+    "id": 167,
     "filename": "Burj Royale.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -4299,7 +2339,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Burj Royale.xlsx"
   },
   {
-    "id": 308,
+    "id": 168,
     "filename": "Canal Front 2025.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -4313,7 +2353,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Canal Front 2025.xlsx"
   },
   {
-    "id": 309,
+    "id": 169,
     "filename": "City Center Residences.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -4327,7 +2367,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/City Center Residences.xlsx"
   },
   {
-    "id": 310,
+    "id": 170,
     "filename": "Creek Crescent.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -4341,7 +2381,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Creek Crescent.xlsx"
   },
   {
-    "id": 311,
+    "id": 171,
     "filename": "Damac Lagoons.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -4355,7 +2395,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac Lagoons.xlsx"
   },
   {
-    "id": 312,
+    "id": 172,
     "filename": "DAMAC SUN CITY.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -4369,21 +2409,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/DAMAC SUN CITY.xlsx"
   },
   {
-    "id": 313,
-    "filename": "Deira Islands 2025.xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 574,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 60054,
-    "size_formatted": "58.6 KB",
-    "date_modified": "2026-05-08 11:44",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Deira Islands 2025.xlsx"
-  },
-  {
-    "id": 314,
+    "id": 173,
     "filename": "Downtown Views.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -4397,21 +2423,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Downtown Views.xlsx"
   },
   {
-    "id": 315,
-    "filename": "Dubai silicon oasis 2025.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 1149,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 131570,
-    "size_formatted": "128.5 KB",
-    "date_modified": "2026-05-08 11:44",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Dubai silicon oasis 2025.xlsx"
-  },
-  {
-    "id": 316,
+    "id": 174,
     "filename": "Dubai South.xlsx",
     "extension": "XLSX",
     "tabs": 18,
@@ -4425,7 +2437,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Dubai South.xlsx"
   },
   {
-    "id": 317,
+    "id": 175,
     "filename": "Emaar Oasis 2025.xlsx",
     "extension": "XLSX",
     "tabs": 5,
@@ -4439,7 +2451,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Emaar Oasis 2025.xlsx"
   },
   {
-    "id": 318,
+    "id": 176,
     "filename": "Expo City Valley.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -4453,7 +2465,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Expo City Valley.xlsx"
   },
   {
-    "id": 319,
+    "id": 177,
     "filename": "Exquisite Living Residences.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -4467,7 +2479,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Exquisite Living Residences.xlsx"
   },
   {
-    "id": 320,
+    "id": 178,
     "filename": "Fairway Villas - Dubai South.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -4481,7 +2493,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Fairway Villas - Dubai South.xlsx"
   },
   {
-    "id": 321,
+    "id": 179,
     "filename": "Fairway Villas 3- Dubai South.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -4495,7 +2507,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Fairway Villas 3- Dubai South.xlsx"
   },
   {
-    "id": 322,
+    "id": 180,
     "filename": "Four Seasons.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -4509,7 +2521,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Four Seasons.xlsx"
   },
   {
-    "id": 323,
+    "id": 181,
     "filename": "Golf Acres - Dubai South.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -4523,7 +2535,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Golf Acres - Dubai South.xlsx"
   },
   {
-    "id": 324,
+    "id": 182,
     "filename": "Golf Dale - Dubai South.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -4537,7 +2549,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Golf Dale - Dubai South.xlsx"
   },
   {
-    "id": 325,
+    "id": 183,
     "filename": "Golf Edge - Dubai South.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -4551,7 +2563,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Golf Edge - Dubai South.xlsx"
   },
   {
-    "id": 326,
+    "id": 184,
     "filename": "Golf Lane - Dubai South.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -4565,7 +2577,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Golf Lane - Dubai South.xlsx"
   },
   {
-    "id": 327,
+    "id": 185,
     "filename": "Golf Links - Dubai South.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -4579,7 +2591,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Golf Links - Dubai South.xlsx"
   },
   {
-    "id": 328,
+    "id": 186,
     "filename": "Golf Point - Dubai South.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -4593,7 +2605,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Golf Point - Dubai South.xlsx"
   },
   {
-    "id": 329,
+    "id": 187,
     "filename": "Grand Polo.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -4607,7 +2619,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Grand Polo.xlsx"
   },
   {
-    "id": 330,
+    "id": 188,
     "filename": "Grande.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -4621,7 +2633,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Grande.xlsx"
   },
   {
-    "id": 331,
+    "id": 189,
     "filename": "Greenridge - Dubai South.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -4635,7 +2647,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Greenridge - Dubai South.xlsx"
   },
   {
-    "id": 332,
+    "id": 190,
     "filename": "Greenspoint - Dubai South.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -4649,7 +2661,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Greenspoint - Dubai South.xlsx"
   },
   {
-    "id": 333,
+    "id": 191,
     "filename": "Greenville - Dubai South.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -4663,7 +2675,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Greenville - Dubai South.xlsx"
   },
   {
-    "id": 334,
+    "id": 192,
     "filename": "Greenway - Dubai South.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -4677,7 +2689,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Greenway - Dubai South.xlsx"
   },
   {
-    "id": 335,
+    "id": 193,
     "filename": "Haven Ferns By Aldar.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -4691,7 +2703,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Haven Ferns By Aldar.xlsx"
   },
   {
-    "id": 336,
+    "id": 194,
     "filename": "Haven Glade By Aldar.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -4705,7 +2717,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Haven Glade By Aldar.xlsx"
   },
   {
-    "id": 337,
+    "id": 195,
     "filename": "Haven Serenity Tranquility Sanctuary By Aldar.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -4719,7 +2731,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Haven Serenity Tranquility Sanctuary By Aldar.xlsx"
   },
   {
-    "id": 338,
+    "id": 196,
     "filename": "Holland Gardens.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -4733,7 +2745,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Holland Gardens.xlsx"
   },
   {
-    "id": 339,
+    "id": 197,
     "filename": "Jouri Hills.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -4747,21 +2759,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jouri Hills.xlsx"
   },
   {
-    "id": 340,
-    "filename": "Jumeirah First Plots.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 1627,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 176953,
-    "size_formatted": "172.8 KB",
-    "date_modified": "2026-05-08 11:44",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah First Plots.xlsx"
-  },
-  {
-    "id": 341,
+    "id": 198,
     "filename": "Kensington Waters.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -4775,21 +2773,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Kensington Waters.xlsx"
   },
   {
-    "id": 342,
-    "filename": "La Mer Plots.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 101,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 22030,
-    "size_formatted": "21.5 KB",
-    "date_modified": "2026-05-08 11:44",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/La Mer Plots.xlsx"
-  },
-  {
-    "id": 343,
+    "id": 199,
     "filename": "La Tilia - Villanova.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -4803,7 +2787,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/La Tilia - Villanova.xlsx"
   },
   {
-    "id": 344,
+    "id": 200,
     "filename": "Lime Gardens.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -4817,7 +2801,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Lime Gardens.xlsx"
   },
   {
-    "id": 345,
+    "id": 201,
     "filename": "Lunaria.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -4831,7 +2815,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Lunaria.xlsx"
   },
   {
-    "id": 346,
+    "id": 202,
     "filename": "Luxur Tower - Imtiaz.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -4845,35 +2829,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Luxur Tower - Imtiaz.xlsx"
   },
   {
-    "id": 347,
-    "filename": "Madinat Hind 2,3,4 Plots.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 15838,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 1037715,
-    "size_formatted": "1013.4 KB",
-    "date_modified": "2026-05-08 11:44",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Madinat Hind 2,3,4 Plots.xlsx"
-  },
-  {
-    "id": 348,
-    "filename": "Majan Plots.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 301,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 36021,
-    "size_formatted": "35.2 KB",
-    "date_modified": "2026-05-08 11:44",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Majan Plots.xlsx"
-  },
-  {
-    "id": 349,
+    "id": 203,
     "filename": "Mangrove Residences Expo city.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -4887,21 +2843,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Mangrove Residences Expo city.xlsx"
   },
   {
-    "id": 350,
-    "filename": "Meydan Plots New.xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 876,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 309601,
-    "size_formatted": "302.3 KB",
-    "date_modified": "2026-05-08 11:44",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Meydan Plots New.xlsx"
-  },
-  {
-    "id": 351,
+    "id": 204,
     "filename": "One Canal.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -4915,7 +2857,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/One Canal.xlsx"
   },
   {
-    "id": 352,
+    "id": 205,
     "filename": "One Zabeel 2025 New.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -4929,7 +2871,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/One Zabeel 2025 New.xlsx"
   },
   {
-    "id": 353,
+    "id": 206,
     "filename": "One Zabeel 2025.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -4943,7 +2885,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/One Zabeel 2025.xlsx"
   },
   {
-    "id": 354,
+    "id": 207,
     "filename": "Palm Jebel Ali 2025 (1).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -4957,7 +2899,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Palm Jebel Ali 2025 (1).xlsx"
   },
   {
-    "id": 355,
+    "id": 208,
     "filename": "Palm Jebel Ali 2025.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -4971,7 +2913,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Palm Jebel Ali 2025.xlsx"
   },
   {
-    "id": 356,
+    "id": 209,
     "filename": "Pearl House - Imtiaz.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -4985,7 +2927,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Pearl House - Imtiaz.xlsx"
   },
   {
-    "id": 357,
+    "id": 210,
     "filename": "Ranim .xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -4999,7 +2941,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Ranim .xlsx"
   },
   {
-    "id": 358,
+    "id": 211,
     "filename": "Reportage Village.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -5013,7 +2955,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Reportage Village.xlsx"
   },
   {
-    "id": 359,
+    "id": 212,
     "filename": "Rest of Downtown.xlsx",
     "extension": "XLSX",
     "tabs": 7,
@@ -5027,7 +2969,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Rest of Downtown.xlsx"
   },
   {
-    "id": 360,
+    "id": 213,
     "filename": "Sky Residences Expo city (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -5041,7 +2983,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Sky Residences Expo city (1).xlsx"
   },
   {
-    "id": 361,
+    "id": 214,
     "filename": "Sky Residences Expo city.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -5055,7 +2997,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Sky Residences Expo city.xlsx"
   },
   {
-    "id": 362,
+    "id": 215,
     "filename": "Sobha Creek Vistas Grande.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -5069,7 +3011,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Sobha Creek Vistas Grande.xlsx"
   },
   {
-    "id": 363,
+    "id": 216,
     "filename": "Sobha Hartland Crest.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -5083,7 +3025,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Sobha Hartland Crest.xlsx"
   },
   {
-    "id": 364,
+    "id": 217,
     "filename": "South Bay - Dubai South.xlsx",
     "extension": "XLSX",
     "tabs": 6,
@@ -5097,7 +3039,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/South Bay - Dubai South.xlsx"
   },
   {
-    "id": 365,
+    "id": 218,
     "filename": "St. Regis Downtown.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -5111,7 +3053,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/St. Regis Downtown.xlsx"
   },
   {
-    "id": 366,
+    "id": 219,
     "filename": "The 118.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -5125,7 +3067,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/The 118.xlsx"
   },
   {
-    "id": 367,
+    "id": 220,
     "filename": "The Oasis - Mirage.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -5139,7 +3081,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/The Oasis - Mirage.xlsx"
   },
   {
-    "id": 368,
+    "id": 221,
     "filename": "THE REGENT.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -5153,7 +3095,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/THE REGENT.xlsx"
   },
   {
-    "id": 369,
+    "id": 222,
     "filename": "THE S TOWER.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -5167,7 +3109,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/THE S TOWER.xlsx"
   },
   {
-    "id": 370,
+    "id": 223,
     "filename": "The Valley - Venera.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -5181,7 +3123,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/The Valley - Venera.xlsx"
   },
   {
-    "id": 371,
+    "id": 224,
     "filename": "The Valley .xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -5195,7 +3137,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/The Valley .xlsx"
   },
   {
-    "id": 372,
+    "id": 225,
     "filename": "The Valley (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -5209,7 +3151,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/The Valley (1).xlsx"
   },
   {
-    "id": 373,
+    "id": 226,
     "filename": "The Valley (2).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -5223,7 +3165,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/The Valley (2).xlsx"
   },
   {
-    "id": 374,
+    "id": 227,
     "filename": "The_Hamilton_-_Townsquare_.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -5237,7 +3179,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/The_Hamilton_-_Townsquare_.xlsx"
   },
   {
-    "id": 375,
+    "id": 228,
     "filename": "Tilal Al Ghaf - Aura_Harmony_Alaya.xlsx",
     "extension": "XLSX",
     "tabs": 5,
@@ -5251,7 +3193,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Tilal Al Ghaf - Aura_Harmony_Alaya.xlsx"
   },
   {
-    "id": 376,
+    "id": 229,
     "filename": "Tilal Al Ghaf - ELAN.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -5265,7 +3207,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Tilal Al Ghaf - ELAN.xlsx"
   },
   {
-    "id": 377,
+    "id": 230,
     "filename": "TOWNSQUARE.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -5279,7 +3221,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/TOWNSQUARE.xlsx"
   },
   {
-    "id": 378,
+    "id": 231,
     "filename": "Westwood Grande II - Imtiaz.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -5293,7 +3235,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Westwood Grande II - Imtiaz.xlsx"
   },
   {
-    "id": 379,
+    "id": 232,
     "filename": "ELYSEE.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -5307,7 +3249,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/ELYSEE.xlsx"
   },
   {
-    "id": 380,
+    "id": 233,
     "filename": "LEVANTO.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -5321,7 +3263,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/LEVANTO.xlsx"
   },
   {
-    "id": 381,
+    "id": 234,
     "filename": "MAR CASA.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -5335,7 +3277,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/MAR CASA.xlsx"
   },
   {
-    "id": 382,
+    "id": 235,
     "filename": "THE COVE.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -5349,21 +3291,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/THE COVE.xlsx"
   },
   {
-    "id": 383,
-    "filename": "TownSquare.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 21454,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 1422125,
-    "size_formatted": "1.36 MB",
-    "date_modified": "2026-05-08 11:44",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/TownSquare.xlsx"
-  },
-  {
-    "id": 384,
+    "id": 236,
     "filename": "Arabian Ranches New  (1) (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -5377,7 +3305,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Arabian Ranches New  (1) (1).xlsx"
   },
   {
-    "id": 385,
+    "id": 237,
     "filename": "Athlon by aldar with contact 2026.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -5391,7 +3319,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Athlon by aldar with contact 2026.xlsx"
   },
   {
-    "id": 386,
+    "id": 238,
     "filename": "Avenue Residence 1 ,A. RESIDENCE 2 , A.R Three.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -5405,7 +3333,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Avenue Residence 1 ,A. RESIDENCE 2 , A.R Three.xlsx"
   },
   {
-    "id": 387,
+    "id": 239,
     "filename": "Bayview Emaar beach.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -5419,7 +3347,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Bayview Emaar beach.xlsx"
   },
   {
-    "id": 388,
+    "id": 240,
     "filename": "Bugatti Residences Dubai 2026-1.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -5433,7 +3361,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Bugatti Residences Dubai 2026-1.xlsx"
   },
   {
-    "id": 389,
+    "id": 241,
     "filename": "Business Bay F2026.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -5447,7 +3375,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Business Bay F2026.xlsx"
   },
   {
-    "id": 390,
+    "id": 242,
     "filename": "Chic tower Business Bay.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -5461,7 +3389,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Chic tower Business Bay.xlsx"
   },
   {
-    "id": 391,
+    "id": 243,
     "filename": "DAMAC Islands  (2).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -5475,21 +3403,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/DAMAC Islands  (2).xlsx"
   },
   {
-    "id": 392,
-    "filename": "Damac Lagoons.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 6686,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 386595,
-    "size_formatted": "377.5 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac Lagoons.xlsx"
-  },
-  {
-    "id": 393,
+    "id": 244,
     "filename": "Dubai silicon oasis 2026.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -5503,7 +3417,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Dubai silicon oasis 2026.xlsx"
   },
   {
-    "id": 394,
+    "id": 245,
     "filename": "Ellington Dubai hill.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -5517,7 +3431,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Ellington Dubai hill.xlsx"
   },
   {
-    "id": 395,
+    "id": 246,
     "filename": "Ghafwoods Distrikt New Phase .xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -5531,7 +3445,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Ghafwoods Distrikt New Phase .xlsx"
   },
   {
-    "id": 396,
+    "id": 247,
     "filename": "Grand Polo-2 with contact 2026.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -5545,21 +3459,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Grand Polo-2 with contact 2026.xlsx"
   },
   {
-    "id": 397,
-    "filename": "La Tilia - Villanova.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 376,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 21316,
-    "size_formatted": "20.8 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/La Tilia - Villanova.xlsx"
-  },
-  {
-    "id": 398,
+    "id": 248,
     "filename": "Oia residence Motor City.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -5573,35 +3473,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Oia residence Motor City.xlsx"
   },
   {
-    "id": 399,
-    "filename": "South Bay - Dubai South.xlsx",
-    "extension": "XLSX",
-    "tabs": 6,
-    "accepted_rows": 1369,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 31243,
-    "size_formatted": "30.5 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/South Bay - Dubai South.xlsx"
-  },
-  {
-    "id": 400,
-    "filename": "The Valley - Venera.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 1159,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 33061,
-    "size_formatted": "32.3 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/The Valley - Venera.xlsx"
-  },
-  {
-    "id": 401,
+    "id": 249,
     "filename": "Baygrove  leads.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -5615,7 +3487,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Baygrove  leads.xlsx"
   },
   {
-    "id": 402,
+    "id": 250,
     "filename": "Binghatti Leads-1.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -5629,21 +3501,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Binghatti Leads-1.xlsx"
   },
   {
-    "id": 403,
-    "filename": "DAMAC Islands  (2).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 227,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 21614,
-    "size_formatted": "21.1 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/DAMAC Islands  (2).xlsx"
-  },
-  {
-    "id": 404,
+    "id": 251,
     "filename": "Flare By Binghatti Leads.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -5657,7 +3515,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Flare By Binghatti Leads.xlsx"
   },
   {
-    "id": 405,
+    "id": 252,
     "filename": "Leads 2026 Fresh.xlsx",
     "extension": "XLSX",
     "tabs": 6,
@@ -5671,7 +3529,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Leads 2026 Fresh.xlsx"
   },
   {
-    "id": 406,
+    "id": 253,
     "filename": "Leads 2026 Updated-1.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -5685,7 +3543,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Leads 2026 Updated-1.xlsx"
   },
   {
-    "id": 407,
+    "id": 254,
     "filename": "Leads JVC-1.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -5699,7 +3557,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Leads JVC-1.xlsx"
   },
   {
-    "id": 408,
+    "id": 255,
     "filename": "rosehill by emaar leads .xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -5713,7 +3571,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/rosehill by emaar leads .xlsx"
   },
   {
-    "id": 409,
+    "id": 256,
     "filename": "The Valley ELWA.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -5727,7 +3585,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/The Valley ELWA.xlsx"
   },
   {
-    "id": 410,
+    "id": 257,
     "filename": "The Valley Riviera Semi Detached .xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -5741,7 +3599,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/The Valley Riviera Semi Detached .xlsx"
   },
   {
-    "id": 411,
+    "id": 258,
     "filename": "Arada Masaar Leads 2026.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -5755,7 +3613,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Arada Masaar Leads 2026.xlsx"
   },
   {
-    "id": 412,
+    "id": 259,
     "filename": "Baygrove By Nakheel Dubai Islands leads.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -5769,7 +3627,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Baygrove By Nakheel Dubai Islands leads.xlsx"
   },
   {
-    "id": 413,
+    "id": 260,
     "filename": "Baygrove DI.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -5783,7 +3641,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Baygrove DI.xlsx"
   },
   {
-    "id": 414,
+    "id": 261,
     "filename": "Binghatti Sky Blade.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -5797,7 +3655,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Binghatti Sky Blade.xlsx"
   },
   {
-    "id": 415,
+    "id": 262,
     "filename": "breeze 02-3_2026.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -5811,7 +3669,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/breeze 02-3_2026.xlsx"
   },
   {
-    "id": 416,
+    "id": 263,
     "filename": "Damac Island Leads.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -5825,7 +3683,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac Island Leads.xlsx"
   },
   {
-    "id": 417,
+    "id": 264,
     "filename": "DAMAC Islands  (2)-1.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -5839,7 +3697,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/DAMAC Islands  (2)-1.xlsx"
   },
   {
-    "id": 418,
+    "id": 265,
     "filename": "Danube Apartments UK 2026 Leads.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -5853,7 +3711,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Danube Apartments UK 2026 Leads.xlsx"
   },
   {
-    "id": 419,
+    "id": 266,
     "filename": "Emaar Heights Leads.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -5867,7 +3725,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Emaar Heights Leads.xlsx"
   },
   {
-    "id": 420,
+    "id": 267,
     "filename": "Emaar Oasisi Leads.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -5881,21 +3739,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Emaar Oasisi Leads.xlsx"
   },
   {
-    "id": 421,
-    "filename": "Flare By Binghatti Leads.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 89,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 13791,
-    "size_formatted": "13.5 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Flare By Binghatti Leads.xlsx"
-  },
-  {
-    "id": 422,
+    "id": 268,
     "filename": "Generic - Campaign Leads.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -5909,7 +3753,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Generic - Campaign Leads.xlsx"
   },
   {
-    "id": 423,
+    "id": 269,
     "filename": "Ghafwoods Distrikt New Phase -1.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -5923,7 +3767,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Ghafwoods Distrikt New Phase -1.xlsx"
   },
   {
-    "id": 424,
+    "id": 270,
     "filename": "Grandpolo.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -5937,7 +3781,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Grandpolo.xlsx"
   },
   {
-    "id": 425,
+    "id": 271,
     "filename": "Greenz By Danube Leads.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -5951,7 +3795,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Greenz By Danube Leads.xlsx"
   },
   {
-    "id": 426,
+    "id": 272,
     "filename": "Jebel Ali Leads.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -5965,21 +3809,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jebel Ali Leads.xlsx"
   },
   {
-    "id": 427,
-    "filename": "Leads 2026 Updated-1.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 7287,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 468361,
-    "size_formatted": "457.4 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Leads 2026 Updated-1.xlsx"
-  },
-  {
-    "id": 428,
+    "id": 273,
     "filename": "Leads data 3.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -5993,21 +3823,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Leads data 3.xlsx"
   },
   {
-    "id": 429,
-    "filename": "Leads JVC-1.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 5404,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 351320,
-    "size_formatted": "343.1 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Leads JVC-1.xlsx"
-  },
-  {
-    "id": 430,
+    "id": 274,
     "filename": "NAS gardens.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -6021,7 +3837,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/NAS gardens.xlsx"
   },
   {
-    "id": 431,
+    "id": 275,
     "filename": "Ora Bayn Ghantoot - Europe-UAE 2026 Leads.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -6035,7 +3851,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Ora Bayn Ghantoot - Europe-UAE 2026 Leads.xlsx"
   },
   {
-    "id": 432,
+    "id": 276,
     "filename": "Passo Beyond - Europe 2026 Leads.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -6049,7 +3865,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Passo Beyond - Europe 2026 Leads.xlsx"
   },
   {
-    "id": 433,
+    "id": 277,
     "filename": "PeacHome Skyline - DLRC Leads 2026.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -6063,7 +3879,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/PeacHome Skyline - DLRC Leads 2026.xlsx"
   },
   {
-    "id": 434,
+    "id": 278,
     "filename": "Real Estate Buyer\ufffdInvestors data  bayut.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -6077,35 +3893,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Real Estate Buyer\ufffdInvestors data  bayut.xlsx"
   },
   {
-    "id": 435,
-    "filename": "rosehill by emaar leads .xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 252,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 22214,
-    "size_formatted": "21.7 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/rosehill by emaar leads .xlsx"
-  },
-  {
-    "id": 436,
-    "filename": "The Valley ELWA.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 34,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 10632,
-    "size_formatted": "10.4 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/The Valley ELWA.xlsx"
-  },
-  {
-    "id": 437,
+    "id": 279,
     "filename": "The Valley.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -6119,7 +3907,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/The Valley.xlsx"
   },
   {
-    "id": 438,
+    "id": 280,
     "filename": "Tilal Binghatti Leads.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -6133,7 +3921,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Tilal Binghatti Leads.xlsx"
   },
   {
-    "id": 439,
+    "id": 281,
     "filename": "USA LEADS MAR 2026.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -6147,7 +3935,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/USA LEADS MAR 2026.xlsx"
   },
   {
-    "id": 440,
+    "id": 282,
     "filename": "~\ufffdDamac Lagoon New (2).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -6161,7 +3949,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/~\ufffdDamac Lagoon New (2).xlsx"
   },
   {
-    "id": 441,
+    "id": 283,
     "filename": "Arabian Ranches New  (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -6175,7 +3963,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Arabian Ranches New  (1).xlsx"
   },
   {
-    "id": 442,
+    "id": 284,
     "filename": "Arjan New (1).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -6189,7 +3977,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Arjan New (1).xlsx"
   },
   {
-    "id": 443,
+    "id": 285,
     "filename": "Bararri New xlsx (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -6203,7 +3991,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Bararri New xlsx (1).xlsx"
   },
   {
-    "id": 444,
+    "id": 286,
     "filename": "Bluewaters New (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -6217,7 +4005,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Bluewaters New (1).xlsx"
   },
   {
-    "id": 445,
+    "id": 287,
     "filename": "Business Bay New (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -6231,7 +4019,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Business Bay New (1).xlsx"
   },
   {
-    "id": 446,
+    "id": 288,
     "filename": "City Walk New (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -6245,7 +4033,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/City Walk New (1).xlsx"
   },
   {
-    "id": 447,
+    "id": 289,
     "filename": "Creek New (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -6259,7 +4047,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Creek New (1).xlsx"
   },
   {
-    "id": 448,
+    "id": 290,
     "filename": "D1.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -6273,7 +4061,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/D1.xlsx"
   },
   {
-    "id": 449,
+    "id": 291,
     "filename": "Damac Hills 1 New (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -6287,7 +4075,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac Hills 1 New (1).xlsx"
   },
   {
-    "id": 450,
+    "id": 292,
     "filename": "Damac Hills 2 New (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -6301,7 +4089,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac Hills 2 New (1).xlsx"
   },
   {
-    "id": 451,
+    "id": 293,
     "filename": "Damac Lagoon New (2).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -6315,7 +4103,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac Lagoon New (2).xlsx"
   },
   {
-    "id": 452,
+    "id": 294,
     "filename": "Downtown New (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -6329,7 +4117,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Downtown New (1).xlsx"
   },
   {
-    "id": 453,
+    "id": 295,
     "filename": "Dubai Hills New (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -6343,7 +4131,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Dubai Hills New (1).xlsx"
   },
   {
-    "id": 454,
+    "id": 296,
     "filename": "Dubai South New (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -6357,7 +4145,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Dubai South New (1).xlsx"
   },
   {
-    "id": 455,
+    "id": 297,
     "filename": "Emaar BeachFront Ne.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -6371,7 +4159,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Emaar BeachFront Ne.xlsx"
   },
   {
-    "id": 456,
+    "id": 298,
     "filename": "Emaar South New (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -6385,7 +4173,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Emaar South New (1).xlsx"
   },
   {
-    "id": 457,
+    "id": 299,
     "filename": "Emirates Living.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -6399,7 +4187,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Emirates Living.xlsx"
   },
   {
-    "id": 458,
+    "id": 300,
     "filename": "Furjan New  (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -6413,7 +4201,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Furjan New  (1).xlsx"
   },
   {
-    "id": 459,
+    "id": 301,
     "filename": "JBR New (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -6427,7 +4215,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/JBR New (1).xlsx"
   },
   {
-    "id": 460,
+    "id": 302,
     "filename": "JGE New (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -6441,7 +4229,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/JGE New (1).xlsx"
   },
   {
-    "id": 461,
+    "id": 303,
     "filename": "JLT New (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -6455,21 +4243,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/JLT New (1).xlsx"
   },
   {
-    "id": 462,
-    "filename": "Jumeirah Bay New (1).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 220,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 19308,
-    "size_formatted": "18.9 KB",
-    "date_modified": "2026-05-08 11:44",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Bay New (1).xlsx"
-  },
-  {
-    "id": 463,
+    "id": 304,
     "filename": "jumeirah island.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -6483,7 +4257,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/jumeirah island.xlsx"
   },
   {
-    "id": 464,
+    "id": 305,
     "filename": "JUMEIRAH_HEIGHTS.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -6497,7 +4271,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/JUMEIRAH_HEIGHTS.xlsx"
   },
   {
-    "id": 465,
+    "id": 306,
     "filename": "JUMEIRAH_PARK.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -6511,7 +4285,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/JUMEIRAH_PARK.xlsx"
   },
   {
-    "id": 466,
+    "id": 307,
     "filename": "jvc.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -6525,7 +4299,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/jvc.xlsx"
   },
   {
-    "id": 467,
+    "id": 308,
     "filename": "jvt.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -6539,7 +4313,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/jvt.xlsx"
   },
   {
-    "id": 468,
+    "id": 309,
     "filename": "Lakes.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -6553,7 +4327,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Lakes.xlsx"
   },
   {
-    "id": 469,
+    "id": 310,
     "filename": "Marina.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -6567,7 +4341,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Marina.xlsx"
   },
   {
-    "id": 470,
+    "id": 311,
     "filename": "Mira.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -6581,7 +4355,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Mira.xlsx"
   },
   {
-    "id": 471,
+    "id": 312,
     "filename": "MJL.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -6595,7 +4369,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/MJL.xlsx"
   },
   {
-    "id": 472,
+    "id": 313,
     "filename": "Motor City.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -6609,7 +4383,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Motor City.xlsx"
   },
   {
-    "id": 473,
+    "id": 314,
     "filename": "murroj al furjan.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -6623,7 +4397,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/murroj al furjan.xlsx"
   },
   {
-    "id": 474,
+    "id": 315,
     "filename": "NadAlShiba.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -6637,7 +4411,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/NadAlShiba.xlsx"
   },
   {
-    "id": 475,
+    "id": 316,
     "filename": "palm.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -6651,7 +4425,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/palm.xlsx"
   },
   {
-    "id": 476,
+    "id": 317,
     "filename": "Port De Lemar.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -6665,7 +4439,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Port De Lemar.xlsx"
   },
   {
-    "id": 477,
+    "id": 318,
     "filename": "tilal al ghaf.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -6679,21 +4453,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/tilal al ghaf.xlsx"
   },
   {
-    "id": 478,
-    "filename": "TOWNSQUARE.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 33503,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 2898801,
-    "size_formatted": "2.76 MB",
-    "date_modified": "2026-05-08 11:44",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/TOWNSQUARE.xlsx"
-  },
-  {
-    "id": 479,
+    "id": 319,
     "filename": "VictoryHeights.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -6707,7 +4467,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/VictoryHeights.xlsx"
   },
   {
-    "id": 480,
+    "id": 320,
     "filename": "Copy of leads 2025(1).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -6721,7 +4481,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Copy of leads 2025(1).xlsx"
   },
   {
-    "id": 481,
+    "id": 321,
     "filename": "email-leads -.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -6735,7 +4495,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/email-leads -.xlsx"
   },
   {
-    "id": 482,
+    "id": 322,
     "filename": "email-leads -2.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -6749,7 +4509,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/email-leads -2.xlsx"
   },
   {
-    "id": 483,
+    "id": 323,
     "filename": "email-leads 3.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -6763,21 +4523,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/email-leads 3.xlsx"
   },
   {
-    "id": 484,
-    "filename": "GREENLIST.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 3138,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 253222,
-    "size_formatted": "247.3 KB",
-    "date_modified": "2025-08-03 01:08",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/GREENLIST.xlsx"
-  },
-  {
-    "id": 485,
+    "id": 324,
     "filename": "phone-leads - 3.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -6791,7 +4537,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/phone-leads - 3.xlsx"
   },
   {
-    "id": 486,
+    "id": 325,
     "filename": "phone-leads.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -6805,7 +4551,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/phone-leads.xlsx"
   },
   {
-    "id": 487,
+    "id": 326,
     "filename": "Sales Email Lead - Coast Real Estate.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -6819,7 +4565,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Sales Email Lead - Coast Real Estate.xlsx"
   },
   {
-    "id": 488,
+    "id": 327,
     "filename": "Sales Email Leads - Arthur Mackenzie RE.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -6833,7 +4579,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Sales Email Leads - Arthur Mackenzie RE.xlsx"
   },
   {
-    "id": 489,
+    "id": 328,
     "filename": "11.118.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -6847,7 +4593,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/11.118.xlsx"
   },
   {
-    "id": 490,
+    "id": 329,
     "filename": "11.120.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -6861,7 +4607,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/11.120.xlsx"
   },
   {
-    "id": 491,
+    "id": 330,
     "filename": "14.11erehomes.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -6875,7 +4621,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/14.11erehomes.xlsx"
   },
   {
-    "id": 492,
+    "id": 331,
     "filename": "14.11globx.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -6889,7 +4635,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/14.11globx.xlsx"
   },
   {
-    "id": 493,
+    "id": 332,
     "filename": "15.11salwa2.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -6903,7 +4649,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/15.11salwa2.xlsx"
   },
   {
-    "id": 494,
+    "id": 333,
     "filename": "23.113.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -6917,7 +4663,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/23.113.xlsx"
   },
   {
-    "id": 495,
+    "id": 334,
     "filename": "23.115.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -6931,7 +4677,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/23.115.xlsx"
   },
   {
-    "id": 496,
+    "id": 335,
     "filename": "24.112.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -6945,7 +4691,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/24.112.xlsx"
   },
   {
-    "id": 497,
+    "id": 336,
     "filename": "24.114.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -6959,7 +4705,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/24.114.xlsx"
   },
   {
-    "id": 498,
+    "id": 337,
     "filename": "24.116.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -6973,7 +4719,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/24.116.xlsx"
   },
   {
-    "id": 499,
+    "id": 338,
     "filename": "bhomes pf marchlsx.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -6987,7 +4733,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/bhomes pf marchlsx.xlsx"
   },
   {
-    "id": 500,
+    "id": 339,
     "filename": "bhomes pf may.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -7001,7 +4747,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/bhomes pf may.xlsx"
   },
   {
-    "id": 501,
+    "id": 340,
     "filename": "bhomes pf.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -7015,7 +4761,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/bhomes pf.xlsx"
   },
   {
-    "id": 502,
+    "id": 341,
     "filename": "bhomes pfx.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -7029,7 +4775,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/bhomes pfx.xlsx"
   },
   {
-    "id": 503,
+    "id": 342,
     "filename": "bhomesbayut.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -7043,7 +4789,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/bhomesbayut.xlsx"
   },
   {
-    "id": 504,
+    "id": 343,
     "filename": "bhomesbayutwhatsapp.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -7057,7 +4803,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/bhomesbayutwhatsapp.xlsx"
   },
   {
-    "id": 505,
+    "id": 344,
     "filename": "bhomesjuly.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -7071,7 +4817,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/bhomesjuly.xlsx"
   },
   {
-    "id": 506,
+    "id": 345,
     "filename": "bhomewhatsappbot.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -7085,7 +4831,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/bhomewhatsappbot.xlsx"
   },
   {
-    "id": 507,
+    "id": 346,
     "filename": "chereston10.117.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -7099,7 +4845,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/chereston10.117.xlsx"
   },
   {
-    "id": 508,
+    "id": 347,
     "filename": "crc.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -7113,7 +4859,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/crc.xlsx"
   },
   {
-    "id": 509,
+    "id": 348,
     "filename": "ere4.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -7127,7 +4873,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/ere4.xlsx"
   },
   {
-    "id": 510,
+    "id": 349,
     "filename": "ere5.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -7141,7 +4887,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/ere5.xlsx"
   },
   {
-    "id": 511,
+    "id": 350,
     "filename": "hauser16.11.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -7155,7 +4901,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/hauser16.11.xlsx"
   },
   {
-    "id": 512,
+    "id": 351,
     "filename": "livingascot.xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -7169,7 +4915,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/livingascot.xlsx"
   },
   {
-    "id": 513,
+    "id": 352,
     "filename": "nextleveldeals.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -7183,7 +4929,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/nextleveldeals.xlsx"
   },
   {
-    "id": 514,
+    "id": 353,
     "filename": "nextlevelmonth.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -7197,7 +4943,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/nextlevelmonth.xlsx"
   },
   {
-    "id": 515,
+    "id": 354,
     "filename": "off.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -7211,7 +4957,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/off.xlsx"
   },
   {
-    "id": 516,
+    "id": 355,
     "filename": "propjunction10.11.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -7225,35 +4971,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/propjunction10.11.xlsx"
   },
   {
-    "id": 517,
-    "filename": "A Ranches 3 Elie Saab & Caya-1.xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 245,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 40038,
-    "size_formatted": "39.1 KB",
-    "date_modified": "2025-12-04 06:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/A Ranches 3 Elie Saab & Caya-1.xlsx"
-  },
-  {
-    "id": 518,
-    "filename": "A Ranches 3-.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 2099,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 132278,
-    "size_formatted": "129.2 KB",
-    "date_modified": "2025-12-18 05:11",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/A Ranches 3-.xlsx"
-  },
-  {
-    "id": 519,
+    "id": 356,
     "filename": "abudhabidata.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -7267,7 +4985,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/abudhabidata.xlsx"
   },
   {
-    "id": 520,
+    "id": 357,
     "filename": "abudhabisellersdata.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -7281,7 +4999,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/abudhabisellersdata.xlsx"
   },
   {
-    "id": 521,
+    "id": 358,
     "filename": "Al Jaddaf-commercial.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -7295,7 +5013,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Jaddaf-commercial.xlsx"
   },
   {
-    "id": 522,
+    "id": 359,
     "filename": "Al Jaddaf.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -7309,35 +5027,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Jaddaf.xlsx"
   },
   {
-    "id": 523,
-    "filename": "ATHLON_1.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 376,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 24791,
-    "size_formatted": "24.2 KB",
-    "date_modified": "2025-12-04 06:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/ATHLON_1.xlsx"
-  },
-  {
-    "id": 524,
-    "filename": "ATHLON_2.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 376,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 19379,
-    "size_formatted": "18.9 KB",
-    "date_modified": "2025-12-04 06:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/ATHLON_2.xlsx"
-  },
-  {
-    "id": 525,
+    "id": 360,
     "filename": "AUG 2025.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -7351,35 +5041,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/AUG 2025.xlsx"
   },
   {
-    "id": 526,
-    "filename": "Creek Crescent.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 422,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 20532,
-    "size_formatted": "20.1 KB",
-    "date_modified": "2025-12-04 06:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Creek Crescent.xlsx"
-  },
-  {
-    "id": 527,
-    "filename": "Damac Lagoons.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 6686,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 388394,
-    "size_formatted": "379.3 KB",
-    "date_modified": "2026-02-07 23:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac Lagoons.xlsx"
-  },
-  {
-    "id": 528,
+    "id": 361,
     "filename": "DAMAC SUN CITY 2025.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -7393,21 +5055,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/DAMAC SUN CITY 2025.xlsx"
   },
   {
-    "id": 529,
-    "filename": "Dubai silicon oasis 2025.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 1149,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 131570,
-    "size_formatted": "128.5 KB",
-    "date_modified": "2025-12-04 06:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Dubai silicon oasis 2025.xlsx"
-  },
-  {
-    "id": 530,
+    "id": 362,
     "filename": "DUBAI SILICON.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -7421,21 +5069,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/DUBAI SILICON.xlsx"
   },
   {
-    "id": 531,
-    "filename": "Grand Polo.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 866,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 46744,
-    "size_formatted": "45.6 KB",
-    "date_modified": "2025-12-04 06:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Grand Polo.xlsx"
-  },
-  {
-    "id": 532,
+    "id": 363,
     "filename": "Holland Gardens - Townsquare.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -7449,7 +5083,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Holland Gardens - Townsquare.xlsx"
   },
   {
-    "id": 533,
+    "id": 364,
     "filename": "Ranim  1 to 8.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -7463,7 +5097,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Ranim  1 to 8.xlsx"
   },
   {
-    "id": 534,
+    "id": 365,
     "filename": "Silicon and liwan (Sorted).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -7477,7 +5111,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Silicon and liwan (Sorted).xlsx"
   },
   {
-    "id": 535,
+    "id": 366,
     "filename": "The Hamilton - Townsquare.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -7491,7 +5125,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/The Hamilton - Townsquare.xlsx"
   },
   {
-    "id": 536,
+    "id": 367,
     "filename": "The Regent - Townsquare.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -7505,35 +5139,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/The Regent - Townsquare.xlsx"
   },
   {
-    "id": 537,
-    "filename": "The Valley - Venera.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 1159,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 33061,
-    "size_formatted": "32.3 KB",
-    "date_modified": "2025-12-04 06:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/The Valley - Venera.xlsx"
-  },
-  {
-    "id": 538,
-    "filename": "The Valley .xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 3221,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 179586,
-    "size_formatted": "175.4 KB",
-    "date_modified": "2025-12-04 06:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/The Valley .xlsx"
-  },
-  {
-    "id": 539,
+    "id": 368,
     "filename": "Wadi Al Safa 2 (Sorted).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -7547,7 +5153,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Wadi Al Safa 2 (Sorted).xlsx"
   },
   {
-    "id": 540,
+    "id": 369,
     "filename": "Wadi Al Safa 3 (Sorted).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -7561,7 +5167,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Wadi Al Safa 3 (Sorted).xlsx"
   },
   {
-    "id": 541,
+    "id": 370,
     "filename": "Wadi Al Safa 4 (Sorted).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -7575,7 +5181,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Wadi Al Safa 4 (Sorted).xlsx"
   },
   {
-    "id": 542,
+    "id": 371,
     "filename": "Wadi Al Safa 5 (Sorted).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -7589,7 +5195,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Wadi Al Safa 5 (Sorted).xlsx"
   },
   {
-    "id": 543,
+    "id": 372,
     "filename": "Wadi Al Safa 6 (Sorted).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -7603,7 +5209,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Wadi Al Safa 6 (Sorted).xlsx"
   },
   {
-    "id": 544,
+    "id": 373,
     "filename": "118 (c) (1).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -7617,7 +5223,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/118 (c) (1).xlsx"
   },
   {
-    "id": 545,
+    "id": 374,
     "filename": "118 (c).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -7631,7 +5237,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/118 (c).xlsx"
   },
   {
-    "id": 546,
+    "id": 375,
     "filename": "22 Carat (c) (1).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -7645,7 +5251,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/22 Carat (c) (1).xlsx"
   },
   {
-    "id": 547,
+    "id": 376,
     "filename": "22 Carat (c) (2).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -7659,7 +5265,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/22 Carat (c) (2).xlsx"
   },
   {
-    "id": 548,
+    "id": 377,
     "filename": "22 Carat (c).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -7673,7 +5279,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/22 Carat (c).xlsx"
   },
   {
-    "id": 549,
+    "id": 378,
     "filename": "5 JBR 2022 (33).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -7687,7 +5293,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/5 JBR 2022 (33).xlsx"
   },
   {
-    "id": 550,
+    "id": 379,
     "filename": "5 JBR 2022-(194).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -7701,7 +5307,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/5 JBR 2022-(194).xlsx"
   },
   {
-    "id": 551,
+    "id": 380,
     "filename": "52 42 (c) 2022 (1).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -7715,7 +5321,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/52 42 (c) 2022 (1).xlsx"
   },
   {
-    "id": 552,
+    "id": 381,
     "filename": "52 42 (c) 2022 (2).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -7729,7 +5335,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/52 42 (c) 2022 (2).xlsx"
   },
   {
-    "id": 553,
+    "id": 382,
     "filename": "52 42 (c) 2022.xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -7743,7 +5349,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/52 42 (c) 2022.xlsx"
   },
   {
-    "id": 554,
+    "id": 383,
     "filename": "52 42 (c).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -7757,7 +5363,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/52 42 (c).xlsx"
   },
   {
-    "id": 555,
+    "id": 384,
     "filename": "Address Bay.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -7771,7 +5377,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Address Bay.xlsx"
   },
   {
-    "id": 556,
+    "id": 385,
     "filename": "Address BLVD (D) (1).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -7785,7 +5391,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Address BLVD (D) (1).xlsx"
   },
   {
-    "id": 557,
+    "id": 386,
     "filename": "Address BLVD (D).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -7799,7 +5405,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Address BLVD (D).xlsx"
   },
   {
-    "id": 558,
+    "id": 387,
     "filename": "Address Dubai Marina Mall Hotel (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -7813,7 +5419,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Address Dubai Marina Mall Hotel (1).xlsx"
   },
   {
-    "id": 559,
+    "id": 388,
     "filename": "Address Dubai Marina Mall Hotel (2).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -7827,7 +5433,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Address Dubai Marina Mall Hotel (2).xlsx"
   },
   {
-    "id": 560,
+    "id": 389,
     "filename": "Address Dubai Marina Mall Hotel.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -7841,7 +5447,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Address Dubai Marina Mall Hotel.xlsx"
   },
   {
-    "id": 561,
+    "id": 390,
     "filename": "Address Habour point (351) (1).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -7855,7 +5461,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Address Habour point (351) (1).xlsx"
   },
   {
-    "id": 562,
+    "id": 391,
     "filename": "Address Habour point (351).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -7869,7 +5475,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Address Habour point (351).xlsx"
   },
   {
-    "id": 563,
+    "id": 392,
     "filename": "Address JBR  Hotel & Apartments 2022 (c) DEC.xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -7883,7 +5489,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Address JBR  Hotel & Apartments 2022 (c) DEC.xlsx"
   },
   {
-    "id": 564,
+    "id": 393,
     "filename": "Address JBR  Hotel & Apartments.xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -7897,7 +5503,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Address JBR  Hotel & Apartments.xlsx"
   },
   {
-    "id": 565,
+    "id": 394,
     "filename": "Address JBR 2022 (c) July (1).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -7911,7 +5517,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Address JBR 2022 (c) July (1).xlsx"
   },
   {
-    "id": 566,
+    "id": 395,
     "filename": "Address JBR 2022 (c) July.xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -7925,7 +5531,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Address JBR 2022 (c) July.xlsx"
   },
   {
-    "id": 567,
+    "id": 396,
     "filename": "ADDRESS JBR 2022 (July) (1).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -7939,7 +5545,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/ADDRESS JBR 2022 (July) (1).xlsx"
   },
   {
-    "id": 568,
+    "id": 397,
     "filename": "ADDRESS JBR 2022 (July).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -7953,7 +5559,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/ADDRESS JBR 2022 (July).xlsx"
   },
   {
-    "id": 569,
+    "id": 398,
     "filename": "AL Barari , Legends 2022 (c) (1).xlsx",
     "extension": "XLSX",
     "tabs": 5,
@@ -7967,7 +5573,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/AL Barari , Legends 2022 (c) (1).xlsx"
   },
   {
-    "id": 570,
+    "id": 399,
     "filename": "AL Barari , Legends 2022 (c).xlsx",
     "extension": "XLSX",
     "tabs": 5,
@@ -7981,7 +5587,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/AL Barari , Legends 2022 (c).xlsx"
   },
   {
-    "id": 571,
+    "id": 400,
     "filename": "Al Barari (2023 Plot Only).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -7995,21 +5601,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Barari (2023 Plot Only).xlsx"
   },
   {
-    "id": 572,
-    "filename": "Al Barari (2025 PLOTS ONLY).xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 502,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 85029,
-    "size_formatted": "83.0 KB",
-    "date_modified": "2026-09-30 18:46",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Barari (2025 PLOTS ONLY).xlsx"
-  },
-  {
-    "id": 573,
+    "id": 401,
     "filename": "Al Barari 2022 (c) Seventh heaven (1).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -8023,7 +5615,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Barari 2022 (c) Seventh heaven (1).xlsx"
   },
   {
-    "id": 574,
+    "id": 402,
     "filename": "Al Barari 2022 (c) Seventh heaven.xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -8037,7 +5629,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Barari 2022 (c) Seventh heaven.xlsx"
   },
   {
-    "id": 575,
+    "id": 403,
     "filename": "Al Barsha South Fourth - JVC (Sorted)- Commercial.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -8051,7 +5643,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Barsha South Fourth - JVC (Sorted)- Commercial.xlsx"
   },
   {
-    "id": 576,
+    "id": 404,
     "filename": "AL BARSHAA (Sorted)-commercial and all.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -8065,7 +5657,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/AL BARSHAA (Sorted)-commercial and all.xlsx"
   },
   {
-    "id": 577,
+    "id": 405,
     "filename": "Al Barshaa South Third (Sorted) All.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -8079,7 +5671,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Barshaa South Third (Sorted) All.xlsx"
   },
   {
-    "id": 578,
+    "id": 406,
     "filename": "AL BATEEN RESIDENCES AT JBR 2022 (1).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -8093,7 +5685,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/AL BATEEN RESIDENCES AT JBR 2022 (1).xlsx"
   },
   {
-    "id": 579,
+    "id": 407,
     "filename": "AL BATEEN RESIDENCES AT JBR 2022 (2).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -8107,7 +5699,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/AL BATEEN RESIDENCES AT JBR 2022 (2).xlsx"
   },
   {
-    "id": 580,
+    "id": 408,
     "filename": "AL BATEEN RESIDENCES AT JBR 2022.xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -8121,7 +5713,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/AL BATEEN RESIDENCES AT JBR 2022.xlsx"
   },
   {
-    "id": 581,
+    "id": 409,
     "filename": "AL BATEEN RESIDENCES AT JBR.xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -8135,7 +5727,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/AL BATEEN RESIDENCES AT JBR.xlsx"
   },
   {
-    "id": 582,
+    "id": 410,
     "filename": "Al Fattan Marine Tower 2022 (1).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -8149,7 +5741,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Fattan Marine Tower 2022 (1).xlsx"
   },
   {
-    "id": 583,
+    "id": 411,
     "filename": "Al Fattan Marine Tower 2022 (2).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -8163,7 +5755,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Fattan Marine Tower 2022 (2).xlsx"
   },
   {
-    "id": 584,
+    "id": 412,
     "filename": "Al Fattan Marine Tower 2022.xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -8177,7 +5769,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Fattan Marine Tower 2022.xlsx"
   },
   {
-    "id": 585,
+    "id": 413,
     "filename": "Al Fattan Marine Tower.xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -8191,7 +5783,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Fattan Marine Tower.xlsx"
   },
   {
-    "id": 586,
+    "id": 414,
     "filename": "Al Furjan (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -8205,7 +5797,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Furjan (1).xlsx"
   },
   {
-    "id": 587,
+    "id": 415,
     "filename": "Al Furjan (2).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -8219,7 +5811,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Furjan (2).xlsx"
   },
   {
-    "id": 588,
+    "id": 416,
     "filename": "Al Furjan (3).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -8233,7 +5825,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Furjan (3).xlsx"
   },
   {
-    "id": 589,
+    "id": 417,
     "filename": "Al Furjan (Commercial and Plot April 2024).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -8247,7 +5839,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Furjan (Commercial and Plot April 2024).xlsx"
   },
   {
-    "id": 590,
+    "id": 418,
     "filename": "Al Furjan DLD.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -8261,7 +5853,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Furjan DLD.xlsx"
   },
   {
-    "id": 591,
+    "id": 419,
     "filename": "Al furjan villas Quortaj villas  (2022)(1630).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -8275,7 +5867,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al furjan villas Quortaj villas  (2022)(1630).xlsx"
   },
   {
-    "id": 592,
+    "id": 420,
     "filename": "AL FURJAN.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -8289,7 +5881,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/AL FURJAN.xlsx"
   },
   {
-    "id": 593,
+    "id": 421,
     "filename": "AL HEBIAH - Sports City - Motor City - Akoya (Sorted).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -8303,7 +5895,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/AL HEBIAH - Sports City - Motor City - Akoya (Sorted).xlsx"
   },
   {
-    "id": 594,
+    "id": 422,
     "filename": "Al Hebiah Fourth - Sports City (Sorted) Commercial and All.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -8317,7 +5909,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Hebiah Fourth - Sports City (Sorted) Commercial and All.xlsx"
   },
   {
-    "id": 595,
+    "id": 423,
     "filename": "Al Hebiah Third - Mudon - Akoya (Sorted) ALL.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -8331,7 +5923,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Hebiah Third - Mudon - Akoya (Sorted) ALL.xlsx"
   },
   {
-    "id": 596,
+    "id": 424,
     "filename": "Al Jadaf.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -8345,21 +5937,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Jadaf.xlsx"
   },
   {
-    "id": 597,
-    "filename": "Al Jaddaf-commercial.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 7932,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 730450,
-    "size_formatted": "713.3 KB",
-    "date_modified": "2026-09-30 18:46",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Jaddaf-commercial.xlsx"
-  },
-  {
-    "id": 598,
+    "id": 425,
     "filename": "Al Merkadh (Meydan) (Sorted)-commercial and all.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -8373,7 +5951,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Merkadh (Meydan) (Sorted)-commercial and all.xlsx"
   },
   {
-    "id": 599,
+    "id": 426,
     "filename": "Al Safouh-Commercial.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -8387,7 +5965,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Safouh-Commercial.xlsx"
   },
   {
-    "id": 600,
+    "id": 427,
     "filename": "Al Satwa Plots (1).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -8401,7 +5979,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Satwa Plots (1).xlsx"
   },
   {
-    "id": 601,
+    "id": 428,
     "filename": "Al Satwa plots (c) 2022.xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -8415,7 +5993,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Satwa plots (c) 2022.xlsx"
   },
   {
-    "id": 602,
+    "id": 429,
     "filename": "Al Satwa Plots.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -8429,7 +6007,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Satwa Plots.xlsx"
   },
   {
-    "id": 603,
+    "id": 430,
     "filename": "Al Satwa-commercial and all.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -8443,7 +6021,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Satwa-commercial and all.xlsx"
   },
   {
-    "id": 604,
+    "id": 431,
     "filename": "Al Thanayah Fourth - Emirates Hills - Meadows - Springs-commercial all.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -8457,7 +6035,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Thanayah Fourth - Emirates Hills - Meadows - Springs-commercial all.xlsx"
   },
   {
-    "id": 605,
+    "id": 432,
     "filename": "Al Thanya Forth Transactions (346) june.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -8471,7 +6049,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Thanya Forth Transactions (346) june.xlsx"
   },
   {
-    "id": 606,
+    "id": 433,
     "filename": "Al Thanya Forth Transactions (346).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -8485,7 +6063,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Thanya Forth Transactions (346).xlsx"
   },
   {
-    "id": 607,
+    "id": 434,
     "filename": "Al Thanyah Fifth - Jumeirah Park - JLT - Jumeirah Isand - DMCC -commercial all.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -8499,7 +6077,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Thanyah Fifth - Jumeirah Park - JLT - Jumeirah Isand - DMCC -commercial all.xlsx"
   },
   {
-    "id": 608,
+    "id": 435,
     "filename": "Al Thanyah FIRST - Tecom (Sorted).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -8513,7 +6091,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Thanyah FIRST - Tecom (Sorted).xlsx"
   },
   {
-    "id": 609,
+    "id": 436,
     "filename": "Al Thanyah FIRST - Tecom commercial all.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -8527,7 +6105,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Thanyah FIRST - Tecom commercial all.xlsx"
   },
   {
-    "id": 610,
+    "id": 437,
     "filename": "Al Thanyah Second-Agricultural.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -8541,7 +6119,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Thanyah Second-Agricultural.xlsx"
   },
   {
-    "id": 611,
+    "id": 438,
     "filename": "Al Thanyah Third - The Greens - Lakes (Sorted)-linked.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -8555,7 +6133,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Thanyah Third - The Greens - Lakes (Sorted)-linked.xlsx"
   },
   {
-    "id": 612,
+    "id": 439,
     "filename": "Al Waha (2022) (c) (1).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -8569,7 +6147,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Waha (2022) (c) (1).xlsx"
   },
   {
-    "id": 613,
+    "id": 440,
     "filename": "Al Waha (2022) (c) (2).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -8583,7 +6161,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Waha (2022) (c) (2).xlsx"
   },
   {
-    "id": 614,
+    "id": 441,
     "filename": "Al Waha (2022) (c).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -8597,7 +6175,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Waha (2022) (c).xlsx"
   },
   {
-    "id": 615,
+    "id": 442,
     "filename": "Al Warsan - International City (Sorted)-Linked.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -8611,7 +6189,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Warsan - International City (Sorted)-Linked.xlsx"
   },
   {
-    "id": 616,
+    "id": 443,
     "filename": "Al Wasl Plots (c) 2022.xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -8625,7 +6203,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Wasl Plots (c) 2022.xlsx"
   },
   {
-    "id": 617,
+    "id": 444,
     "filename": "Alef Residences (c) 2022 (1).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -8639,7 +6217,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Alef Residences (c) 2022 (1).xlsx"
   },
   {
-    "id": 618,
+    "id": 445,
     "filename": "Alef Residences (c) 2022.xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -8653,7 +6231,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Alef Residences (c) 2022.xlsx"
   },
   {
-    "id": 619,
+    "id": 446,
     "filename": "Alef Residences (c) 2023.xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -8667,7 +6245,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Alef Residences (c) 2023.xlsx"
   },
   {
-    "id": 620,
+    "id": 447,
     "filename": "ALFURJAN PACKAGE 4.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -8681,7 +6259,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/ALFURJAN PACKAGE 4.xlsx"
   },
   {
-    "id": 621,
+    "id": 448,
     "filename": "ALFURJAN PACKAGE 6.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -8695,7 +6273,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/ALFURJAN PACKAGE 6.xlsx"
   },
   {
-    "id": 622,
+    "id": 449,
     "filename": "Amalfil VIllas 2022.xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -8709,7 +6287,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Amalfil VIllas 2022.xlsx"
   },
   {
-    "id": 623,
+    "id": 450,
     "filename": "Amaranta Villanova 2022.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -8723,7 +6301,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Amaranta Villanova 2022.xlsx"
   },
   {
-    "id": 624,
+    "id": 451,
     "filename": "Amaranta Villanova form f.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -8737,7 +6315,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Amaranta Villanova form f.xlsx"
   },
   {
-    "id": 625,
+    "id": 452,
     "filename": "Amna Tower Business Bay (2022) (148) (1).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -8751,7 +6329,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Amna Tower Business Bay (2022) (148) (1).xlsx"
   },
   {
-    "id": 626,
+    "id": 453,
     "filename": "Amna Tower Business Bay (2022) (148).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -8765,7 +6343,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Amna Tower Business Bay (2022) (148).xlsx"
   },
   {
-    "id": 627,
+    "id": 454,
     "filename": "Arabella 1 Mudon Phase 3 (1).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -8779,7 +6357,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Arabella 1 Mudon Phase 3 (1).xlsx"
   },
   {
-    "id": 628,
+    "id": 455,
     "filename": "Arabella 1 Mudon Phase 3.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -8793,7 +6371,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Arabella 1 Mudon Phase 3.xlsx"
   },
   {
-    "id": 629,
+    "id": 456,
     "filename": "Arabella 2 (c) (1).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -8807,7 +6385,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Arabella 2 (c) (1).xlsx"
   },
   {
-    "id": 630,
+    "id": 457,
     "filename": "Arabella 2 (c) (2).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -8821,7 +6399,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Arabella 2 (c) (2).xlsx"
   },
   {
-    "id": 631,
+    "id": 458,
     "filename": "Arabella 2 (c).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -8835,7 +6413,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Arabella 2 (c).xlsx"
   },
   {
-    "id": 632,
+    "id": 459,
     "filename": "ARABELLA 3 (428) (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -8849,7 +6427,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/ARABELLA 3 (428) (1).xlsx"
   },
   {
-    "id": 633,
+    "id": 460,
     "filename": "ARABELLA 3 (428) (2).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -8863,7 +6441,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/ARABELLA 3 (428) (2).xlsx"
   },
   {
-    "id": 634,
+    "id": 461,
     "filename": "ARABELLA 3 (428).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -8877,7 +6455,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/ARABELLA 3 (428).xlsx"
   },
   {
-    "id": 635,
+    "id": 462,
     "filename": "ARABIAN RANCHES - CAMELIA (324).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -8891,7 +6469,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/ARABIAN RANCHES - CAMELIA (324).xlsx"
   },
   {
-    "id": 636,
+    "id": 463,
     "filename": "ARABIAN RANCHES - CAMELIA 2022 July (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -8905,7 +6483,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/ARABIAN RANCHES - CAMELIA 2022 July (1).xlsx"
   },
   {
-    "id": 637,
+    "id": 464,
     "filename": "ARABIAN RANCHES - CAMELIA 2022 July (324).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -8919,7 +6497,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/ARABIAN RANCHES - CAMELIA 2022 July (324).xlsx"
   },
   {
-    "id": 638,
+    "id": 465,
     "filename": "ARABIAN RANCHES - CAMELIA 2022 July.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -8933,7 +6511,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/ARABIAN RANCHES - CAMELIA 2022 July.xlsx"
   },
   {
-    "id": 639,
+    "id": 466,
     "filename": "Arabian Ranches (2023 Plot Only).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -8947,7 +6525,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Arabian Ranches (2023 Plot Only).xlsx"
   },
   {
-    "id": 640,
+    "id": 467,
     "filename": "Arabian Ranches (Plot Only .xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -8961,7 +6539,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Arabian Ranches (Plot Only .xlsx"
   },
   {
-    "id": 641,
+    "id": 468,
     "filename": "Arabian Ranches 1 (Plot Only April 2024).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -8975,7 +6553,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Arabian Ranches 1 (Plot Only April 2024).xlsx"
   },
   {
-    "id": 642,
+    "id": 469,
     "filename": "Arabian Ranches 1 & 2 (2022)c.xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -8989,7 +6567,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Arabian Ranches 1 & 2 (2022)c.xlsx"
   },
   {
-    "id": 643,
+    "id": 470,
     "filename": "Arabian Ranches 1 & 2.xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -9003,21 +6581,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Arabian Ranches 1 & 2.xlsx"
   },
   {
-    "id": 644,
-    "filename": "Arabian Ranches 1, 2, 3 (2025 PLOTS ONLY).xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 4421,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 510773,
-    "size_formatted": "498.8 KB",
-    "date_modified": "2026-09-30 18:46",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Arabian Ranches 1, 2, 3 (2025 PLOTS ONLY).xlsx"
-  },
-  {
-    "id": 645,
+    "id": 471,
     "filename": "Arabian Ranches 1&2 (2021) (C).f (1).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -9031,7 +6595,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Arabian Ranches 1&2 (2021) (C).f (1).xlsx"
   },
   {
-    "id": 646,
+    "id": 472,
     "filename": "Arabian Ranches 1&2 (2021) (C).f.xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -9045,7 +6609,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Arabian Ranches 1&2 (2021) (C).f.xlsx"
   },
   {
-    "id": 647,
+    "id": 473,
     "filename": "Arabian Ranches 2 (Plot Only April 2024).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -9059,7 +6623,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Arabian Ranches 2 (Plot Only April 2024).xlsx"
   },
   {
-    "id": 648,
+    "id": 474,
     "filename": "Arabian Ranches 3 (Plot Only April 2024).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -9073,7 +6637,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Arabian Ranches 3 (Plot Only April 2024).xlsx"
   },
   {
-    "id": 649,
+    "id": 475,
     "filename": "Arabian Ranches 3 Elie Saab & Caya.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -9087,7 +6651,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Arabian Ranches 3 Elie Saab & Caya.xlsx"
   },
   {
-    "id": 650,
+    "id": 476,
     "filename": "Arabian Ranches 3 Elie Saab & Caya(2).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -9101,7 +6665,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Arabian Ranches 3 Elie Saab & Caya(2).xlsx"
   },
   {
-    "id": 651,
+    "id": 477,
     "filename": "ARABIAN RANCHES- La Avenida.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -9115,7 +6679,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/ARABIAN RANCHES- La Avenida.xlsx"
   },
   {
-    "id": 652,
+    "id": 478,
     "filename": "Arabian Ranches.xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -9129,7 +6693,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Arabian Ranches.xlsx"
   },
   {
-    "id": 653,
+    "id": 479,
     "filename": "ARABIAN_RANCHES_-_CAMELIA (2022) (302).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -9143,7 +6707,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/ARABIAN_RANCHES_-_CAMELIA (2022) (302).xlsx"
   },
   {
-    "id": 654,
+    "id": 480,
     "filename": "ARABIAN_RANCHES_-_CAMELIA (302).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -9157,7 +6721,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/ARABIAN_RANCHES_-_CAMELIA (302).xlsx"
   },
   {
-    "id": 655,
+    "id": 481,
     "filename": "Arbian Ranches 3 (1179) Spring, Ruba joy Bliss June 2022 June.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -9171,7 +6735,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Arbian Ranches 3 (1179) Spring, Ruba joy Bliss June 2022 June.xlsx"
   },
   {
-    "id": 656,
+    "id": 482,
     "filename": "Arbian Ranches 3 (1179) Sun,Spring, Ruba joy Bliss June.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -9185,7 +6749,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Arbian Ranches 3 (1179) Sun,Spring, Ruba joy Bliss June.xlsx"
   },
   {
-    "id": 657,
+    "id": 483,
     "filename": "Arjan (2023 Plot Only).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -9199,21 +6763,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Arjan (2023 Plot Only).xlsx"
   },
   {
-    "id": 658,
-    "filename": "Arjan (2025 PLOTS ONLY).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 316,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 43913,
-    "size_formatted": "42.9 KB",
-    "date_modified": "2026-09-30 18:46",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Arjan (2025 PLOTS ONLY).xlsx"
-  },
-  {
-    "id": 659,
+    "id": 484,
     "filename": "Arjan (Commercial and Plot 2024).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -9227,7 +6777,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Arjan (Commercial and Plot 2024).xlsx"
   },
   {
-    "id": 660,
+    "id": 485,
     "filename": "Arjan (Commercial and Plot April 2024).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -9241,7 +6791,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Arjan (Commercial and Plot April 2024).xlsx"
   },
   {
-    "id": 661,
+    "id": 486,
     "filename": "Arjan (Commercial and plot Nov 2024).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -9255,7 +6805,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Arjan (Commercial and plot Nov 2024).xlsx"
   },
   {
-    "id": 662,
+    "id": 487,
     "filename": "Arjan (Nov 2024).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -9269,7 +6819,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Arjan (Nov 2024).xlsx"
   },
   {
-    "id": 663,
+    "id": 488,
     "filename": "Arjan 2022(c) (1).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -9283,7 +6833,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Arjan 2022(c) (1).xlsx"
   },
   {
-    "id": 664,
+    "id": 489,
     "filename": "Aura 3.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -9297,21 +6847,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Aura 3.xlsx"
   },
   {
-    "id": 665,
-    "filename": "Avenue Residence 1 ,A. RESIDENCE 2 , A.R Three.xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 23780,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 8523342,
-    "size_formatted": "8.13 MB",
-    "date_modified": "2026-09-30 18:46",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Avenue Residence 1 ,A. RESIDENCE 2 , A.R Three.xlsx"
-  },
-  {
-    "id": 666,
+    "id": 490,
     "filename": "Aykon City Full 2022 Dec (c).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -9325,7 +6861,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Aykon City Full 2022 Dec (c).xlsx"
   },
   {
-    "id": 667,
+    "id": 491,
     "filename": "Aykon City Tower 1&2  ABCD (c) (1).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -9339,7 +6875,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Aykon City Tower 1&2  ABCD (c) (1).xlsx"
   },
   {
-    "id": 668,
+    "id": 492,
     "filename": "Aykon City Tower 1&2  ABCD (c).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -9353,7 +6889,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Aykon City Tower 1&2  ABCD (c).xlsx"
   },
   {
-    "id": 669,
+    "id": 493,
     "filename": "Azizi Al furjan DLD (C) (1).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -9367,7 +6903,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Azizi Al furjan DLD (C) (1).xlsx"
   },
   {
-    "id": 670,
+    "id": 494,
     "filename": "Azizi Al furjan DLD (C).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -9381,7 +6917,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Azizi Al furjan DLD (C).xlsx"
   },
   {
-    "id": 671,
+    "id": 495,
     "filename": "AZIZI ALL PROJECTS.xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -9395,7 +6931,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/AZIZI ALL PROJECTS.xlsx"
   },
   {
-    "id": 672,
+    "id": 496,
     "filename": "Azizi Riviera (2022)(34,1,10,11,12,13,14,15,16,17,18,19,2,20,21,22,23,3,32,33,35,37,38,4,5,6,7,8,9).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -9409,7 +6945,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Azizi Riviera (2022)(34,1,10,11,12,13,14,15,16,17,18,19,2,20,21,22,23,3,32,33,35,37,38,4,5,6,7,8,9).xlsx"
   },
   {
-    "id": 673,
+    "id": 497,
     "filename": "Azizi Riviera (34,1,10,11,12,13,14,15,16,17,18,19,2,20,21,22,23,3,32,33,35,37,38,4,5,6,7,8,9).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -9423,7 +6959,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Azizi Riviera (34,1,10,11,12,13,14,15,16,17,18,19,2,20,21,22,23,3,32,33,35,37,38,4,5,6,7,8,9).xlsx"
   },
   {
-    "id": 674,
+    "id": 498,
     "filename": "Azizi Riviera 2022(34,1,10,11,12,13,14,15,16,17,18,19,2,20,21,22,23,3,32,33,35,37,38,4,5,6,7,8,9).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -9437,7 +6973,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Azizi Riviera 2022(34,1,10,11,12,13,14,15,16,17,18,19,2,20,21,22,23,3,32,33,35,37,38,4,5,6,7,8,9).xlsx"
   },
   {
-    "id": 675,
+    "id": 499,
     "filename": "Azure residences & Azizi Mina 2022 (1).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -9451,7 +6987,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Azure residences & Azizi Mina 2022 (1).xlsx"
   },
   {
-    "id": 676,
+    "id": 500,
     "filename": "Azure residences & Azizi Mina 2022.xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -9465,7 +7001,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Azure residences & Azizi Mina 2022.xlsx"
   },
   {
-    "id": 677,
+    "id": 501,
     "filename": "Azure residences & Azizi Mina 2023.xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -9479,7 +7015,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Azure residences & Azizi Mina 2023.xlsx"
   },
   {
-    "id": 678,
+    "id": 502,
     "filename": "Balqis Residence 2022 (c) (1).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -9493,7 +7029,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Balqis Residence 2022 (c) (1).xlsx"
   },
   {
-    "id": 679,
+    "id": 503,
     "filename": "Balqis Residence 2022 (c) (2).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -9507,7 +7043,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Balqis Residence 2022 (c) (2).xlsx"
   },
   {
-    "id": 680,
+    "id": 504,
     "filename": "Balqis Residence 2022 (c).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -9521,7 +7057,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Balqis Residence 2022 (c).xlsx"
   },
   {
-    "id": 681,
+    "id": 505,
     "filename": "Barrari (Commercial and Plot 2024).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -9535,7 +7071,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Barrari (Commercial and Plot 2024).xlsx"
   },
   {
-    "id": 682,
+    "id": 506,
     "filename": "Beach Isle Tower 1 & 2 (286) (1).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -9549,7 +7085,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Beach Isle Tower 1 & 2 (286) (1).xlsx"
   },
   {
-    "id": 683,
+    "id": 507,
     "filename": "Beach Isle Tower 1 & 2 (286).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -9563,7 +7099,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Beach Isle Tower 1 & 2 (286).xlsx"
   },
   {
-    "id": 684,
+    "id": 508,
     "filename": "Beach Mansions (484).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -9577,7 +7113,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Beach Mansions (484).xlsx"
   },
   {
-    "id": 685,
+    "id": 509,
     "filename": "Beach Vista  1 & 2 (2022)(C).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -9591,7 +7127,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Beach Vista  1 & 2 (2022)(C).xlsx"
   },
   {
-    "id": 686,
+    "id": 510,
     "filename": "Beach vista 2022 (J) (c) (1).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -9605,7 +7141,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Beach vista 2022 (J) (c) (1).xlsx"
   },
   {
-    "id": 687,
+    "id": 511,
     "filename": "Beach vista 2022 (J) (c).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -9619,7 +7155,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Beach vista 2022 (J) (c).xlsx"
   },
   {
-    "id": 688,
+    "id": 512,
     "filename": "Belgravia Full 2022.xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -9633,7 +7169,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Belgravia Full 2022.xlsx"
   },
   {
-    "id": 689,
+    "id": 513,
     "filename": "Belgravia JVC.xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -9647,7 +7183,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Belgravia JVC.xlsx"
   },
   {
-    "id": 690,
+    "id": 514,
     "filename": "Bellevue Towers 1-2 (2022) (c).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -9661,7 +7197,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Bellevue Towers 1-2 (2022) (c).xlsx"
   },
   {
-    "id": 691,
+    "id": 515,
     "filename": "Bellevue Towers 1-2.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -9675,7 +7211,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Bellevue Towers 1-2.xlsx"
   },
   {
-    "id": 692,
+    "id": 516,
     "filename": "Bin Ghatti Gate.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -9689,7 +7225,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Bin Ghatti Gate.xlsx"
   },
   {
-    "id": 693,
+    "id": 517,
     "filename": "Bin Ghatti Gems.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -9703,7 +7239,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Bin Ghatti Gems.xlsx"
   },
   {
-    "id": 694,
+    "id": 518,
     "filename": "Bin Ghatti Mirage.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -9717,7 +7253,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Bin Ghatti Mirage.xlsx"
   },
   {
-    "id": 695,
+    "id": 519,
     "filename": "Bin_Ghatti_Gate  (JVC) 2022.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -9731,7 +7267,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Bin_Ghatti_Gate  (JVC) 2022.xlsx"
   },
   {
-    "id": 696,
+    "id": 520,
     "filename": "Bin_Ghatti_Gate (126)  (JVC) 2022 (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -9745,7 +7281,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Bin_Ghatti_Gate (126)  (JVC) 2022 (1).xlsx"
   },
   {
-    "id": 697,
+    "id": 521,
     "filename": "Bin_Ghatti_Gate (126)  (JVC) 2022.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -9759,7 +7295,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Bin_Ghatti_Gate (126)  (JVC) 2022.xlsx"
   },
   {
-    "id": 698,
+    "id": 522,
     "filename": "Bin_Ghatti_Mirage (127) (2022) (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -9773,7 +7309,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Bin_Ghatti_Mirage (127) (2022) (1).xlsx"
   },
   {
-    "id": 699,
+    "id": 523,
     "filename": "Bin_Ghatti_Mirage (127) (2022).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -9787,7 +7323,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Bin_Ghatti_Mirage (127) (2022).xlsx"
   },
   {
-    "id": 700,
+    "id": 524,
     "filename": "Bin_Ghatti_Mirage 2022).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -9801,7 +7337,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Bin_Ghatti_Mirage 2022).xlsx"
   },
   {
-    "id": 701,
+    "id": 525,
     "filename": "Bin_Ghatti_Point DSO (68) (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -9815,7 +7351,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Bin_Ghatti_Point DSO (68) (1).xlsx"
   },
   {
-    "id": 702,
+    "id": 526,
     "filename": "Bin_Ghatti_Point DSO (68).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -9829,7 +7365,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Bin_Ghatti_Point DSO (68).xlsx"
   },
   {
-    "id": 703,
+    "id": 527,
     "filename": "Bin_Ghatti_Point.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -9843,7 +7379,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Bin_Ghatti_Point.xlsx"
   },
   {
-    "id": 704,
+    "id": 528,
     "filename": "Bin_Ghatti_Rose   (2022).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -9857,7 +7393,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Bin_Ghatti_Rose   (2022).xlsx"
   },
   {
-    "id": 705,
+    "id": 529,
     "filename": "Bin_Ghatti_Rose  (JVC) (132) (2022).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -9871,7 +7407,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Bin_Ghatti_Rose  (JVC) (132) (2022).xlsx"
   },
   {
-    "id": 706,
+    "id": 530,
     "filename": "BINGHATTI APARTMENTS.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -9885,7 +7421,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/BINGHATTI APARTMENTS.xlsx"
   },
   {
-    "id": 707,
+    "id": 531,
     "filename": "Binghatti Avenue June 22 Aqood database.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -9899,7 +7435,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Binghatti Avenue June 22 Aqood database.xlsx"
   },
   {
-    "id": 708,
+    "id": 532,
     "filename": "BINGHATTI JASMMINE.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -9913,7 +7449,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/BINGHATTI JASMMINE.xlsx"
   },
   {
-    "id": 709,
+    "id": 533,
     "filename": "Binghatti Millennium.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -9927,7 +7463,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Binghatti Millennium.xlsx"
   },
   {
-    "id": 710,
+    "id": 534,
     "filename": "BINGHATTI STARS.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -9941,7 +7477,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/BINGHATTI STARS.xlsx"
   },
   {
-    "id": 711,
+    "id": 535,
     "filename": "BINGHATTI VIEWS.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -9955,7 +7491,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/BINGHATTI VIEWS.xlsx"
   },
   {
-    "id": 712,
+    "id": 536,
     "filename": "Bloom Heights & Towers JVC 2022 (c).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -9969,7 +7505,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Bloom Heights & Towers JVC 2022 (c).xlsx"
   },
   {
-    "id": 713,
+    "id": 537,
     "filename": "Bloom Heights & Towers.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -9983,7 +7519,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Bloom Heights & Towers.xlsx"
   },
   {
-    "id": 714,
+    "id": 538,
     "filename": "Blue Water Residences 2022(743) (1).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -9997,7 +7533,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Blue Water Residences 2022(743) (1).xlsx"
   },
   {
-    "id": 715,
+    "id": 539,
     "filename": "Blue Water Residences 2022(743) (2).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -10011,7 +7547,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Blue Water Residences 2022(743) (2).xlsx"
   },
   {
-    "id": 716,
+    "id": 540,
     "filename": "Blue Water Residences 2022(743).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -10025,7 +7561,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Blue Water Residences 2022(743).xlsx"
   },
   {
-    "id": 717,
+    "id": 541,
     "filename": "Blue Water Residences.xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -10039,7 +7575,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Blue Water Residences.xlsx"
   },
   {
-    "id": 718,
+    "id": 542,
     "filename": "BLUE WAVE TOWER.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -10053,7 +7589,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/BLUE WAVE TOWER.xlsx"
   },
   {
-    "id": 719,
+    "id": 543,
     "filename": "Bluewaters Residences 9 (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -10067,7 +7603,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Bluewaters Residences 9 (1).xlsx"
   },
   {
-    "id": 720,
+    "id": 544,
     "filename": "Bluewaters Residences 9 (2).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -10081,7 +7617,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Bluewaters Residences 9 (2).xlsx"
   },
   {
-    "id": 721,
+    "id": 545,
     "filename": "Bluewaters Residences 9.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -10095,7 +7631,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Bluewaters Residences 9.xlsx"
   },
   {
-    "id": 722,
+    "id": 546,
     "filename": "BLVD Heights 2022 (c).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -10109,7 +7645,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/BLVD Heights 2022 (c).xlsx"
   },
   {
-    "id": 723,
+    "id": 547,
     "filename": "BLVD Heights T1 T2.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -10123,7 +7659,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/BLVD Heights T1 T2.xlsx"
   },
   {
-    "id": 724,
+    "id": 548,
     "filename": "BLVD PLAZA T1 & T2 2022 (c).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -10137,7 +7673,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/BLVD PLAZA T1 & T2 2022 (c).xlsx"
   },
   {
-    "id": 725,
+    "id": 549,
     "filename": "BLVD PLAZA T1 & T2.xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -10151,7 +7687,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/BLVD PLAZA T1 & T2.xlsx"
   },
   {
-    "id": 726,
+    "id": 550,
     "filename": "BrookField 123.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -10165,7 +7701,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/BrookField 123.xlsx"
   },
   {
-    "id": 727,
+    "id": 551,
     "filename": "Bu Kadra Plots (2).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -10179,21 +7715,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Bu Kadra Plots (2).xlsx"
   },
   {
-    "id": 728,
-    "filename": "Bu Kadra Plots.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 98,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 17204,
-    "size_formatted": "16.8 KB",
-    "date_modified": "2026-09-30 18:46",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Bu Kadra Plots.xlsx"
-  },
-  {
-    "id": 729,
+    "id": 552,
     "filename": "Bukadra -W.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -10207,7 +7729,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Bukadra -W.xlsx"
   },
   {
-    "id": 730,
+    "id": 553,
     "filename": "Burj Al Nojoom (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -10221,21 +7743,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Burj Al Nojoom (1).xlsx"
   },
   {
-    "id": 731,
-    "filename": "Burj Al Nojoom.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 608,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 50666,
-    "size_formatted": "49.5 KB",
-    "date_modified": "2026-09-30 18:46",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Burj Al Nojoom.xlsx"
-  },
-  {
-    "id": 732,
+    "id": 554,
     "filename": "Burj Crown (435).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -10249,7 +7757,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Burj Crown (435).xlsx"
   },
   {
-    "id": 733,
+    "id": 555,
     "filename": "Burj Crown 2022.xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -10263,21 +7771,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Burj Crown 2022.xlsx"
   },
   {
-    "id": 734,
-    "filename": "Burj Crown.xlsx",
-    "extension": "XLSX",
-    "tabs": 3,
-    "accepted_rows": 259,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 21787,
-    "size_formatted": "21.3 KB",
-    "date_modified": "2026-09-30 18:46",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Burj Crown.xlsx"
-  },
-  {
-    "id": 735,
+    "id": 556,
     "filename": "Burj Khalifa DOWN TOWN (Sorted)-linked.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -10291,7 +7785,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Burj Khalifa DOWN TOWN (Sorted)-linked.xlsx"
   },
   {
-    "id": 736,
+    "id": 557,
     "filename": "Burj Lake Address Downtown  (c).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -10305,7 +7799,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Burj Lake Address Downtown  (c).xlsx"
   },
   {
-    "id": 737,
+    "id": 558,
     "filename": "Burj Lake Address Downtown 2022 (c).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -10319,7 +7813,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Burj Lake Address Downtown 2022 (c).xlsx"
   },
   {
-    "id": 738,
+    "id": 559,
     "filename": "Burj Royale (181).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -10333,7 +7827,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Burj Royale (181).xlsx"
   },
   {
-    "id": 739,
+    "id": 560,
     "filename": "Burj Royale 2022.xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -10347,21 +7841,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Burj Royale 2022.xlsx"
   },
   {
-    "id": 740,
-    "filename": "Burj Royale.xlsx",
-    "extension": "XLSX",
-    "tabs": 3,
-    "accepted_rows": 120,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 15705,
-    "size_formatted": "15.3 KB",
-    "date_modified": "2026-09-30 18:46",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Burj Royale.xlsx"
-  },
-  {
-    "id": 741,
+    "id": 561,
     "filename": "Burj Vista T1 T2.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -10375,21 +7855,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Burj Vista T1 T2.xlsx"
   },
   {
-    "id": 742,
-    "filename": "Business Bay (2025 PLOTS ONLY).xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 139,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 34060,
-    "size_formatted": "33.3 KB",
-    "date_modified": "2026-09-30 18:46",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Business Bay (2025 PLOTS ONLY).xlsx"
-  },
-  {
-    "id": 743,
+    "id": 562,
     "filename": "Business Bay (C) (2022) (1).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -10403,7 +7869,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Business Bay (C) (2022) (1).xlsx"
   },
   {
-    "id": 744,
+    "id": 563,
     "filename": "Business Bay (C) (2022).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -10417,7 +7883,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Business Bay (C) (2022).xlsx"
   },
   {
-    "id": 745,
+    "id": 564,
     "filename": "Business Bay (C) Nov 2022.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -10431,7 +7897,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Business Bay (C) Nov 2022.xlsx"
   },
   {
-    "id": 746,
+    "id": 565,
     "filename": "Business Bay (Commercial and Plot April 2024).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -10445,7 +7911,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Business Bay (Commercial and Plot April 2024).xlsx"
   },
   {
-    "id": 747,
+    "id": 566,
     "filename": "Business Bay (Land Nov 2024).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -10459,7 +7925,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Business Bay (Land Nov 2024).xlsx"
   },
   {
-    "id": 748,
+    "id": 567,
     "filename": "Business Bay (Nov 2024).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -10473,7 +7939,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Business Bay (Nov 2024).xlsx"
   },
   {
-    "id": 749,
+    "id": 568,
     "filename": "Business Bay (Plot Only 2023).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -10487,7 +7953,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Business Bay (Plot Only 2023).xlsx"
   },
   {
-    "id": 750,
+    "id": 569,
     "filename": "Business Bay (Plot Only 2024).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -10501,7 +7967,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Business Bay (Plot Only 2024).xlsx"
   },
   {
-    "id": 751,
+    "id": 570,
     "filename": "BUSINESS BAY (Sorted)-linked.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -10515,7 +7981,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/BUSINESS BAY (Sorted)-linked.xlsx"
   },
   {
-    "id": 752,
+    "id": 571,
     "filename": "Business Bay 2023 Sxlsx.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -10529,7 +7995,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Business Bay 2023 Sxlsx.xlsx"
   },
   {
-    "id": 753,
+    "id": 572,
     "filename": "BV RES 1 to 6.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -10543,7 +8009,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/BV RES 1 to 6.xlsx"
   },
   {
-    "id": 754,
+    "id": 573,
     "filename": "Casa_Dora_KP__2_ (2021).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -10557,7 +8023,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Casa_Dora_KP__2_ (2021).xlsx"
   },
   {
-    "id": 755,
+    "id": 574,
     "filename": "Cedre Villas DSO (2021) (2909).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -10571,7 +8037,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Cedre Villas DSO (2021) (2909).xlsx"
   },
   {
-    "id": 756,
+    "id": 575,
     "filename": "CELESTIA A-B.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -10585,7 +8051,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/CELESTIA A-B.xlsx"
   },
   {
-    "id": 757,
+    "id": 576,
     "filename": "Central park (D) 59.xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -10599,7 +8065,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Central park (D) 59.xlsx"
   },
   {
-    "id": 758,
+    "id": 577,
     "filename": "Central Park City Walk(1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -10613,7 +8079,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Central Park City Walk(1).xlsx"
   },
   {
-    "id": 759,
+    "id": 578,
     "filename": "Central park.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -10627,7 +8093,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Central park.xlsx"
   },
   {
-    "id": 760,
+    "id": 579,
     "filename": "ChatstList tab.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -10641,7 +8107,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/ChatstList tab.xlsx"
   },
   {
-    "id": 761,
+    "id": 580,
     "filename": "ChatstList.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -10655,7 +8121,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/ChatstList.xlsx"
   },
   {
-    "id": 762,
+    "id": 581,
     "filename": "CherryWoods (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -10669,7 +8135,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/CherryWoods (1).xlsx"
   },
   {
-    "id": 763,
+    "id": 582,
     "filename": "CherryWoods.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -10683,7 +8149,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/CherryWoods.xlsx"
   },
   {
-    "id": 764,
+    "id": 583,
     "filename": "Chorisia 2.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -10697,7 +8163,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Chorisia 2.xlsx"
   },
   {
-    "id": 765,
+    "id": 584,
     "filename": "Chorisia 2022 (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -10711,7 +8177,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Chorisia 2022 (1).xlsx"
   },
   {
-    "id": 766,
+    "id": 585,
     "filename": "Chorisia 2022.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -10725,7 +8191,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Chorisia 2022.xlsx"
   },
   {
-    "id": 767,
+    "id": 586,
     "filename": "City Walk 2022 (c).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -10739,7 +8205,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/City Walk 2022 (c).xlsx"
   },
   {
-    "id": 768,
+    "id": 587,
     "filename": "City Walk, Nshama, Oxygen (Sorted)-linked.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -10753,7 +8219,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/City Walk, Nshama, Oxygen (Sorted)-linked.xlsx"
   },
   {
-    "id": 769,
+    "id": 588,
     "filename": "City Walk.xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -10767,7 +8233,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/City Walk.xlsx"
   },
   {
-    "id": 770,
+    "id": 589,
     "filename": "Claren Tower (c) (1).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -10781,7 +8247,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Claren Tower (c) (1).xlsx"
   },
   {
-    "id": 771,
+    "id": 590,
     "filename": "Claren Tower (c).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -10795,7 +8261,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Claren Tower (c).xlsx"
   },
   {
-    "id": 772,
+    "id": 591,
     "filename": "Collective - DUBAI_HILLS (1).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -10809,7 +8275,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Collective - DUBAI_HILLS (1).xlsx"
   },
   {
-    "id": 773,
+    "id": 592,
     "filename": "Collective - DUBAI_HILLS (2).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -10823,7 +8289,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Collective - DUBAI_HILLS (2).xlsx"
   },
   {
-    "id": 774,
+    "id": 593,
     "filename": "Collective - DUBAI_HILLS.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -10837,7 +8303,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Collective - DUBAI_HILLS.xlsx"
   },
   {
-    "id": 775,
+    "id": 594,
     "filename": "Collective 1 (96).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -10851,7 +8317,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Collective 1 (96).xlsx"
   },
   {
-    "id": 776,
+    "id": 595,
     "filename": "Collective 2 (260).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -10865,7 +8331,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Collective 2 (260).xlsx"
   },
   {
-    "id": 777,
+    "id": 596,
     "filename": "Creek Beach BayShore - Dubai Creek Harbour (232) (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -10879,7 +8345,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Creek Beach BayShore - Dubai Creek Harbour (232) (1).xlsx"
   },
   {
-    "id": 778,
+    "id": 597,
     "filename": "Creek Beach BayShore - Dubai Creek Harbour (232).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -10893,7 +8359,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Creek Beach BayShore - Dubai Creek Harbour (232).xlsx"
   },
   {
-    "id": 779,
+    "id": 598,
     "filename": "Creek Beach Breeze - Dubai Creek Harbour (122) 2022 (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -10907,7 +8373,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Creek Beach Breeze - Dubai Creek Harbour (122) 2022 (1).xlsx"
   },
   {
-    "id": 780,
+    "id": 599,
     "filename": "Creek Beach Breeze - Dubai Creek Harbour (122) 2022.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -10921,7 +8387,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Creek Beach Breeze - Dubai Creek Harbour (122) 2022.xlsx"
   },
   {
-    "id": 781,
+    "id": 600,
     "filename": "Creek Beach Summer - Dubai Creek Harbour (271) (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -10935,7 +8401,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Creek Beach Summer - Dubai Creek Harbour (271) (1).xlsx"
   },
   {
-    "id": 782,
+    "id": 601,
     "filename": "Creek Beach Summer - Dubai Creek Harbour (271).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -10949,7 +8415,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Creek Beach Summer - Dubai Creek Harbour (271).xlsx"
   },
   {
-    "id": 783,
+    "id": 602,
     "filename": "Creek Beach Sunset - Dubai Creek Harbour (83) (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -10963,7 +8429,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Creek Beach Sunset - Dubai Creek Harbour (83) (1).xlsx"
   },
   {
-    "id": 784,
+    "id": 603,
     "filename": "Creek Beach Sunset - Dubai Creek Harbour (83).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -10977,7 +8443,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Creek Beach Sunset - Dubai Creek Harbour (83).xlsx"
   },
   {
-    "id": 785,
+    "id": 604,
     "filename": "Creek Beach Surf- Dubai Creek Harbour (145) (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -10991,7 +8457,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Creek Beach Surf- Dubai Creek Harbour (145) (1).xlsx"
   },
   {
-    "id": 786,
+    "id": 605,
     "filename": "Creek Beach Surf- Dubai Creek Harbour (145).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -11005,7 +8471,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Creek Beach Surf- Dubai Creek Harbour (145).xlsx"
   },
   {
-    "id": 787,
+    "id": 606,
     "filename": "Creek Beach Vida Residences- Dubai Creek Harbour (153) (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -11019,7 +8485,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Creek Beach Vida Residences- Dubai Creek Harbour (153) (1).xlsx"
   },
   {
-    "id": 788,
+    "id": 607,
     "filename": "Creek Beach Vida Residences- Dubai Creek Harbour (153).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -11033,7 +8499,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Creek Beach Vida Residences- Dubai Creek Harbour (153).xlsx"
   },
   {
-    "id": 789,
+    "id": 608,
     "filename": "CREEK EDGE Tower 1,2 (c) (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -11047,7 +8513,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/CREEK EDGE Tower 1,2 (c) (1).xlsx"
   },
   {
-    "id": 790,
+    "id": 609,
     "filename": "CREEK EDGE Tower 1,2 (c).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -11061,7 +8527,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/CREEK EDGE Tower 1,2 (c).xlsx"
   },
   {
-    "id": 791,
+    "id": 610,
     "filename": "Creek Harbour 2023.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -11075,7 +8541,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Creek Harbour 2023.xlsx"
   },
   {
-    "id": 792,
+    "id": 611,
     "filename": "Creek Horizon The Lagoons (c) 2022 (1).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -11089,7 +8555,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Creek Horizon The Lagoons (c) 2022 (1).xlsx"
   },
   {
-    "id": 793,
+    "id": 612,
     "filename": "Creek Horizon The Lagoons (c) 2022.xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -11103,7 +8569,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Creek Horizon The Lagoons (c) 2022.xlsx"
   },
   {
-    "id": 794,
+    "id": 613,
     "filename": "D1 Residences  consolidated.xlsx",
     "extension": "XLSX",
     "tabs": 5,
@@ -11117,7 +8583,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/D1 Residences  consolidated.xlsx"
   },
   {
-    "id": 795,
+    "id": 614,
     "filename": "D1 Residences Sorted (2022).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -11131,7 +8597,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/D1 Residences Sorted (2022).xlsx"
   },
   {
-    "id": 796,
+    "id": 615,
     "filename": "D1 Villas (1379) 2022.xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -11145,7 +8611,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/D1 Villas (1379) 2022.xlsx"
   },
   {
-    "id": 797,
+    "id": 616,
     "filename": "D1 Villas only Sold (c)2022 1007.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -11159,7 +8625,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/D1 Villas only Sold (c)2022 1007.xlsx"
   },
   {
-    "id": 798,
+    "id": 617,
     "filename": "Damac height Cayan Tower Al Majara1 to 5 (1).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -11173,7 +8639,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac height Cayan Tower Al Majara1 to 5 (1).xlsx"
   },
   {
-    "id": 799,
+    "id": 618,
     "filename": "Damac height Cayan Tower Al Majara1 to 5.xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -11187,7 +8653,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac height Cayan Tower Al Majara1 to 5.xlsx"
   },
   {
-    "id": 800,
+    "id": 619,
     "filename": "DAMAC HILLS - CARSON (C) 2022 (1).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -11201,7 +8667,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/DAMAC HILLS - CARSON (C) 2022 (1).xlsx"
   },
   {
-    "id": 801,
+    "id": 620,
     "filename": "DAMAC HILLS - CARSON (C) 2022.xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -11215,7 +8681,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/DAMAC HILLS - CARSON (C) 2022.xlsx"
   },
   {
-    "id": 802,
+    "id": 621,
     "filename": "DAMAC HILLS - CARSON 2023.xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -11229,7 +8695,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/DAMAC HILLS - CARSON 2023.xlsx"
   },
   {
-    "id": 803,
+    "id": 622,
     "filename": "DAMAC HILLS - ROCHESTER (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -11243,7 +8709,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/DAMAC HILLS - ROCHESTER (1).xlsx"
   },
   {
-    "id": 804,
+    "id": 623,
     "filename": "DAMAC HILLS - ROCHESTER.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -11257,7 +8723,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/DAMAC HILLS - ROCHESTER.xlsx"
   },
   {
-    "id": 805,
+    "id": 624,
     "filename": "DAMAC HILLS - ROCKWOOD (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -11271,7 +8737,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/DAMAC HILLS - ROCKWOOD (1).xlsx"
   },
   {
-    "id": 806,
+    "id": 625,
     "filename": "DAMAC HILLS - ROCKWOOD.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -11285,7 +8751,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/DAMAC HILLS - ROCKWOOD.xlsx"
   },
   {
-    "id": 807,
+    "id": 626,
     "filename": "DAMAC HILLS - SILVER Spring.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -11299,7 +8765,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/DAMAC HILLS - SILVER Spring.xlsx"
   },
   {
-    "id": 808,
+    "id": 627,
     "filename": "Damac Hills (Nov 2024).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -11313,7 +8779,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac Hills (Nov 2024).xlsx"
   },
   {
-    "id": 809,
+    "id": 628,
     "filename": "Damac Hills (Plot Only 2024).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -11327,21 +8793,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac Hills (Plot Only 2024).xlsx"
   },
   {
-    "id": 810,
-    "filename": "Damac Hills 1 (2025 PLOTS ONLY).xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 2624,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 412286,
-    "size_formatted": "402.6 KB",
-    "date_modified": "2026-09-30 18:46",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac Hills 1 (2025 PLOTS ONLY).xlsx"
-  },
-  {
-    "id": 811,
+    "id": 629,
     "filename": "Damac Hills 1 (Plot Only 2023).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -11355,7 +8807,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac Hills 1 (Plot Only 2023).xlsx"
   },
   {
-    "id": 812,
+    "id": 630,
     "filename": "Damac hills 1 (Plot Only April 2024).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -11369,7 +8821,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac hills 1 (Plot Only April 2024).xlsx"
   },
   {
-    "id": 813,
+    "id": 631,
     "filename": "Damac Hills 2  land (Nov 2024).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -11383,7 +8835,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac Hills 2  land (Nov 2024).xlsx"
   },
   {
-    "id": 814,
+    "id": 632,
     "filename": "Damac Hills 2 (2023) (c).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -11397,21 +8849,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac Hills 2 (2023) (c).xlsx"
   },
   {
-    "id": 815,
-    "filename": "Damac Hills 2 (2025 PLOTS ONLY).xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 10746,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 1684350,
-    "size_formatted": "1.61 MB",
-    "date_modified": "2026-09-30 18:46",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac Hills 2 (2025 PLOTS ONLY).xlsx"
-  },
-  {
-    "id": 816,
+    "id": 633,
     "filename": "Damac hills 2 (Commercial and Plot April 2024).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -11425,7 +8863,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac hills 2 (Commercial and Plot April 2024).xlsx"
   },
   {
-    "id": 817,
+    "id": 634,
     "filename": "Damac Hills 2 (Nov 2024).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -11439,7 +8877,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac Hills 2 (Nov 2024).xlsx"
   },
   {
-    "id": 818,
+    "id": 635,
     "filename": "Damac Hills 2 (Plot Only 2023).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -11453,7 +8891,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac Hills 2 (Plot Only 2023).xlsx"
   },
   {
-    "id": 819,
+    "id": 636,
     "filename": "Damac Hills 2 (Plot Only 2024).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -11467,7 +8905,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac Hills 2 (Plot Only 2024).xlsx"
   },
   {
-    "id": 820,
+    "id": 637,
     "filename": "Damac HIlls 2 Akoya Oxygen (2022).xlsx",
     "extension": "XLSX",
     "tabs": 4,
@@ -11481,7 +8919,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac HIlls 2 Akoya Oxygen (2022).xlsx"
   },
   {
-    "id": 821,
+    "id": 638,
     "filename": "Damac HIlls 2 Akoya Oxygen (2023).xlsx",
     "extension": "XLSX",
     "tabs": 4,
@@ -11495,7 +8933,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac HIlls 2 Akoya Oxygen (2023).xlsx"
   },
   {
-    "id": 822,
+    "id": 639,
     "filename": "Damac Hills 2022 (c) (1).xlsx",
     "extension": "XLSX",
     "tabs": 4,
@@ -11509,7 +8947,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac Hills 2022 (c) (1).xlsx"
   },
   {
-    "id": 823,
+    "id": 640,
     "filename": "Damac Hills 2022 (c) (2).xlsx",
     "extension": "XLSX",
     "tabs": 5,
@@ -11523,7 +8961,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac Hills 2022 (c) (2).xlsx"
   },
   {
-    "id": 824,
+    "id": 641,
     "filename": "Damac Hills 2022 (c).xlsx",
     "extension": "XLSX",
     "tabs": 4,
@@ -11537,7 +8975,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac Hills 2022 (c).xlsx"
   },
   {
-    "id": 825,
+    "id": 642,
     "filename": "Damac hills Full Areas 2022 (c) (1).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -11551,7 +8989,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac hills Full Areas 2022 (c) (1).xlsx"
   },
   {
-    "id": 826,
+    "id": 643,
     "filename": "Damac hills Full Areas 2022 (c) (2).xlsx",
     "extension": "XLSX",
     "tabs": 4,
@@ -11565,7 +9003,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac hills Full Areas 2022 (c) (2).xlsx"
   },
   {
-    "id": 827,
+    "id": 644,
     "filename": "Damac hills Full Areas 2022 (c).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -11579,7 +9017,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac hills Full Areas 2022 (c).xlsx"
   },
   {
-    "id": 828,
+    "id": 645,
     "filename": "Damac Hills Land Nov 2024).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -11593,7 +9031,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac Hills Land Nov 2024).xlsx"
   },
   {
-    "id": 829,
+    "id": 646,
     "filename": "Damac Hills Villas  only 2022 (1).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -11607,7 +9045,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac Hills Villas  only 2022 (1).xlsx"
   },
   {
-    "id": 830,
+    "id": 647,
     "filename": "Damac Hills Villas  only 2022 (2).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -11621,7 +9059,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac Hills Villas  only 2022 (2).xlsx"
   },
   {
-    "id": 831,
+    "id": 648,
     "filename": "Damac Hills Villas  only 2022.xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -11635,7 +9073,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac Hills Villas  only 2022.xlsx"
   },
   {
-    "id": 832,
+    "id": 649,
     "filename": "DAMAC HILLS- PELHAM (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -11649,7 +9087,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/DAMAC HILLS- PELHAM (1).xlsx"
   },
   {
-    "id": 833,
+    "id": 650,
     "filename": "DAMAC HILLS- PELHAM.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -11663,21 +9101,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/DAMAC HILLS- PELHAM.xlsx"
   },
   {
-    "id": 834,
-    "filename": "Damac Lagoon (2025 PLOTS ONLY).xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 4727,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 736798,
-    "size_formatted": "719.5 KB",
-    "date_modified": "2026-09-30 18:46",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac Lagoon (2025 PLOTS ONLY).xlsx"
-  },
-  {
-    "id": 835,
+    "id": 651,
     "filename": "Damac Lagoon (Nov 2024).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -11691,7 +9115,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac Lagoon (Nov 2024).xlsx"
   },
   {
-    "id": 836,
+    "id": 652,
     "filename": "Damac Lagoon Land(Nov 2024).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -11705,7 +9129,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac Lagoon Land(Nov 2024).xlsx"
   },
   {
-    "id": 837,
+    "id": 653,
     "filename": "Damac Lagoons (Plot Only 2024).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -11719,7 +9143,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac Lagoons (Plot Only 2024).xlsx"
   },
   {
-    "id": 838,
+    "id": 654,
     "filename": "Damac maison 2022 (c).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -11733,7 +9157,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac maison 2022 (c).xlsx"
   },
   {
-    "id": 839,
+    "id": 655,
     "filename": "Damac maison.xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -11747,7 +9171,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac maison.xlsx"
   },
   {
-    "id": 840,
+    "id": 656,
     "filename": "Damac Towers By Paramount  - Tower Podium , A,B,C,D (1).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -11761,7 +9185,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac Towers By Paramount  - Tower Podium , A,B,C,D (1).xlsx"
   },
   {
-    "id": 841,
+    "id": 657,
     "filename": "Damac Towers By Paramount  - Tower Podium , A,B,C,D.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -11775,7 +9199,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac Towers By Paramount  - Tower Podium , A,B,C,D.xlsx"
   },
   {
-    "id": 842,
+    "id": 658,
     "filename": "Deira Islands 2025 (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -11789,21 +9213,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Deira Islands 2025 (1).xlsx"
   },
   {
-    "id": 843,
-    "filename": "Deira Islands 2025.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 176,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 23893,
-    "size_formatted": "23.3 KB",
-    "date_modified": "2026-09-30 18:46",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Deira Islands 2025.xlsx"
-  },
-  {
-    "id": 844,
+    "id": 659,
     "filename": "DHE_-_Golf_Place_2___Majestic_Vistas___Palm_Hills (1).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -11817,7 +9227,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/DHE_-_Golf_Place_2___Majestic_Vistas___Palm_Hills (1).xlsx"
   },
   {
-    "id": 845,
+    "id": 660,
     "filename": "DHE_-_Golf_Place_2___Majestic_Vistas___Palm_Hills (2).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -11831,7 +9241,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/DHE_-_Golf_Place_2___Majestic_Vistas___Palm_Hills (2).xlsx"
   },
   {
-    "id": 846,
+    "id": 661,
     "filename": "DHE_-_Golf_Place_2___Majestic_Vistas___Palm_Hills.xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -11845,7 +9255,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/DHE_-_Golf_Place_2___Majestic_Vistas___Palm_Hills.xlsx"
   },
   {
-    "id": 847,
+    "id": 662,
     "filename": "DIFC -Owners (1346).xlsx",
     "extension": "XLSX",
     "tabs": 4,
@@ -11859,7 +9269,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/DIFC -Owners (1346).xlsx"
   },
   {
-    "id": 848,
+    "id": 663,
     "filename": "DIP (Commercial and Plot Both 2023).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -11873,7 +9283,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/DIP (Commercial and Plot Both 2023).xlsx"
   },
   {
-    "id": 849,
+    "id": 664,
     "filename": "Discover Garden -  Al Furjan.xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -11887,7 +9297,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Discover Garden -  Al Furjan.xlsx"
   },
   {
-    "id": 850,
+    "id": 665,
     "filename": "Discover Garden.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -11901,21 +9311,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Discover Garden.xlsx"
   },
   {
-    "id": 851,
-    "filename": "Discovery Gardens.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 5390,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 758406,
-    "size_formatted": "740.6 KB",
-    "date_modified": "2026-09-30 18:46",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Discovery Gardens.xlsx"
-  },
-  {
-    "id": 852,
+    "id": 666,
     "filename": "Al Barsha South Fourth - JVC (Sorted).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -11929,7 +9325,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Barsha South Fourth - JVC (Sorted).xlsx"
   },
   {
-    "id": 853,
+    "id": 667,
     "filename": "AL BARSHAA (Sorted).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -11943,7 +9339,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/AL BARSHAA (Sorted).xlsx"
   },
   {
-    "id": 854,
+    "id": 668,
     "filename": "Al Barshaa South Third (Sorted).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -11957,21 +9353,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Barshaa South Third (Sorted).xlsx"
   },
   {
-    "id": 855,
-    "filename": "AL HEBIAH - Sports City - Motor City - Akoya (Sorted).xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 82401,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 21359999,
-    "size_formatted": "20.37 MB",
-    "date_modified": "2026-09-30 18:46",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/AL HEBIAH - Sports City - Motor City - Akoya (Sorted).xlsx"
-  },
-  {
-    "id": 856,
+    "id": 669,
     "filename": "Al Hebiah Fourth - Sports City (Sorted).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -11985,7 +9367,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Hebiah Fourth - Sports City (Sorted).xlsx"
   },
   {
-    "id": 857,
+    "id": 670,
     "filename": "Al Hebiah Third - Mudon - Akoya (Sorted).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -11999,21 +9381,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Hebiah Third - Mudon - Akoya (Sorted).xlsx"
   },
   {
-    "id": 858,
-    "filename": "Al Jaddaf.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 7932,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 678959,
-    "size_formatted": "663.0 KB",
-    "date_modified": "2026-09-30 18:46",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Jaddaf.xlsx"
-  },
-  {
-    "id": 859,
+    "id": 671,
     "filename": "Al Merkadh (Meydan) (Sorted).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -12027,7 +9395,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Merkadh (Meydan) (Sorted).xlsx"
   },
   {
-    "id": 860,
+    "id": 672,
     "filename": "Al Safouh.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -12041,7 +9409,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Safouh.xlsx"
   },
   {
-    "id": 861,
+    "id": 673,
     "filename": "Al Satwa.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -12055,7 +9423,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Satwa.xlsx"
   },
   {
-    "id": 862,
+    "id": 674,
     "filename": "Al Thanayah Fourth - Emirates Hills - Meadows - Springs (Sorted).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -12069,7 +9437,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Thanayah Fourth - Emirates Hills - Meadows - Springs (Sorted).xlsx"
   },
   {
-    "id": 863,
+    "id": 675,
     "filename": "Al Thanyah Fifth - Jumeirah Park - JLT - Jumeirah Isand - DMCC (Sorted).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -12083,21 +9451,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Thanyah Fifth - Jumeirah Park - JLT - Jumeirah Isand - DMCC (Sorted).xlsx"
   },
   {
-    "id": 864,
-    "filename": "Al Thanyah FIRST - Tecom (Sorted).xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 19084,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 4426686,
-    "size_formatted": "4.22 MB",
-    "date_modified": "2026-09-30 18:46",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Thanyah FIRST - Tecom (Sorted).xlsx"
-  },
-  {
-    "id": 865,
+    "id": 676,
     "filename": "Al Thanyah Second.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -12111,7 +9465,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Thanyah Second.xlsx"
   },
   {
-    "id": 866,
+    "id": 677,
     "filename": "Al Thanyah Third - The Greens - Lakes (Sorted).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -12125,7 +9479,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Thanyah Third - The Greens - Lakes (Sorted).xlsx"
   },
   {
-    "id": 867,
+    "id": 678,
     "filename": "Al Warsan - International City (Sorted).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -12139,7 +9493,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Warsan - International City (Sorted).xlsx"
   },
   {
-    "id": 868,
+    "id": 679,
     "filename": "Bukadra.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -12153,7 +9507,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Bukadra.xlsx"
   },
   {
-    "id": 869,
+    "id": 680,
     "filename": "Burj Khalifa DOWN TOWN (Sorted).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -12167,7 +9521,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Burj Khalifa DOWN TOWN (Sorted).xlsx"
   },
   {
-    "id": 870,
+    "id": 681,
     "filename": "BUSINESS BAY (Sorted).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -12181,21 +9535,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/BUSINESS BAY (Sorted).xlsx"
   },
   {
-    "id": 871,
-    "filename": "Downtown Views.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 2049,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 278492,
-    "size_formatted": "272.0 KB",
-    "date_modified": "2026-09-30 18:46",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Downtown Views.xlsx"
-  },
-  {
-    "id": 872,
+    "id": 682,
     "filename": "Dubai Creek Harbor.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -12209,7 +9549,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Dubai Creek Harbor.xlsx"
   },
   {
-    "id": 873,
+    "id": 683,
     "filename": "DUBAI INVESTMENT PARK (Sorted).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -12223,7 +9563,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/DUBAI INVESTMENT PARK (Sorted).xlsx"
   },
   {
-    "id": 874,
+    "id": 684,
     "filename": "Dubai Residential Complex.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -12237,7 +9577,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Dubai Residential Complex.xlsx"
   },
   {
-    "id": 875,
+    "id": 685,
     "filename": "Dubiotech (Dubai Science Park).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -12251,7 +9591,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Dubiotech (Dubai Science Park).xlsx"
   },
   {
-    "id": 876,
+    "id": 686,
     "filename": "Eyal Nasser.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -12265,7 +9605,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Eyal Nasser.xlsx"
   },
   {
-    "id": 877,
+    "id": 687,
     "filename": "Falcon City Of Wonders.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -12279,7 +9619,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Falcon City Of Wonders.xlsx"
   },
   {
-    "id": 878,
+    "id": 688,
     "filename": "Hadaeq Sheikh Mohammed Bin Rashid - Dubai Hills (Sorted).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -12293,7 +9633,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Hadaeq Sheikh Mohammed Bin Rashid - Dubai Hills (Sorted).xlsx"
   },
   {
-    "id": 879,
+    "id": 689,
     "filename": "Hadaeq Sheikh Mohammed Bin Rashid - Dubai Hills2 (Sorted).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -12307,7 +9647,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Hadaeq Sheikh Mohammed Bin Rashid - Dubai Hills2 (Sorted).xlsx"
   },
   {
-    "id": 880,
+    "id": 690,
     "filename": "Hatta.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -12321,7 +9661,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Hatta.xlsx"
   },
   {
-    "id": 881,
+    "id": 691,
     "filename": "Hessyan - Dubai Water Front (Sorted).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -12335,7 +9675,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Hessyan - Dubai Water Front (Sorted).xlsx"
   },
   {
-    "id": 882,
+    "id": 692,
     "filename": "Hor Al Anz.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -12349,7 +9689,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Hor Al Anz.xlsx"
   },
   {
-    "id": 883,
+    "id": 693,
     "filename": "IMPZ (Sorted).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -12363,7 +9703,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/IMPZ (Sorted).xlsx"
   },
   {
-    "id": 884,
+    "id": 694,
     "filename": "Island 2 BV (Sorted).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -12377,7 +9717,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Island 2 BV (Sorted).xlsx"
   },
   {
-    "id": 885,
+    "id": 695,
     "filename": "Jabal Ali (Sorted).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -12391,7 +9731,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jabal Ali (Sorted).xlsx"
   },
   {
-    "id": 886,
+    "id": 696,
     "filename": "Jumeirah (Sorted).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -12405,7 +9745,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah (Sorted).xlsx"
   },
   {
-    "id": 887,
+    "id": 697,
     "filename": "JVT (2019).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -12419,7 +9759,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/JVT (2019).xlsx"
   },
   {
-    "id": 888,
+    "id": 698,
     "filename": "Lehbab.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -12433,7 +9773,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Lehbab.xlsx"
   },
   {
-    "id": 889,
+    "id": 699,
     "filename": "liwan (Sorted).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -12447,7 +9787,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/liwan (Sorted).xlsx"
   },
   {
-    "id": 890,
+    "id": 700,
     "filename": "Local Hold 1.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -12461,7 +9801,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Local Hold 1.xlsx"
   },
   {
-    "id": 891,
+    "id": 701,
     "filename": "Local Hold 2.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -12475,7 +9815,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Local Hold 2.xlsx"
   },
   {
-    "id": 892,
+    "id": 702,
     "filename": "Local Hold 3.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -12489,7 +9829,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Local Hold 3.xlsx"
   },
   {
-    "id": 893,
+    "id": 703,
     "filename": "Madinat Al Mataar (Sorted).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -12503,7 +9843,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Madinat Al Mataar (Sorted).xlsx"
   },
   {
-    "id": 894,
+    "id": 704,
     "filename": "Madinat Dubai Almelaheyah (Sorted).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -12517,7 +9857,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Madinat Dubai Almelaheyah (Sorted).xlsx"
   },
   {
-    "id": 895,
+    "id": 705,
     "filename": "Mankhool.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -12531,7 +9871,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Mankhool.xlsx"
   },
   {
-    "id": 896,
+    "id": 706,
     "filename": "Marsa Dubai - JBR - Marina (Sorted).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -12545,7 +9885,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Marsa Dubai - JBR - Marina (Sorted).xlsx"
   },
   {
-    "id": 897,
+    "id": 707,
     "filename": "Mira and Oasis (Sorted).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -12559,7 +9899,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Mira and Oasis (Sorted).xlsx"
   },
   {
-    "id": 898,
+    "id": 708,
     "filename": "Mirdif (Sorted).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -12573,7 +9913,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Mirdif (Sorted).xlsx"
   },
   {
-    "id": 899,
+    "id": 709,
     "filename": "Muhaisanah.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -12587,7 +9927,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Muhaisanah.xlsx"
   },
   {
-    "id": 900,
+    "id": 710,
     "filename": "Nad Al Hamar (Sorted).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -12601,7 +9941,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Nad Al Hamar (Sorted).xlsx"
   },
   {
-    "id": 901,
+    "id": 711,
     "filename": "Nad Al Shiba (Sorted).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -12615,7 +9955,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Nad Al Shiba (Sorted).xlsx"
   },
   {
-    "id": 902,
+    "id": 712,
     "filename": "Nad Al Shiba First (M) (Sorted).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -12629,7 +9969,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Nad Al Shiba First (M) (Sorted).xlsx"
   },
   {
-    "id": 903,
+    "id": 713,
     "filename": "Nad Al Shiba Fourth.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -12643,7 +9983,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Nad Al Shiba Fourth.xlsx"
   },
   {
-    "id": 904,
+    "id": 714,
     "filename": "Nad Al Shiba Second.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -12657,7 +9997,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Nad Al Shiba Second.xlsx"
   },
   {
-    "id": 905,
+    "id": 715,
     "filename": "Nad Al Shiba Third.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -12671,7 +10011,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Nad Al Shiba Third.xlsx"
   },
   {
-    "id": 906,
+    "id": 716,
     "filename": "Naif.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -12685,7 +10025,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Naif.xlsx"
   },
   {
-    "id": 907,
+    "id": 717,
     "filename": "Nshama,  (Sorted).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -12699,7 +10039,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Nshama,  (Sorted).xlsx"
   },
   {
-    "id": 908,
+    "id": 718,
     "filename": "Oud Metha _ Oud Al Muteena.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -12713,7 +10053,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Oud Metha _ Oud Al Muteena.xlsx"
   },
   {
-    "id": 909,
+    "id": 719,
     "filename": "Palm (sorted).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -12727,7 +10067,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Palm (sorted).xlsx"
   },
   {
-    "id": 910,
+    "id": 720,
     "filename": "Port Saeed.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -12741,7 +10081,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Port Saeed.xlsx"
   },
   {
-    "id": 911,
+    "id": 721,
     "filename": "Ras Al Khai (Sorted).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -12755,7 +10095,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Ras Al Khai (Sorted).xlsx"
   },
   {
-    "id": 912,
+    "id": 722,
     "filename": "Reemram DG GC (Sorted).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -12769,7 +10109,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Reemram DG GC (Sorted).xlsx"
   },
   {
-    "id": 913,
+    "id": 723,
     "filename": "The Villa.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -12783,7 +10123,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/The Villa.xlsx"
   },
   {
-    "id": 914,
+    "id": 724,
     "filename": "Trade Cente (Sorted).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -12797,7 +10137,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Trade Cente (Sorted).xlsx"
   },
   {
-    "id": 915,
+    "id": 725,
     "filename": "TTAY,TWAR,WAHEDA,WAJEHA AL BHARIYAH,WARQA,WASL,W.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -12811,7 +10151,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/TTAY,TWAR,WAHEDA,WAJEHA AL BHARIYAH,WARQA,WASL,W.xlsx"
   },
   {
-    "id": 916,
+    "id": 726,
     "filename": "1. _ JBR _  (9827 contacts).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -12825,7 +10165,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/1. _ JBR _  (9827 contacts).xlsx"
   },
   {
-    "id": 917,
+    "id": 727,
     "filename": "10. _ Kempinski (The Palm) _(274 contacts) (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -12839,7 +10179,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/10. _ Kempinski (The Palm) _(274 contacts) (1).xlsx"
   },
   {
-    "id": 918,
+    "id": 728,
     "filename": "10. _ Kempinski (The Palm) _(274 contacts).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -12853,7 +10193,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/10. _ Kempinski (The Palm) _(274 contacts).xlsx"
   },
   {
-    "id": 919,
+    "id": 729,
     "filename": "11. _ TAJ Grandeur _ (230 contacts) (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -12867,7 +10207,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/11. _ TAJ Grandeur _ (230 contacts) (1).xlsx"
   },
   {
-    "id": 920,
+    "id": 730,
     "filename": "11. _ TAJ Grandeur _ (230 contacts).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -12881,7 +10221,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/11. _ TAJ Grandeur _ (230 contacts).xlsx"
   },
   {
-    "id": 921,
+    "id": 731,
     "filename": "12. AKG Building (Alqouz) 4773 contacts) (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -12895,7 +10235,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/12. AKG Building (Alqouz) 4773 contacts) (1).xlsx"
   },
   {
-    "id": 922,
+    "id": 732,
     "filename": "12. AKG Building (Alqouz) 4773 contacts).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -12909,7 +10249,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/12. AKG Building (Alqouz) 4773 contacts).xlsx"
   },
   {
-    "id": 923,
+    "id": 733,
     "filename": "13. _ Executive Towers (Business Bay) _ (3800 contacts) (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -12923,7 +10263,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/13. _ Executive Towers (Business Bay) _ (3800 contacts) (1).xlsx"
   },
   {
-    "id": 924,
+    "id": 734,
     "filename": "13. _ Executive Towers (Business Bay) _ (3800 contacts).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -12937,7 +10277,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/13. _ Executive Towers (Business Bay) _ (3800 contacts).xlsx"
   },
   {
-    "id": 925,
+    "id": 735,
     "filename": "14. _ Churchill Towers (Business Bay) _ (1603 contacts).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -12951,7 +10291,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/14. _ Churchill Towers (Business Bay) _ (1603 contacts).xlsx"
   },
   {
-    "id": 926,
+    "id": 736,
     "filename": "15. _ Opal Tower (Business Bay) _ (260 contacts) (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -12965,7 +10305,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/15. _ Opal Tower (Business Bay) _ (260 contacts) (1).xlsx"
   },
   {
-    "id": 927,
+    "id": 737,
     "filename": "15. _ Opal Tower (Business Bay) _ (260 contacts).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -12979,7 +10319,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/15. _ Opal Tower (Business Bay) _ (260 contacts).xlsx"
   },
   {
-    "id": 928,
+    "id": 738,
     "filename": "16. _ Coral Tower (Business Bay) _ (263 contacts).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -12993,7 +10333,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/16. _ Coral Tower (Business Bay) _ (263 contacts).xlsx"
   },
   {
-    "id": 929,
+    "id": 739,
     "filename": "17. _ Park Central (Business Bay) _ (208 contacts).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -13007,7 +10347,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/17. _ Park Central (Business Bay) _ (208 contacts).xlsx"
   },
   {
-    "id": 930,
+    "id": 740,
     "filename": "18. _ Windsor Manor (Business Bay) _ (615 contacts) (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -13021,7 +10361,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/18. _ Windsor Manor (Business Bay) _ (615 contacts) (1).xlsx"
   },
   {
-    "id": 931,
+    "id": 741,
     "filename": "18. _ Windsor Manor (Business Bay) _ (615 contacts).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -13035,7 +10375,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/18. _ Windsor Manor (Business Bay) _ (615 contacts).xlsx"
   },
   {
-    "id": 932,
+    "id": 742,
     "filename": "19. _ XL Tower (Business Bay) _ (194 contacts).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -13049,7 +10389,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/19. _ XL Tower (Business Bay) _ (194 contacts).xlsx"
   },
   {
-    "id": 933,
+    "id": 743,
     "filename": "2. _ Shorelines _ (The Palm)  (2175 contacts) (1).xlsx",
     "extension": "XLSX",
     "tabs": 18,
@@ -13063,7 +10403,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/2. _ Shorelines _ (The Palm)  (2175 contacts) (1).xlsx"
   },
   {
-    "id": 934,
+    "id": 744,
     "filename": "2. _ Shorelines _ (The Palm)  (2175 contacts).xlsx",
     "extension": "XLSX",
     "tabs": 18,
@@ -13077,7 +10417,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/2. _ Shorelines _ (The Palm)  (2175 contacts).xlsx"
   },
   {
-    "id": 935,
+    "id": 745,
     "filename": "23. Lagovista (IMPZ) (1554 contacts).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -13091,7 +10431,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/23. Lagovista (IMPZ) (1554 contacts).xlsx"
   },
   {
-    "id": 936,
+    "id": 746,
     "filename": "24. Lakeside (IMPZ) @ (2781 contacts).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -13105,7 +10445,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/24. Lakeside (IMPZ) @ (2781 contacts).xlsx"
   },
   {
-    "id": 937,
+    "id": 747,
     "filename": "25. _ Tiara (The Palm) _ (463 contacts).xls",
     "extension": "XLS",
     "tabs": 1,
@@ -13119,7 +10459,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/25. _ Tiara (The Palm) _ (463 contacts).xls"
   },
   {
-    "id": 938,
+    "id": 748,
     "filename": "26. Ghoroob (Mirdiff) @  (2210 contacts).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -13133,7 +10473,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/26. Ghoroob (Mirdiff) @  (2210 contacts).xlsx"
   },
   {
-    "id": 939,
+    "id": 749,
     "filename": "27. One Tower (Tecom) @  (191 contacts).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -13147,7 +10487,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/27. One Tower (Tecom) @  (191 contacts).xlsx"
   },
   {
-    "id": 940,
+    "id": 750,
     "filename": "28. Executive Heights (Tecom) @  (341 contacts).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -13161,7 +10501,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/28. Executive Heights (Tecom) @  (341 contacts).xlsx"
   },
   {
-    "id": 941,
+    "id": 751,
     "filename": "3. _ JLT _ (18 towers) (1).xlsx",
     "extension": "XLSX",
     "tabs": 15,
@@ -13175,7 +10515,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/3. _ JLT _ (18 towers) (1).xlsx"
   },
   {
-    "id": 942,
+    "id": 752,
     "filename": "3. _ JLT _ (18 towers).xlsx",
     "extension": "XLSX",
     "tabs": 15,
@@ -13189,7 +10529,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/3. _ JLT _ (18 towers).xlsx"
   },
   {
-    "id": 943,
+    "id": 753,
     "filename": "4. _ Golden Mile (The Palm) _ (722 contacts) (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -13203,7 +10543,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/4. _ Golden Mile (The Palm) _ (722 contacts) (1).xlsx"
   },
   {
-    "id": 944,
+    "id": 754,
     "filename": "4. _ Golden Mile (The Palm) _ (722 contacts).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -13217,7 +10557,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/4. _ Golden Mile (The Palm) _ (722 contacts).xlsx"
   },
   {
-    "id": 945,
+    "id": 755,
     "filename": "5. _ Marina residence (The Palm) _ (909 contacts) (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -13231,7 +10571,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/5. _ Marina residence (The Palm) _ (909 contacts) (1).xlsx"
   },
   {
-    "id": 946,
+    "id": 756,
     "filename": "5. _ Marina residence (The Palm) _ (909 contacts).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -13245,7 +10585,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/5. _ Marina residence (The Palm) _ (909 contacts).xlsx"
   },
   {
-    "id": 947,
+    "id": 757,
     "filename": "6. Discovery Gardens (DG) @ June 2016 (4931 contacts) (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -13259,7 +10599,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/6. Discovery Gardens (DG) @ June 2016 (4931 contacts) (1).xlsx"
   },
   {
-    "id": 948,
+    "id": 758,
     "filename": "6. Discovery Gardens (DG) @ June 2016 (4931 contacts).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -13273,7 +10613,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/6. Discovery Gardens (DG) @ June 2016 (4931 contacts).xlsx"
   },
   {
-    "id": 949,
+    "id": 759,
     "filename": "7. _ Fairmont residence (The Palm) _ (540 contacts) (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -13287,7 +10627,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/7. _ Fairmont residence (The Palm) _ (540 contacts) (1).xlsx"
   },
   {
-    "id": 950,
+    "id": 760,
     "filename": "7. _ Fairmont residence (The Palm) _ (540 contacts).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -13301,7 +10641,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/7. _ Fairmont residence (The Palm) _ (540 contacts).xlsx"
   },
   {
-    "id": 951,
+    "id": 761,
     "filename": "8. The Crescent (IMPZ)(1260 contacts) (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -13315,7 +10655,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/8. The Crescent (IMPZ)(1260 contacts) (1).xlsx"
   },
   {
-    "id": 952,
+    "id": 762,
     "filename": "8. The Crescent (IMPZ)(1260 contacts).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -13329,7 +10669,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/8. The Crescent (IMPZ)(1260 contacts).xlsx"
   },
   {
-    "id": 953,
+    "id": 763,
     "filename": "9. _ Oceana (The Palm) _ (1).xlsx",
     "extension": "XLSX",
     "tabs": 7,
@@ -13343,7 +10683,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/9. _ Oceana (The Palm) _ (1).xlsx"
   },
   {
-    "id": 954,
+    "id": 764,
     "filename": "9. _ Oceana (The Palm) _.xlsx",
     "extension": "XLSX",
     "tabs": 7,
@@ -13357,7 +10697,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/9. _ Oceana (The Palm) _.xlsx"
   },
   {
-    "id": 955,
+    "id": 765,
     "filename": "Avant Tower - Dubai Marina.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -13371,7 +10711,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Avant Tower - Dubai Marina.xlsx"
   },
   {
-    "id": 956,
+    "id": 766,
     "filename": "Bay Square (Business Bay).xls",
     "extension": "XLS",
     "tabs": 1,
@@ -13385,7 +10725,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Bay Square (Business Bay).xls"
   },
   {
-    "id": 957,
+    "id": 767,
     "filename": "Baywater - Business Bay.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -13399,7 +10739,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Baywater - Business Bay.xlsx"
   },
   {
-    "id": 958,
+    "id": 768,
     "filename": "Botanica Tower.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -13413,21 +10753,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Botanica Tower.xlsx"
   },
   {
-    "id": 959,
-    "filename": "Burj Al Nojoom.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 608,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 81425,
-    "size_formatted": "79.5 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Burj Al Nojoom.xlsx"
-  },
-  {
-    "id": 960,
+    "id": 769,
     "filename": "Central Park (DIFC) @  (601 contacts).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -13441,7 +10767,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Central Park (DIFC) @  (601 contacts).xlsx"
   },
   {
-    "id": 961,
+    "id": 770,
     "filename": "Churchill Towers (Business Bay)(1603 contacts).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -13455,7 +10781,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Churchill Towers (Business Bay)(1603 contacts).xlsx"
   },
   {
-    "id": 962,
+    "id": 771,
     "filename": "Coral Tower (Business Bay) (263 contacts).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -13469,7 +10795,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Coral Tower (Business Bay) (263 contacts).xlsx"
   },
   {
-    "id": 963,
+    "id": 772,
     "filename": "D3 (Dubai Design District) @ (1249 contacts).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -13483,35 +10809,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/D3 (Dubai Design District) @ (1249 contacts).xlsx"
   },
   {
-    "id": 964,
-    "filename": "Diamond Tower - Sport City.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 291,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 62640,
-    "size_formatted": "61.2 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Diamond Tower - Sport City.xlsx"
-  },
-  {
-    "id": 965,
-    "filename": "Discovery Gardens.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 7456,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 556497,
-    "size_formatted": "543.5 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Discovery Gardens.xlsx"
-  },
-  {
-    "id": 966,
+    "id": 773,
     "filename": "Dubai Arch Tower (G1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -13525,7 +10823,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Dubai Arch Tower (G1).xlsx"
   },
   {
-    "id": 967,
+    "id": 774,
     "filename": "Executive Towers (Business Bay) @(3800 contacts).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -13539,91 +10837,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Executive Towers (Business Bay) @(3800 contacts).xlsx"
   },
   {
-    "id": 968,
-    "filename": "JBR.xlsx",
-    "extension": "XLSX",
-    "tabs": 3,
-    "accepted_rows": 10749,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 683872,
-    "size_formatted": "667.8 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/JBR.xlsx"
-  },
-  {
-    "id": 969,
-    "filename": "JLT.xlsx",
-    "extension": "XLSX",
-    "tabs": 3,
-    "accepted_rows": 8165,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 633677,
-    "size_formatted": "618.8 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/JLT.xlsx"
-  },
-  {
-    "id": 970,
-    "filename": "Jumeirah Lakes Towers Al Seef Tower 3 (U1).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 336,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 36703,
-    "size_formatted": "35.8 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Al Seef Tower 3 (U1).xlsx"
-  },
-  {
-    "id": 971,
-    "filename": "Jumeirah Lakes Towers Bonnington Tower (J3).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 498,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 45704,
-    "size_formatted": "44.6 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Bonnington Tower (J3).xlsx"
-  },
-  {
-    "id": 972,
-    "filename": "Jumeirah Lakes Towers Dome Tower (N1).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 354,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 27998,
-    "size_formatted": "27.3 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Dome Tower (N1).xlsx"
-  },
-  {
-    "id": 973,
-    "filename": "Jumeirah Lakes Towers Gemplex I (DMCC).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 106,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 15605,
-    "size_formatted": "15.2 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Gemplex I (DMCC).xlsx"
-  },
-  {
-    "id": 974,
+    "id": 775,
     "filename": "Jumeirah Lakes Towers Gemplex II (DMCC) (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -13637,329 +10851,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Gemplex II (DMCC) (1).xlsx"
   },
   {
-    "id": 975,
-    "filename": "Jumeirah Lakes Towers Gemplex II (DMCC).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 150,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 17754,
-    "size_formatted": "17.3 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Gemplex II (DMCC).xlsx"
-  },
-  {
-    "id": 976,
-    "filename": "Jumeirah Lakes Towers Gemplex III (DMCC).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 79,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 13916,
-    "size_formatted": "13.6 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Gemplex III (DMCC).xlsx"
-  },
-  {
-    "id": 977,
-    "filename": "Jumeirah Lakes Towers Global Lake View Tower 1 (E1).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 700,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 64006,
-    "size_formatted": "62.5 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Global Lake View Tower 1 (E1).xlsx"
-  },
-  {
-    "id": 978,
-    "filename": "Jumeirah Lakes Towers Gold Crest Executive (C2).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 1058,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 89881,
-    "size_formatted": "87.8 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Gold Crest Executive (C2).xlsx"
-  },
-  {
-    "id": 979,
-    "filename": "Jumeirah Lakes Towers Gold Crest View (V2).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 784,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 71498,
-    "size_formatted": "69.8 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Gold Crest View (V2).xlsx"
-  },
-  {
-    "id": 980,
-    "filename": "Jumeirah Lakes Towers Gold Crest View 2 (J1).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 976,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 86634,
-    "size_formatted": "84.6 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Gold Crest View 2 (J1).xlsx"
-  },
-  {
-    "id": 981,
-    "filename": "Jumeirah Lakes Towers Ibrahim Obaidalla Tower (J2).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 481,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 45248,
-    "size_formatted": "44.2 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Ibrahim Obaidalla Tower (J2).xlsx"
-  },
-  {
-    "id": 982,
-    "filename": "Jumeirah Lakes Towers Icon Tower 1.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 706,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 66679,
-    "size_formatted": "65.1 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Icon Tower 1.xlsx"
-  },
-  {
-    "id": 983,
-    "filename": "Jumeirah Lakes Towers Icon Tower 2.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 685,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 64155,
-    "size_formatted": "62.7 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Icon Tower 2.xlsx"
-  },
-  {
-    "id": 984,
-    "filename": "Jumeirah Lakes Towers Indigo Icon Tower (F3).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 440,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 39867,
-    "size_formatted": "38.9 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Indigo Icon Tower (F3).xlsx"
-  },
-  {
-    "id": 985,
-    "filename": "Jumeirah Lakes Towers Indigo Tower (D1).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 649,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 60578,
-    "size_formatted": "59.2 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Indigo Tower (D1).xlsx"
-  },
-  {
-    "id": 986,
-    "filename": "Jumeirah Lakes Towers Laguna Tower Hotel Residences (A2).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 684,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 62906,
-    "size_formatted": "61.4 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Laguna Tower Hotel Residences (A2).xlsx"
-  },
-  {
-    "id": 987,
-    "filename": "Jumeirah Lakes Towers Lake Side Residence (A3).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 793,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 70651,
-    "size_formatted": "69.0 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Lake Side Residence (A3).xlsx"
-  },
-  {
-    "id": 988,
-    "filename": "Jumeirah Lakes Towers Lake Terrace.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 1116,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 99086,
-    "size_formatted": "96.8 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Lake Terrace.xlsx"
-  },
-  {
-    "id": 989,
-    "filename": "Jumeirah Lakes Towers Lake View Tower (B2).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 1068,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 94070,
-    "size_formatted": "91.9 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Lake View Tower (B2).xlsx"
-  },
-  {
-    "id": 990,
-    "filename": "Jumeirah Lakes Towers Lakepoint (N2).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 895,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 72524,
-    "size_formatted": "70.8 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Lakepoint (N2).xlsx"
-  },
-  {
-    "id": 991,
-    "filename": "Jumeirah Lakes Towers Palladium Tower (C3).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 649,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 56910,
-    "size_formatted": "55.6 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Palladium Tower (C3).xlsx"
-  },
-  {
-    "id": 992,
-    "filename": "Jumeirah Lakes Towers Platinum Tower (I2).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 773,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 54038,
-    "size_formatted": "52.8 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Platinum Tower (I2).xlsx"
-  },
-  {
-    "id": 993,
-    "filename": "Jumeirah Lakes Towers Saba 2 Tower (Q3).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 751,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 70209,
-    "size_formatted": "68.6 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Saba 2 Tower (Q3).xlsx"
-  },
-  {
-    "id": 994,
-    "filename": "Jumeirah Lakes Towers Saba 3 Tower (Q1).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 701,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 66678,
-    "size_formatted": "65.1 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Saba 3 Tower (Q1).xlsx"
-  },
-  {
-    "id": 995,
-    "filename": "Jumeirah Lakes Towers Sherah Tower (E2).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 462,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 45042,
-    "size_formatted": "44.0 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Sherah Tower (E2).xlsx"
-  },
-  {
-    "id": 996,
-    "filename": "Jumeirah Lakes Towers Tamweel Tower (U3).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 215,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 26906,
-    "size_formatted": "26.3 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Tamweel Tower (U3).xlsx"
-  },
-  {
-    "id": 997,
-    "filename": "Jumeirah Lakes Towers Tiffany Tower (W2).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 556,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 47462,
-    "size_formatted": "46.3 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Lakes Towers Tiffany Tower (W2).xlsx"
-  },
-  {
-    "id": 998,
+    "id": 776,
     "filename": "Lakes Towers Al Seef Tower 2 (U2).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -13973,91 +10865,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Lakes Towers Al Seef Tower 2 (U2).xlsx"
   },
   {
-    "id": 999,
-    "filename": "MUDON p1.xls",
-    "extension": "XLS",
-    "tabs": 1,
-    "accepted_rows": 2504,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 162816,
-    "size_formatted": "159.0 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/MUDON p1.xls"
-  },
-  {
-    "id": 1000,
-    "filename": "MUDON p2.xls",
-    "extension": "XLS",
-    "tabs": 1,
-    "accepted_rows": 5364,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 348672,
-    "size_formatted": "340.5 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/MUDON p2.xls"
-  },
-  {
-    "id": 1001,
-    "filename": "MUDON p3 - Arabella.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 557,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 30244,
-    "size_formatted": "29.5 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/MUDON p3 - Arabella.xlsx"
-  },
-  {
-    "id": 1002,
-    "filename": "Oceanic Tower - Dubai Marina.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 206,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 57785,
-    "size_formatted": "56.4 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Oceanic Tower - Dubai Marina.xlsx"
-  },
-  {
-    "id": 1003,
-    "filename": "OCF_List_of_Current_Unit_Owners_1WC5I.XLSX",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 1208,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 78563,
-    "size_formatted": "76.7 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/OCF_List_of_Current_Unit_Owners_1WC5I.XLSX"
-  },
-  {
-    "id": 1004,
-    "filename": "One by Omniyat - Business Bay.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 146,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 16008,
-    "size_formatted": "15.6 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/One by Omniyat - Business Bay.xlsx"
-  },
-  {
-    "id": 1005,
+    "id": 777,
     "filename": "Palm Jumeirah Fairmont Residences.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -14071,7 +10879,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Palm Jumeirah Fairmont Residences.xlsx"
   },
   {
-    "id": 1006,
+    "id": 778,
     "filename": "Palm Jumeirah Golden Mile (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -14085,7 +10893,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Palm Jumeirah Golden Mile (1).xlsx"
   },
   {
-    "id": 1007,
+    "id": 779,
     "filename": "Palm Jumeirah Golden Mile.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -14099,7 +10907,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Palm Jumeirah Golden Mile.xlsx"
   },
   {
-    "id": 1008,
+    "id": 780,
     "filename": "Palm Jumeirah Grandeur Residences.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -14113,7 +10921,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Palm Jumeirah Grandeur Residences.xlsx"
   },
   {
-    "id": 1009,
+    "id": 781,
     "filename": "Palm Jumeirah Kempinski.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -14127,7 +10935,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Palm Jumeirah Kempinski.xlsx"
   },
   {
-    "id": 1010,
+    "id": 782,
     "filename": "Palm Jumeirah Marina Residences.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -14141,7 +10949,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Palm Jumeirah Marina Residences.xlsx"
   },
   {
-    "id": 1011,
+    "id": 783,
     "filename": "Palm Jumeirah Oceana (H8).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -14155,21 +10963,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Palm Jumeirah Oceana (H8).xlsx"
   },
   {
-    "id": 1012,
-    "filename": "Palm Jumeirah Royal Amwaj Residences.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 972,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 53608,
-    "size_formatted": "52.4 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Palm Jumeirah Royal Amwaj Residences.xlsx"
-  },
-  {
-    "id": 1013,
+    "id": 784,
     "filename": "Palm Jumeirah Shorelines.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -14183,7 +10977,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Palm Jumeirah Shorelines.xlsx"
   },
   {
-    "id": 1014,
+    "id": 785,
     "filename": "PALM JUMEIRAH.xlsx",
     "extension": "XLSX",
     "tabs": 7,
@@ -14197,7 +10991,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/PALM JUMEIRAH.xlsx"
   },
   {
-    "id": 1015,
+    "id": 786,
     "filename": "Park Central (Business Bay) (208 contacts).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -14211,7 +11005,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Park Central (Business Bay) (208 contacts).xlsx"
   },
   {
-    "id": 1016,
+    "id": 787,
     "filename": "Park Tower (DIFC) @ June (994 contacts).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -14225,35 +11019,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Park Tower (DIFC) @ June (994 contacts).xlsx"
   },
   {
-    "id": 1017,
-    "filename": "Sky Gardens - DIFC.XLSX",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 864,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 56191,
-    "size_formatted": "54.9 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Sky Gardens - DIFC.XLSX"
-  },
-  {
-    "id": 1018,
-    "filename": "towers  data.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 9216,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 543189,
-    "size_formatted": "530.5 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/towers  data.xlsx"
-  },
-  {
-    "id": 1019,
+    "id": 788,
     "filename": "TR-PALM.xls",
     "extension": "XLS",
     "tabs": 1,
@@ -14267,35 +11033,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/TR-PALM.xls"
   },
   {
-    "id": 1020,
-    "filename": "UNIT TYPES.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 22953,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 857159,
-    "size_formatted": "837.1 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/UNIT TYPES.xlsx"
-  },
-  {
-    "id": 1021,
-    "filename": "V3 Tower - JLT.XLSX",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 1147,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 74611,
-    "size_formatted": "72.9 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/V3 Tower - JLT.XLSX"
-  },
-  {
-    "id": 1022,
+    "id": 789,
     "filename": "Al Barari (Special 2025).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -14309,7 +11047,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Barari (Special 2025).xlsx"
   },
   {
-    "id": 1023,
+    "id": 790,
     "filename": "Arabian Ranches 1, 2, 3 (Special 2025).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -14323,7 +11061,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Arabian Ranches 1, 2, 3 (Special 2025).xlsx"
   },
   {
-    "id": 1024,
+    "id": 791,
     "filename": "Arjan (Special 2025)-1.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -14337,7 +11075,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Arjan (Special 2025)-1.xlsx"
   },
   {
-    "id": 1025,
+    "id": 792,
     "filename": "Bay Villas - Dubai Islands (Special 2025).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -14351,7 +11089,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Bay Villas - Dubai Islands (Special 2025).xlsx"
   },
   {
-    "id": 1026,
+    "id": 793,
     "filename": "Bluewater (Special 2025).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -14365,7 +11103,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Bluewater (Special 2025).xlsx"
   },
   {
-    "id": 1027,
+    "id": 794,
     "filename": "Business Bay (Special 2025).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -14379,7 +11117,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Business Bay (Special 2025).xlsx"
   },
   {
-    "id": 1028,
+    "id": 795,
     "filename": "City Walk (Special 2025)-1.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -14393,7 +11131,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/City Walk (Special 2025)-1.xlsx"
   },
   {
-    "id": 1029,
+    "id": 796,
     "filename": "Damac Hills 1 (Special 2025).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -14407,7 +11145,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac Hills 1 (Special 2025).xlsx"
   },
   {
-    "id": 1030,
+    "id": 797,
     "filename": "Damac Hills 2 (Special 2025)-1.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -14421,7 +11159,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac Hills 2 (Special 2025)-1.xlsx"
   },
   {
-    "id": 1031,
+    "id": 798,
     "filename": "Damac Lagoon (Special 2025).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -14435,7 +11173,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac Lagoon (Special 2025).xlsx"
   },
   {
-    "id": 1032,
+    "id": 799,
     "filename": "Downtown (Special 2025).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -14449,7 +11187,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Downtown (Special 2025).xlsx"
   },
   {
-    "id": 1033,
+    "id": 800,
     "filename": "Dubai Creek Harbour (Special 2025)-1.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -14463,7 +11201,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Dubai Creek Harbour (Special 2025)-1.xlsx"
   },
   {
-    "id": 1034,
+    "id": 801,
     "filename": "Dubai Hills (Special 2025).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -14477,7 +11215,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Dubai Hills (Special 2025).xlsx"
   },
   {
-    "id": 1035,
+    "id": 802,
     "filename": "Dubai Marina (Special 2025).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -14491,7 +11229,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Dubai Marina (Special 2025).xlsx"
   },
   {
-    "id": 1036,
+    "id": 803,
     "filename": "Dubai South (Special 2025).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -14505,7 +11243,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Dubai South (Special 2025).xlsx"
   },
   {
-    "id": 1037,
+    "id": 804,
     "filename": "Emaar Beachfront (Special 2025).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -14519,7 +11257,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Emaar Beachfront (Special 2025).xlsx"
   },
   {
-    "id": 1038,
+    "id": 805,
     "filename": "Emaar South (Special 2025) (2).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -14533,7 +11271,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Emaar South (Special 2025) (2).xlsx"
   },
   {
-    "id": 1039,
+    "id": 806,
     "filename": "Emirates Living (Special 2025) (1).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -14547,21 +11285,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Emirates Living (Special 2025) (1).xlsx"
   },
   {
-    "id": 1040,
-    "filename": "Furjan (Special 2025).xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 31225,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 4065119,
-    "size_formatted": "3.88 MB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Furjan (Special 2025).xlsx"
-  },
-  {
-    "id": 1041,
+    "id": 807,
     "filename": "Greens (Special 2025).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -14575,7 +11299,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Greens (Special 2025).xlsx"
   },
   {
-    "id": 1042,
+    "id": 808,
     "filename": "JBR (Special 2025) (1).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -14589,7 +11313,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/JBR (Special 2025) (1).xlsx"
   },
   {
-    "id": 1043,
+    "id": 809,
     "filename": "JLT (Special 2025).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -14603,7 +11327,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/JLT (Special 2025).xlsx"
   },
   {
-    "id": 1044,
+    "id": 810,
     "filename": "Jumeirah Bay (Special 2025).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -14617,7 +11341,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Bay (Special 2025).xlsx"
   },
   {
-    "id": 1045,
+    "id": 811,
     "filename": "Jumeirah Golf Estates (Special 2025).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -14631,7 +11355,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Golf Estates (Special 2025).xlsx"
   },
   {
-    "id": 1046,
+    "id": 812,
     "filename": "Jumeirah Island (Special 2025)-1.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -14645,7 +11369,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Island (Special 2025)-1.xlsx"
   },
   {
-    "id": 1047,
+    "id": 813,
     "filename": "Jumeirah Park (Special 2025)-1.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -14659,7 +11383,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Park (Special 2025)-1.xlsx"
   },
   {
-    "id": 1048,
+    "id": 814,
     "filename": "JVC (Special.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -14673,7 +11397,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/JVC (Special.xlsx"
   },
   {
-    "id": 1049,
+    "id": 815,
     "filename": "JVT (Special 2025).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -14687,7 +11411,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/JVT (Special 2025).xlsx"
   },
   {
-    "id": 1050,
+    "id": 816,
     "filename": "Lakes (Special 2025).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -14701,7 +11425,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Lakes (Special 2025).xlsx"
   },
   {
-    "id": 1051,
+    "id": 817,
     "filename": "Meydan (Special 2025).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -14715,7 +11439,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Meydan (Special 2025).xlsx"
   },
   {
-    "id": 1052,
+    "id": 818,
     "filename": "Mira - Mira Oasis (Special 2025).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -14729,7 +11453,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Mira - Mira Oasis (Special 2025).xlsx"
   },
   {
-    "id": 1053,
+    "id": 819,
     "filename": "MJL (Special 2025).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -14743,7 +11467,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/MJL (Special 2025).xlsx"
   },
   {
-    "id": 1054,
+    "id": 820,
     "filename": "Motor City (Special 2025).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -14757,7 +11481,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Motor City (Special 2025).xlsx"
   },
   {
-    "id": 1055,
+    "id": 821,
     "filename": "Nad Al Shiba (Special.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -14771,7 +11495,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Nad Al Shiba (Special.xlsx"
   },
   {
-    "id": 1056,
+    "id": 822,
     "filename": "Palm Jumeirah (Special 2025).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -14785,7 +11509,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Palm Jumeirah (Special 2025).xlsx"
   },
   {
-    "id": 1057,
+    "id": 823,
     "filename": "Port De La Mer (Special 2025).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -14799,7 +11523,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Port De La Mer (Special 2025).xlsx"
   },
   {
-    "id": 1058,
+    "id": 824,
     "filename": "Tilal Al Ghaf (Special 2025).xlsx",
     "extension": "XLSX",
     "tabs": 7,
@@ -14813,7 +11537,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Tilal Al Ghaf (Special 2025).xlsx"
   },
   {
-    "id": 1059,
+    "id": 825,
     "filename": "Town Square (Special 2025).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -14827,7 +11551,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Town Square (Special 2025).xlsx"
   },
   {
-    "id": 1060,
+    "id": 826,
     "filename": "Act One Act Two T1 - T2 2025 mobiles and emails  .xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -14841,7 +11565,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Act One Act Two T1 - T2 2025 mobiles and emails  .xlsx"
   },
   {
-    "id": 1061,
+    "id": 827,
     "filename": "Address Opera - 2025 mobiles and emails.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -14855,21 +11579,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Address Opera - 2025 mobiles and emails.xlsx"
   },
   {
-    "id": 1062,
-    "filename": "Arabian Ranches New  (1) (1).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 31472,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": "Arabian Ranches New  (1).xlsx",
-    "size_bytes": 1571729,
-    "size_formatted": "1.50 MB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Arabian Ranches New  (1) (1).xlsx"
-  },
-  {
-    "id": 1063,
+    "id": 828,
     "filename": "Bararri New xlsx (1) (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -14883,7 +11593,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Bararri New xlsx (1) (1).xlsx"
   },
   {
-    "id": 1064,
+    "id": 829,
     "filename": "bel_air 2025 mobiles and emails .xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -14897,7 +11607,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/bel_air 2025 mobiles and emails .xlsx"
   },
   {
-    "id": 1065,
+    "id": 830,
     "filename": "Bellevue 2025 mobiles.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -14911,7 +11621,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Bellevue 2025 mobiles.xlsx"
   },
   {
-    "id": 1066,
+    "id": 831,
     "filename": "BLISS 2 2025 mobiles and emails xlsx.xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -14925,7 +11635,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/BLISS 2 2025 mobiles and emails xlsx.xlsx"
   },
   {
-    "id": 1067,
+    "id": 832,
     "filename": "BLISS-1 2025 mobiles and emails.xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -14939,35 +11649,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/BLISS-1 2025 mobiles and emails.xlsx"
   },
   {
-    "id": 1068,
-    "filename": "Bu Kadra Plots (2).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 98,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": "Bu Kadra Plots.xlsx",
-    "size_bytes": 17076,
-    "size_formatted": "16.7 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Bu Kadra Plots (2).xlsx"
-  },
-  {
-    "id": 1069,
-    "filename": "Burj Crown.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 516,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 30945,
-    "size_formatted": "30.2 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Burj Crown.xlsx"
-  },
-  {
-    "id": 1070,
+    "id": 833,
     "filename": "Burj Lake Hotel - The Address DownTown , THE DUBAI MALL RESIDENCES 2025 mobiles and emails xlsx.xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -14981,7 +11663,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Burj Lake Hotel - The Address DownTown , THE DUBAI MALL RESIDENCES 2025 mobiles and emails xlsx.xlsx"
   },
   {
-    "id": 1071,
+    "id": 834,
     "filename": "Burj Royale 2025 mobiles .xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -14995,21 +11677,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Burj Royale 2025 mobiles .xlsx"
   },
   {
-    "id": 1072,
-    "filename": "Burj Royale.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 559,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 29471,
-    "size_formatted": "28.8 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Burj Royale.xlsx"
-  },
-  {
-    "id": 1073,
+    "id": 835,
     "filename": "Cavalli Casa.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -15023,21 +11691,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Cavalli Casa.xlsx"
   },
   {
-    "id": 1074,
-    "filename": "Chorisia 2.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 41,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 12040,
-    "size_formatted": "11.8 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Chorisia 2.xlsx"
-  },
-  {
-    "id": 1075,
+    "id": 836,
     "filename": "City Center Residences (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -15051,7 +11705,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/City Center Residences (1).xlsx"
   },
   {
-    "id": 1076,
+    "id": 837,
     "filename": "City Center Residences 2025 mobiles.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -15065,7 +11719,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/City Center Residences 2025 mobiles.xlsx"
   },
   {
-    "id": 1077,
+    "id": 838,
     "filename": "DAMAC HILLS -VENETO 2025 mobiles and emails.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -15079,7 +11733,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/DAMAC HILLS -VENETO 2025 mobiles and emails.xlsx"
   },
   {
-    "id": 1078,
+    "id": 839,
     "filename": "Damac Hills- GOLF PROPMONANDE 2025 mobiles and emails .xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -15093,7 +11747,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac Hills- GOLF PROPMONANDE 2025 mobiles and emails .xlsx"
   },
   {
-    "id": 1079,
+    "id": 840,
     "filename": "DAMAC HILLS-GOLF PANARAMA 2025  mobiles and emails .xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -15107,7 +11761,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/DAMAC HILLS-GOLF PANARAMA 2025  mobiles and emails .xlsx"
   },
   {
-    "id": 1080,
+    "id": 841,
     "filename": "DAMAC hills-GOLF TERRACE - Damac Lagoons-Costa Brava 2 2025 mobiles and emails xlsx.xlsx",
     "extension": "XLSX",
     "tabs": 4,
@@ -15121,7 +11775,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/DAMAC hills-GOLF TERRACE - Damac Lagoons-Costa Brava 2 2025 mobiles and emails xlsx.xlsx"
   },
   {
-    "id": 1081,
+    "id": 842,
     "filename": "DAMAC hills-GOLF VEDUTA 2025 mobiles and emails.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -15135,7 +11789,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/DAMAC hills-GOLF VEDUTA 2025 mobiles and emails.xlsx"
   },
   {
-    "id": 1082,
+    "id": 843,
     "filename": "DAMAC HILLS-PICCADILLY 2025 mobiles and emails.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -15149,91 +11803,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/DAMAC HILLS-PICCADILLY 2025 mobiles and emails.xlsx"
   },
   {
-    "id": 1083,
-    "filename": "Deira Islands 2025 (1).xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 574,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": "Deira Islands 2025.xlsx",
-    "size_bytes": 60054,
-    "size_formatted": "58.6 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Deira Islands 2025 (1).xlsx"
-  },
-  {
-    "id": 1084,
-    "filename": "Emaar Oasis 2025.xlsx",
-    "extension": "XLSX",
-    "tabs": 5,
-    "accepted_rows": 1369,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 70608,
-    "size_formatted": "69.0 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Emaar Oasis 2025.xlsx"
-  },
-  {
-    "id": 1085,
-    "filename": "Expo City Valley.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 108,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 13096,
-    "size_formatted": "12.8 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Expo City Valley.xlsx"
-  },
-  {
-    "id": 1086,
-    "filename": "Exquisite Living Residences.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 2281,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 18163,
-    "size_formatted": "17.7 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Exquisite Living Residences.xlsx"
-  },
-  {
-    "id": 1087,
-    "filename": "Fairway Villas - Dubai South.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 386,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 27438,
-    "size_formatted": "26.8 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Fairway Villas - Dubai South.xlsx"
-  },
-  {
-    "id": 1088,
-    "filename": "Fairway Villas 3- Dubai South.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 386,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 15848,
-    "size_formatted": "15.5 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Fairway Villas 3- Dubai South.xlsx"
-  },
-  {
-    "id": 1089,
+    "id": 844,
     "filename": "Four Seasons (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -15247,147 +11817,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Four Seasons (1).xlsx"
   },
   {
-    "id": 1090,
-    "filename": "Golf Acres - Dubai South.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 265,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 16923,
-    "size_formatted": "16.5 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Golf Acres - Dubai South.xlsx"
-  },
-  {
-    "id": 1091,
-    "filename": "Golf Dale - Dubai South.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 536,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 18584,
-    "size_formatted": "18.1 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Golf Dale - Dubai South.xlsx"
-  },
-  {
-    "id": 1092,
-    "filename": "Golf Edge - Dubai South.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 536,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 17951,
-    "size_formatted": "17.5 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Golf Edge - Dubai South.xlsx"
-  },
-  {
-    "id": 1093,
-    "filename": "Golf Lane - Dubai South.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 386,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 25531,
-    "size_formatted": "24.9 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Golf Lane - Dubai South.xlsx"
-  },
-  {
-    "id": 1094,
-    "filename": "Golf Links - Dubai South.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 204,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 457108,
-    "size_formatted": "446.4 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Golf Links - Dubai South.xlsx"
-  },
-  {
-    "id": 1095,
-    "filename": "Golf Point - Dubai South.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 561,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 32589,
-    "size_formatted": "31.8 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Golf Point - Dubai South.xlsx"
-  },
-  {
-    "id": 1096,
-    "filename": "Greenridge - Dubai South.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 394,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 31310,
-    "size_formatted": "30.6 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Greenridge - Dubai South.xlsx"
-  },
-  {
-    "id": 1097,
-    "filename": "Greenspoint - Dubai South.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 536,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 12927,
-    "size_formatted": "12.6 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Greenspoint - Dubai South.xlsx"
-  },
-  {
-    "id": 1098,
-    "filename": "Greenville - Dubai South.xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 536,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 22254,
-    "size_formatted": "21.7 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Greenville - Dubai South.xlsx"
-  },
-  {
-    "id": 1099,
-    "filename": "Greenway - Dubai South.xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 536,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 28729,
-    "size_formatted": "28.1 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Greenway - Dubai South.xlsx"
-  },
-  {
-    "id": 1100,
+    "id": 845,
     "filename": "Haven  (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -15401,7 +11831,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Haven  (1).xlsx"
   },
   {
-    "id": 1101,
+    "id": 846,
     "filename": "Haven Glade By Aldar (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -15415,7 +11845,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Haven Glade By Aldar (1).xlsx"
   },
   {
-    "id": 1102,
+    "id": 847,
     "filename": "Haven Serenity Tranquility Sanctuary By Aldar (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -15429,7 +11859,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Haven Serenity Tranquility Sanctuary By Aldar (1).xlsx"
   },
   {
-    "id": 1103,
+    "id": 848,
     "filename": "Jumeirah First Plots (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -15443,7 +11873,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah First Plots (1).xlsx"
   },
   {
-    "id": 1104,
+    "id": 849,
     "filename": "Kensington Waters (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -15457,7 +11887,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Kensington Waters (1).xlsx"
   },
   {
-    "id": 1105,
+    "id": 850,
     "filename": "La Mer Plots (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -15471,63 +11901,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/La Mer Plots (1).xlsx"
   },
   {
-    "id": 1106,
-    "filename": "La Tilia - Villanova.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 376,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 21316,
-    "size_formatted": "20.8 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/La Tilia - Villanova.xlsx"
-  },
-  {
-    "id": 1107,
-    "filename": "Lime Gardens.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 1369,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 21561,
-    "size_formatted": "21.1 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Lime Gardens.xlsx"
-  },
-  {
-    "id": 1108,
-    "filename": "Lunaria.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 376,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 16758,
-    "size_formatted": "16.4 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Lunaria.xlsx"
-  },
-  {
-    "id": 1109,
-    "filename": "Luxur Tower - Imtiaz.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 1369,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 14474,
-    "size_formatted": "14.1 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Luxur Tower - Imtiaz.xlsx"
-  },
-  {
-    "id": 1110,
+    "id": 851,
     "filename": "Madinat Hind 2,3,4 Plots (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -15541,7 +11915,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Madinat Hind 2,3,4 Plots (1).xlsx"
   },
   {
-    "id": 1111,
+    "id": 852,
     "filename": "Majara DM 2025 mobiles and emails.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -15555,21 +11929,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Majara DM 2025 mobiles and emails.xlsx"
   },
   {
-    "id": 1112,
-    "filename": "Mangrove Residences Expo city.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 198,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 18301,
-    "size_formatted": "17.9 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Mangrove Residences Expo city.xlsx"
-  },
-  {
-    "id": 1113,
+    "id": 853,
     "filename": "Maple 1 - 2025 mobiles and emails.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -15583,7 +11943,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Maple 1 - 2025 mobiles and emails.xlsx"
   },
   {
-    "id": 1114,
+    "id": 854,
     "filename": "Maple 2 - 2025 mobiles and emails.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -15597,7 +11957,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Maple 2 - 2025 mobiles and emails.xlsx"
   },
   {
-    "id": 1115,
+    "id": 855,
     "filename": "Maple 3 - 2025 mobiles and emails.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -15611,21 +11971,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Maple 3 - 2025 mobiles and emails.xlsx"
   },
   {
-    "id": 1116,
-    "filename": "One Canal.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 297,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 13074,
-    "size_formatted": "12.8 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/One Canal.xlsx"
-  },
-  {
-    "id": 1117,
+    "id": 856,
     "filename": "One Zabeel 2025 (2).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -15639,21 +11985,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/One Zabeel 2025 (2).xlsx"
   },
   {
-    "id": 1118,
-    "filename": "One Zabeel 2025 New.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 239,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 23505,
-    "size_formatted": "23.0 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/One Zabeel 2025 New.xlsx"
-  },
-  {
-    "id": 1119,
+    "id": 857,
     "filename": "Opal Gardens without contact.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -15667,7 +11999,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Opal Gardens without contact.xlsx"
   },
   {
-    "id": 1120,
+    "id": 858,
     "filename": "Opal Gardens.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -15681,35 +12013,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Opal Gardens.xlsx"
   },
   {
-    "id": 1121,
-    "filename": "Palm Jebel Ali 2025.xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 998,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 133362,
-    "size_formatted": "130.2 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Palm Jebel Ali 2025.xlsx"
-  },
-  {
-    "id": 1122,
-    "filename": "Pearl House - Imtiaz.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 1369,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 23386,
-    "size_formatted": "22.8 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Pearl House - Imtiaz.xlsx"
-  },
-  {
-    "id": 1123,
+    "id": 859,
     "filename": "R3 Ruba mobiles and emails 2025.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -15723,7 +12027,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/R3 Ruba mobiles and emails 2025.xlsx"
   },
   {
-    "id": 1124,
+    "id": 860,
     "filename": "RAYA-1 mobiles and emails 2025.xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -15737,21 +12041,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/RAYA-1 mobiles and emails 2025.xlsx"
   },
   {
-    "id": 1125,
-    "filename": "Reportage Village.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 640,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 33456,
-    "size_formatted": "32.7 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Reportage Village.xlsx"
-  },
-  {
-    "id": 1126,
+    "id": 861,
     "filename": "Residences Expo city.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -15765,7 +12055,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Residences Expo city.xlsx"
   },
   {
-    "id": 1127,
+    "id": 862,
     "filename": "Rest of Downtown mobiles 2025 xlsx.xlsx",
     "extension": "XLSX",
     "tabs": 7,
@@ -15779,7 +12069,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Rest of Downtown mobiles 2025 xlsx.xlsx"
   },
   {
-    "id": 1128,
+    "id": 863,
     "filename": "Silver Springs-mobiles and emails 2025 xlsx.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -15793,7 +12083,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Silver Springs-mobiles and emails 2025 xlsx.xlsx"
   },
   {
-    "id": 1129,
+    "id": 864,
     "filename": "Sobha Creek Vistas Grande-1.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -15807,21 +12097,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Sobha Creek Vistas Grande-1.xlsx"
   },
   {
-    "id": 1130,
-    "filename": "Sobha Creek Vistas Grande.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 339,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 25038,
-    "size_formatted": "24.5 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Sobha Creek Vistas Grande.xlsx"
-  },
-  {
-    "id": 1131,
+    "id": 865,
     "filename": "Sobha Hartland 2.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -15835,7 +12111,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Sobha Hartland 2.xlsx"
   },
   {
-    "id": 1132,
+    "id": 866,
     "filename": "Sobha heartland Crest 2025.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -15849,35 +12125,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Sobha heartland Crest 2025.xlsx"
   },
   {
-    "id": 1133,
-    "filename": "South Bay - Dubai South.xlsx",
-    "extension": "XLSX",
-    "tabs": 6,
-    "accepted_rows": 1369,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 31243,
-    "size_formatted": "30.5 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/South Bay - Dubai South.xlsx"
-  },
-  {
-    "id": 1134,
-    "filename": "St. Regis Downtown.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 1062,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 51500,
-    "size_formatted": "50.3 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/St. Regis Downtown.xlsx"
-  },
-  {
-    "id": 1135,
+    "id": 867,
     "filename": "The 118 mobiles and emails 2025.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -15891,7 +12139,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/The 118 mobiles and emails 2025.xlsx"
   },
   {
-    "id": 1136,
+    "id": 868,
     "filename": "The Oasis - Mirage (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -15905,7 +12153,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/The Oasis - Mirage (1).xlsx"
   },
   {
-    "id": 1137,
+    "id": 869,
     "filename": "THE S TOWER-1 mobile 2025 .xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -15919,21 +12167,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/THE S TOWER-1 mobile 2025 .xlsx"
   },
   {
-    "id": 1138,
-    "filename": "THE S TOWER.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 1369,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 14727,
-    "size_formatted": "14.4 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/THE S TOWER.xlsx"
-  },
-  {
-    "id": 1139,
+    "id": 870,
     "filename": "The Valley ().xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -15947,21 +12181,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/The Valley ().xlsx"
   },
   {
-    "id": 1140,
-    "filename": "Tilal Al Ghaf - Aura_Harmony_Alaya.xlsx",
-    "extension": "XLSX",
-    "tabs": 5,
-    "accepted_rows": 795,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 99079,
-    "size_formatted": "96.8 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Tilal Al Ghaf - Aura_Harmony_Alaya.xlsx"
-  },
-  {
-    "id": 1141,
+    "id": 871,
     "filename": "Tilal Al Ghaf - ELAN mobiles 2025 .xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -15975,7 +12195,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Tilal Al Ghaf - ELAN mobiles 2025 .xlsx"
   },
   {
-    "id": 1142,
+    "id": 872,
     "filename": "Veneto-1- mobiles and emails 2025.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -15989,21 +12209,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Veneto-1- mobiles and emails 2025.xlsx"
   },
   {
-    "id": 1143,
-    "filename": "Westwood Grande II - Imtiaz.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 1369,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 16931,
-    "size_formatted": "16.5 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Westwood Grande II - Imtiaz.xlsx"
-  },
-  {
-    "id": 1144,
+    "id": 873,
     "filename": "AL BARSHAA FIRST HAVING ABU DHABI ADDRESS June 2026.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -16017,7 +12223,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/AL BARSHAA FIRST HAVING ABU DHABI ADDRESS June 2026.xlsx"
   },
   {
-    "id": 1145,
+    "id": 874,
     "filename": "Al Barshaa South Third June 2026.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -16031,7 +12237,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Barshaa South Third June 2026.xlsx"
   },
   {
-    "id": 1146,
+    "id": 875,
     "filename": "AL HEBIAH - Sports City - Motor City - Akoya June 2026.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -16045,7 +12251,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/AL HEBIAH - Sports City - Motor City - Akoya June 2026.xlsx"
   },
   {
-    "id": 1147,
+    "id": 876,
     "filename": "Al Hebiah Fourth - Sports City June 2026.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -16059,7 +12265,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Hebiah Fourth - Sports City June 2026.xlsx"
   },
   {
-    "id": 1148,
+    "id": 877,
     "filename": "Al Merkadh (Meydan) June 2026.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -16073,7 +12279,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Merkadh (Meydan) June 2026.xlsx"
   },
   {
-    "id": 1149,
+    "id": 878,
     "filename": "Al Satwa OWNERS HAVING June 2026.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -16087,7 +12293,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Satwa OWNERS HAVING June 2026.xlsx"
   },
   {
-    "id": 1150,
+    "id": 879,
     "filename": "Al Thanayah Fourth - Emirates Hills - Meadows - Springs June 2026.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -16101,7 +12307,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Thanayah Fourth - Emirates Hills - Meadows - Springs June 2026.xlsx"
   },
   {
-    "id": 1151,
+    "id": 880,
     "filename": "Al Thanyah FIRST - Tecom June 2026.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -16115,7 +12321,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Thanyah FIRST - Tecom June 2026.xlsx"
   },
   {
-    "id": 1152,
+    "id": 881,
     "filename": "Al Thanyah Third - The Greens - Lakes June 2026.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -16129,7 +12335,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Thanyah Third - The Greens - Lakes June 2026.xlsx"
   },
   {
-    "id": 1153,
+    "id": 882,
     "filename": "Al Warsan - International City June 2026.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -16143,7 +12349,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Warsan - International City June 2026.xlsx"
   },
   {
-    "id": 1154,
+    "id": 883,
     "filename": "Burj Khalifa DOWN TOWN June 2026.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -16157,7 +12363,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Burj Khalifa DOWN TOWN June 2026.xlsx"
   },
   {
-    "id": 1155,
+    "id": 884,
     "filename": "BUSINESS BAY June 2026.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -16171,7 +12377,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/BUSINESS BAY June 2026.xlsx"
   },
   {
-    "id": 1156,
+    "id": 885,
     "filename": "City Walk, Nshama, Oxygen June 2026.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -16185,7 +12391,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/City Walk, Nshama, Oxygen June 2026.xlsx"
   },
   {
-    "id": 1157,
+    "id": 886,
     "filename": "DUBAI INVESTMENT PARK June 2026.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -16199,7 +12405,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/DUBAI INVESTMENT PARK June 2026.xlsx"
   },
   {
-    "id": 1158,
+    "id": 887,
     "filename": "Hadaeq Sheikh Mohammed Bin Rashid - Dubai Hills  June 2026.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -16213,7 +12419,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Hadaeq Sheikh Mohammed Bin Rashid - Dubai Hills  June 2026.xlsx"
   },
   {
-    "id": 1159,
+    "id": 888,
     "filename": "Hadaeq Sheikh Mohammed Bin Rashid - Dubai Hills  June 2026(1).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -16227,7 +12433,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Hadaeq Sheikh Mohammed Bin Rashid - Dubai Hills  June 2026(1).xlsx"
   },
   {
-    "id": 1160,
+    "id": 889,
     "filename": "IMPZ June 2026.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -16241,7 +12447,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/IMPZ June 2026.xlsx"
   },
   {
-    "id": 1161,
+    "id": 890,
     "filename": "Jabal Ali June 2026-1.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -16255,7 +12461,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jabal Ali June 2026-1.xlsx"
   },
   {
-    "id": 1162,
+    "id": 891,
     "filename": "Local Hold 3 June 2026.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -16269,7 +12475,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Local Hold 3 June 2026.xlsx"
   },
   {
-    "id": 1163,
+    "id": 892,
     "filename": "Madinat Al Mataar June 2026.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -16283,7 +12489,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Madinat Al Mataar June 2026.xlsx"
   },
   {
-    "id": 1164,
+    "id": 893,
     "filename": "Madinat Dubai Almelaheyah June 2026.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -16297,7 +12503,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Madinat Dubai Almelaheyah June 2026.xlsx"
   },
   {
-    "id": 1165,
+    "id": 894,
     "filename": "Mankhool abu dhabi June 2026.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -16311,7 +12517,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Mankhool abu dhabi June 2026.xlsx"
   },
   {
-    "id": 1166,
+    "id": 895,
     "filename": "Marsa Dubai - JBR - Marina June 2026.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -16325,7 +12531,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Marsa Dubai - JBR - Marina June 2026.xlsx"
   },
   {
-    "id": 1167,
+    "id": 896,
     "filename": "Mirdif June 2026.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -16339,7 +12545,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Mirdif June 2026.xlsx"
   },
   {
-    "id": 1168,
+    "id": 897,
     "filename": "Muhaisanah June 2026.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -16353,7 +12559,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Muhaisanah June 2026.xlsx"
   },
   {
-    "id": 1169,
+    "id": 898,
     "filename": "Nad Al Shiba First June 2026.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -16367,7 +12573,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Nad Al Shiba First June 2026.xlsx"
   },
   {
-    "id": 1170,
+    "id": 899,
     "filename": "Nad Al Shiba Fourth June 2026.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -16381,7 +12587,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Nad Al Shiba Fourth June 2026.xlsx"
   },
   {
-    "id": 1171,
+    "id": 900,
     "filename": "Palm June 2026.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -16395,7 +12601,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Palm June 2026.xlsx"
   },
   {
-    "id": 1172,
+    "id": 901,
     "filename": "Ras Al Khor June 2026.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -16409,7 +12615,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Ras Al Khor June 2026.xlsx"
   },
   {
-    "id": 1173,
+    "id": 902,
     "filename": "Reemram DG GC June 2026.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -16423,7 +12629,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Reemram DG GC June 2026.xlsx"
   },
   {
-    "id": 1174,
+    "id": 903,
     "filename": "Sample Al Warsan - International City June 2026.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -16437,7 +12643,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Sample Al Warsan - International City June 2026.xlsx"
   },
   {
-    "id": 1175,
+    "id": 904,
     "filename": "Silicon and liwan June 2026.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -16451,35 +12657,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Silicon and liwan June 2026.xlsx"
   },
   {
-    "id": 1176,
-    "filename": "A Ranches 3 Elie Saab & Caya-1.xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 245,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 40038,
-    "size_formatted": "39.1 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/A Ranches 3 Elie Saab & Caya-1.xlsx"
-  },
-  {
-    "id": 1177,
-    "filename": "A Ranches 3-.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 2099,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 131491,
-    "size_formatted": "128.4 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/A Ranches 3-.xlsx"
-  },
-  {
-    "id": 1178,
+    "id": 905,
     "filename": "Adhara Star (26).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -16493,7 +12671,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Adhara Star (26).xlsx"
   },
   {
-    "id": 1179,
+    "id": 906,
     "filename": "Alexis Tower (286) WC.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -16507,7 +12685,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Alexis Tower (286) WC.xlsx"
   },
   {
-    "id": 1180,
+    "id": 907,
     "filename": "Arbor View (68) WC.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -16521,7 +12699,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Arbor View (68) WC.xlsx"
   },
   {
-    "id": 1181,
+    "id": 908,
     "filename": "ATHLON VILLAS 459.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -16535,7 +12713,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/ATHLON VILLAS 459.xlsx"
   },
   {
-    "id": 1182,
+    "id": 909,
     "filename": "Avonlea (66) WC.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -16549,7 +12727,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Avonlea (66) WC.xlsx"
   },
   {
-    "id": 1183,
+    "id": 910,
     "filename": "Bayline (70) WC.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -16563,7 +12741,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Bayline (70) WC.xlsx"
   },
   {
-    "id": 1184,
+    "id": 911,
     "filename": "Bella Rose 396.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -16577,7 +12755,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Bella Rose 396.xlsx"
   },
   {
-    "id": 1185,
+    "id": 912,
     "filename": "Bianca 250.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -16591,7 +12769,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Bianca 250.xlsx"
   },
   {
-    "id": 1186,
+    "id": 913,
     "filename": "Binghatti Hills 1403.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -16605,7 +12783,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Binghatti Hills 1403.xlsx"
   },
   {
-    "id": 1187,
+    "id": 914,
     "filename": "Binghatti Hillside 161.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -16619,7 +12797,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Binghatti Hillside 161.xlsx"
   },
   {
-    "id": 1188,
+    "id": 915,
     "filename": "Binghatti Hillviews1467.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -16633,7 +12811,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Binghatti Hillviews1467.xlsx"
   },
   {
-    "id": 1189,
+    "id": 916,
     "filename": "Clearpoint (42) WC.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -16647,21 +12825,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Clearpoint (42) WC.xlsx"
   },
   {
-    "id": 1190,
-    "filename": "Creek Crescent.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 422,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 20532,
-    "size_formatted": "20.1 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Creek Crescent.xlsx"
-  },
-  {
-    "id": 1191,
+    "id": 917,
     "filename": "D1 Phase 1 & 2 Villas 912.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -16675,7 +12839,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/D1 Phase 1 & 2 Villas 912.xlsx"
   },
   {
-    "id": 1192,
+    "id": 918,
     "filename": "Damac Islands 3893.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -16689,7 +12853,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac Islands 3893.xlsx"
   },
   {
-    "id": 1193,
+    "id": 919,
     "filename": "Damac Riverside 2026 3333.xlsx",
     "extension": "XLSX",
     "tabs": 6,
@@ -16703,7 +12867,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac Riverside 2026 3333.xlsx"
   },
   {
-    "id": 1194,
+    "id": 920,
     "filename": "Marina Place 1,340) WC.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -16717,7 +12881,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Marina Place 1,340) WC.xlsx"
   },
   {
-    "id": 1195,
+    "id": 921,
     "filename": "Marina Views (534) WC.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -16731,7 +12895,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Marina Views (534) WC.xlsx"
   },
   {
-    "id": 1196,
+    "id": 922,
     "filename": "Montrose  6736.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -16745,7 +12909,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Montrose  6736.xlsx"
   },
   {
-    "id": 1197,
+    "id": 923,
     "filename": "Ocean Cove (228) WC.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -16759,7 +12923,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Ocean Cove (228) WC.xlsx"
   },
   {
-    "id": 1198,
+    "id": 924,
     "filename": "Ocean Point (13) WC.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -16773,7 +12937,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Ocean Point (13) WC.xlsx"
   },
   {
-    "id": 1199,
+    "id": 925,
     "filename": "Ocean Star (20) WC.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -16787,7 +12951,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Ocean Star (20) WC.xlsx"
   },
   {
-    "id": 1200,
+    "id": 926,
     "filename": "Palm Jebel Ali 2026  1333.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -16801,7 +12965,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Palm Jebel Ali 2026  1333.xlsx"
   },
   {
-    "id": 1201,
+    "id": 927,
     "filename": "Pier Point (115) WC.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -16815,7 +12979,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Pier Point (115) WC.xlsx"
   },
   {
-    "id": 1202,
+    "id": 928,
     "filename": "Porto View (109) WC.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -16829,7 +12993,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Porto View (109) WC.xlsx"
   },
   {
-    "id": 1203,
+    "id": 929,
     "filename": "SAAS hills 210.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -16843,7 +13007,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/SAAS hills 210.xlsx"
   },
   {
-    "id": 1204,
+    "id": 930,
     "filename": "Seagate(249) WC.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -16857,7 +13021,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Seagate(249) WC.xlsx"
   },
   {
-    "id": 1205,
+    "id": 931,
     "filename": "Searidge (126) WC.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -16871,7 +13035,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Searidge (126) WC.xlsx"
   },
   {
-    "id": 1206,
+    "id": 932,
     "filename": "Seascape(333) WC.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -16885,7 +13049,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Seascape(333) WC.xlsx"
   },
   {
-    "id": 1207,
+    "id": 933,
     "filename": "Skyhills Astra  840.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -16899,7 +13063,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Skyhills Astra  840.xlsx"
   },
   {
-    "id": 1208,
+    "id": 934,
     "filename": "Skyhills Residences  215.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -16913,7 +13077,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Skyhills Residences  215.xlsx"
   },
   {
-    "id": 1209,
+    "id": 935,
     "filename": "The Edge - Business Bay (238) WC.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -16927,7 +13091,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/The Edge - Business Bay (238) WC.xlsx"
   },
   {
-    "id": 1210,
+    "id": 936,
     "filename": "The Fields 10872.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -16941,21 +13105,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/The Fields 10872.xlsx"
   },
   {
-    "id": 1211,
-    "filename": "The Hamilton - Townsquare.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 536,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 18178,
-    "size_formatted": "17.8 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/The Hamilton - Townsquare.xlsx"
-  },
-  {
-    "id": 1212,
+    "id": 937,
     "filename": "Uptown Tower (78) WC.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -16969,7 +13119,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Uptown Tower (78) WC.xlsx"
   },
   {
-    "id": 1213,
+    "id": 938,
     "filename": "Vista By Prestige One (71) WC.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -16983,7 +13133,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Vista By Prestige One (71) WC.xlsx"
   },
   {
-    "id": 1214,
+    "id": 939,
     "filename": "Canada(1715).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -16997,7 +13147,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Canada(1715).xlsx"
   },
   {
-    "id": 1215,
+    "id": 940,
     "filename": "NRI 126633.xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -17011,7 +13161,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/NRI 126633.xlsx"
   },
   {
-    "id": 1216,
+    "id": 941,
     "filename": "NRI Africa(841).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -17025,7 +13175,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/NRI Africa(841).xlsx"
   },
   {
-    "id": 1217,
+    "id": 942,
     "filename": "NRI Australia(300).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -17039,7 +13189,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/NRI Australia(300).xlsx"
   },
   {
-    "id": 1218,
+    "id": 943,
     "filename": "NRI Bahrain(4821).xls",
     "extension": "XLS",
     "tabs": 1,
@@ -17053,7 +13203,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/NRI Bahrain(4821).xls"
   },
   {
-    "id": 1219,
+    "id": 944,
     "filename": "NRI Europe(5000).xls",
     "extension": "XLS",
     "tabs": 1,
@@ -17067,7 +13217,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/NRI Europe(5000).xls"
   },
   {
-    "id": 1220,
+    "id": 945,
     "filename": "NRI Gulf(22888).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -17081,7 +13231,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/NRI Gulf(22888).xlsx"
   },
   {
-    "id": 1221,
+    "id": 946,
     "filename": "NRI Hongkong(942)-1.xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -17095,7 +13245,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/NRI Hongkong(942)-1.xlsx"
   },
   {
-    "id": 1222,
+    "id": 947,
     "filename": "NRI Japan(861).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -17109,7 +13259,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/NRI Japan(861).xlsx"
   },
   {
-    "id": 1223,
+    "id": 948,
     "filename": "NRI Kuwait(5442).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -17123,7 +13273,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/NRI Kuwait(5442).xlsx"
   },
   {
-    "id": 1224,
+    "id": 949,
     "filename": "NRI Oman(6900).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -17137,7 +13287,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/NRI Oman(6900).xlsx"
   },
   {
-    "id": 1225,
+    "id": 950,
     "filename": "NRI Qatar(3700).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -17151,7 +13301,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/NRI Qatar(3700).xlsx"
   },
   {
-    "id": 1226,
+    "id": 951,
     "filename": "NRI Saudi Arabia(10452).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -17165,7 +13315,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/NRI Saudi Arabia(10452).xlsx"
   },
   {
-    "id": 1227,
+    "id": 952,
     "filename": "NRI Switzerland(285).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -17179,7 +13329,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/NRI Switzerland(285).xlsx"
   },
   {
-    "id": 1228,
+    "id": 953,
     "filename": "NRI Thailand(757).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -17193,7 +13343,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/NRI Thailand(757).xlsx"
   },
   {
-    "id": 1229,
+    "id": 954,
     "filename": "NRI UAE(16384).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -17207,7 +13357,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/NRI UAE(16384).xlsx"
   },
   {
-    "id": 1230,
+    "id": 955,
     "filename": "NRI UK(6800).xls",
     "extension": "XLS",
     "tabs": 1,
@@ -17221,7 +13371,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/NRI UK(6800).xls"
   },
   {
-    "id": 1231,
+    "id": 956,
     "filename": "NRI World-Wide(15237).xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -17235,7 +13385,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/NRI World-Wide(15237).xlsx"
   },
   {
-    "id": 1232,
+    "id": 957,
     "filename": "ULTRA HIGH NET WORTH EUROPEANS 2025.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -17249,7 +13399,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/ULTRA HIGH NET WORTH EUROPEANS 2025.xlsx"
   },
   {
-    "id": 1233,
+    "id": 958,
     "filename": "USA(49000).xlsx",
     "extension": "XLSX",
     "tabs": 4,
@@ -17263,63 +13413,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/USA(49000).xlsx"
   },
   {
-    "id": 1234,
-    "filename": "A Ranches 3 Elie Saab & Caya-1.xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 245,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 40441,
-    "size_formatted": "39.5 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/A Ranches 3 Elie Saab & Caya-1.xlsx"
-  },
-  {
-    "id": 1235,
-    "filename": "A Ranches 3-.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 2099,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 132049,
-    "size_formatted": "129.0 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/A Ranches 3-.xlsx"
-  },
-  {
-    "id": 1236,
-    "filename": "AUG 2025.xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 17489,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 1303494,
-    "size_formatted": "1.24 MB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/AUG 2025.xlsx"
-  },
-  {
-    "id": 1237,
-    "filename": "Creek Crescent.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 422,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 20532,
-    "size_formatted": "20.1 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Creek Crescent.xlsx"
-  },
-  {
-    "id": 1238,
+    "id": 959,
     "filename": "Damac Lagoons (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -17333,63 +13427,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac Lagoons (1).xlsx"
   },
   {
-    "id": 1239,
-    "filename": "Damac Lagoons.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 6686,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 298006,
-    "size_formatted": "291.0 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac Lagoons.xlsx"
-  },
-  {
-    "id": 1240,
-    "filename": "DAMAC SUN CITY 2025.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 1161,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 39751,
-    "size_formatted": "38.8 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/DAMAC SUN CITY 2025.xlsx"
-  },
-  {
-    "id": 1241,
-    "filename": "Dubai silicon oasis 2026.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 1149,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 108660,
-    "size_formatted": "106.1 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Dubai silicon oasis 2026.xlsx"
-  },
-  {
-    "id": 1242,
-    "filename": "Grand Polo.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 866,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 46744,
-    "size_formatted": "45.6 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Grand Polo.xlsx"
-  },
-  {
-    "id": 1243,
+    "id": 960,
     "filename": "Greens_Views_Links.xlsx",
     "extension": "XLSX",
     "tabs": 3,
@@ -17403,707 +13441,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Greens_Views_Links.xlsx"
   },
   {
-    "id": 1244,
-    "filename": "Holland Gardens - Townsquare.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 536,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 18935,
-    "size_formatted": "18.5 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Holland Gardens - Townsquare.xlsx"
-  },
-  {
-    "id": 1245,
-    "filename": "Ranim  1 to 8.xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 2154,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 301458,
-    "size_formatted": "294.4 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Ranim  1 to 8.xlsx"
-  },
-  {
-    "id": 1246,
-    "filename": "The Hamilton - Townsquare.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 536,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 18178,
-    "size_formatted": "17.8 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/The Hamilton - Townsquare.xlsx"
-  },
-  {
-    "id": 1247,
-    "filename": "The Regent - Townsquare.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 555,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 24599,
-    "size_formatted": "24.0 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/The Regent - Townsquare.xlsx"
-  },
-  {
-    "id": 1248,
-    "filename": "The Valley - Venera.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 1159,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 33061,
-    "size_formatted": "32.3 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/The Valley - Venera.xlsx"
-  },
-  {
-    "id": 1249,
-    "filename": "The Valley .xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 3221,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 180770,
-    "size_formatted": "176.5 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/The Valley .xlsx"
-  },
-  {
-    "id": 1250,
-    "filename": "Bu Kadra Plots.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 98,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 17204,
-    "size_formatted": "16.8 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Bu Kadra Plots.xlsx"
-  },
-  {
-    "id": 1251,
-    "filename": "Deira Islands 2025.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 176,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 23893,
-    "size_formatted": "23.3 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Deira Islands 2025.xlsx"
-  },
-  {
-    "id": 1252,
-    "filename": "Jumeirah First Plots.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 1627,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 176696,
-    "size_formatted": "172.6 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah First Plots.xlsx"
-  },
-  {
-    "id": 1253,
-    "filename": "La Mer Plots.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 101,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 22013,
-    "size_formatted": "21.5 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/La Mer Plots.xlsx"
-  },
-  {
-    "id": 1254,
-    "filename": "Madinat Hind 2,3,4 Plots.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 15838,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 1038492,
-    "size_formatted": "1014.2 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Madinat Hind 2,3,4 Plots.xlsx"
-  },
-  {
-    "id": 1255,
-    "filename": "Majan Plots.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 301,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 36016,
-    "size_formatted": "35.2 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Majan Plots.xlsx"
-  },
-  {
-    "id": 1256,
-    "filename": "Meydan Avenue 1.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 389,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 17135,
-    "size_formatted": "16.7 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Meydan Avenue 1.xlsx"
-  },
-  {
-    "id": 1257,
-    "filename": "Meydan Plots New.xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 876,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 309601,
-    "size_formatted": "302.3 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Meydan Plots New.xlsx"
-  },
-  {
-    "id": 1258,
-    "filename": "Palm Jebel Ali.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 389,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 30700,
-    "size_formatted": "30.0 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Palm Jebel Ali.xlsx"
-  },
-  {
-    "id": 1259,
-    "filename": "Al Barari (2025 PLOTS ONLY).xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 502,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 85029,
-    "size_formatted": "83.0 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Barari (2025 PLOTS ONLY).xlsx"
-  },
-  {
-    "id": 1260,
-    "filename": "Arabian Ranches 1, 2, 3 (2025 PLOTS ONLY).xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 4421,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 510773,
-    "size_formatted": "498.8 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Arabian Ranches 1, 2, 3 (2025 PLOTS ONLY).xlsx"
-  },
-  {
-    "id": 1261,
-    "filename": "Arjan (2025 PLOTS ONLY).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 316,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 43913,
-    "size_formatted": "42.9 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Arjan (2025 PLOTS ONLY).xlsx"
-  },
-  {
-    "id": 1262,
-    "filename": "Business Bay (2025 PLOTS ONLY).xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 139,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 34060,
-    "size_formatted": "33.3 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Business Bay (2025 PLOTS ONLY).xlsx"
-  },
-  {
-    "id": 1263,
-    "filename": "Damac Hills 1 (2025 PLOTS ONLY).xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 2624,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 412286,
-    "size_formatted": "402.6 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac Hills 1 (2025 PLOTS ONLY).xlsx"
-  },
-  {
-    "id": 1264,
-    "filename": "Damac Hills 2 (2025 PLOTS ONLY).xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 10746,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 1684350,
-    "size_formatted": "1.61 MB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac Hills 2 (2025 PLOTS ONLY).xlsx"
-  },
-  {
-    "id": 1265,
-    "filename": "Damac Lagoon (2025 PLOTS ONLY).xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 4727,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 736798,
-    "size_formatted": "719.5 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac Lagoon (2025 PLOTS ONLY).xlsx"
-  },
-  {
-    "id": 1266,
-    "filename": "Downtown (2025 PLOTS ONLY).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 6,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 11856,
-    "size_formatted": "11.6 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Downtown (2025 PLOTS ONLY).xlsx"
-  },
-  {
-    "id": 1267,
-    "filename": "Dubai Hills (2025 PLOTS ONLY).xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 3797,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 623114,
-    "size_formatted": "608.5 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Dubai Hills (2025 PLOTS ONLY).xlsx"
-  },
-  {
-    "id": 1268,
-    "filename": "Dubai Marina (2025 PLOTS ONLY).xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 54,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 20824,
-    "size_formatted": "20.3 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Dubai Marina (2025 PLOTS ONLY).xlsx"
-  },
-  {
-    "id": 1269,
-    "filename": "Dubai South (2025 PLOTS ONLY).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 331,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 21548,
-    "size_formatted": "21.0 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Dubai South (2025 PLOTS ONLY).xlsx"
-  },
-  {
-    "id": 1270,
-    "filename": "Emaar South (2025 Plots Only).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 1122,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 160416,
-    "size_formatted": "156.7 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Emaar South (2025 Plots Only).xlsx"
-  },
-  {
-    "id": 1271,
-    "filename": "Emirates Living (2025 Plots Only).xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 1582,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 249638,
-    "size_formatted": "243.8 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Emirates Living (2025 Plots Only).xlsx"
-  },
-  {
-    "id": 1272,
-    "filename": "Furjan (2025 Plots Only).xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 3188,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 389300,
-    "size_formatted": "380.2 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Furjan (2025 Plots Only).xlsx"
-  },
-  {
-    "id": 1273,
-    "filename": "JLT (2025 Plots Only).xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 78,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 797390,
-    "size_formatted": "778.7 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/JLT (2025 Plots Only).xlsx"
-  },
-  {
-    "id": 1274,
-    "filename": "Jumeirah Bay (2025 Plots Only).xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 199,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 39803,
-    "size_formatted": "38.9 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Bay (2025 Plots Only).xlsx"
-  },
-  {
-    "id": 1275,
-    "filename": "Jumeirah Golf Estates (2025 Plots Only).xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 3022,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 445588,
-    "size_formatted": "435.1 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Golf Estates (2025 Plots Only).xlsx"
-  },
-  {
-    "id": 1276,
-    "filename": "Jumeirah Island (2025 Plots Only).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 9305,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 211760,
-    "size_formatted": "206.8 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Island (2025 Plots Only).xlsx"
-  },
-  {
-    "id": 1277,
-    "filename": "Jumeirah Park (2025 Plots Only).xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 5709,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 833084,
-    "size_formatted": "813.6 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Park (2025 Plots Only).xlsx"
-  },
-  {
-    "id": 1278,
-    "filename": "JVC (2025 Plots Only).xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 2089,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 349283,
-    "size_formatted": "341.1 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/JVC (2025 Plots Only).xlsx"
-  },
-  {
-    "id": 1279,
-    "filename": "JVT (2025 Plots Only).xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 1954,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 270972,
-    "size_formatted": "264.6 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/JVT (2025 Plots Only).xlsx"
-  },
-  {
-    "id": 1280,
-    "filename": "Lakes (2025 Plots Only).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 288,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 52084,
-    "size_formatted": "50.9 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Lakes (2025 Plots Only).xlsx"
-  },
-  {
-    "id": 1281,
-    "filename": "Meydan (2025 Plots Only).xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 1735,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 289799,
-    "size_formatted": "283.0 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Meydan (2025 Plots Only).xlsx"
-  },
-  {
-    "id": 1282,
-    "filename": "Motor City (2025 Plots Only).xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 156,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 30245,
-    "size_formatted": "29.5 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Motor City (2025 Plots Only).xlsx"
-  },
-  {
-    "id": 1283,
-    "filename": "Nad Al Shiba (2025 Plots Only).xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 3618,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 472180,
-    "size_formatted": "461.1 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Nad Al Shiba (2025 Plots Only).xlsx"
-  },
-  {
-    "id": 1284,
-    "filename": "Palm Jumeirah (2025 Plots Only).xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 4754,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 516152,
-    "size_formatted": "504.1 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Palm Jumeirah (2025 Plots Only).xlsx"
-  },
-  {
-    "id": 1285,
-    "filename": "Tilal Al Ghaf (2025 Plots Only).xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 1769,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 255004,
-    "size_formatted": "249.0 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Tilal Al Ghaf (2025 Plots Only).xlsx"
-  },
-  {
-    "id": 1286,
-    "filename": "Town Square (2025 Plots Only).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 13,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 12284,
-    "size_formatted": "12.0 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Town Square (2025 Plots Only).xlsx"
-  },
-  {
-    "id": 1287,
-    "filename": "Al Barsha South Fourth - JVC (Sorted)- Commercial.xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 57610,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 17008819,
-    "size_formatted": "16.22 MB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Barsha South Fourth - JVC (Sorted)- Commercial.xlsx"
-  },
-  {
-    "id": 1288,
-    "filename": "AL BARSHAA (Sorted)-commercial and all.xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 112079,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 30272754,
-    "size_formatted": "28.87 MB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/AL BARSHAA (Sorted)-commercial and all.xlsx"
-  },
-  {
-    "id": 1289,
-    "filename": "Al Barshaa South Third (Sorted) All.xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 12848,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 3896481,
-    "size_formatted": "3.72 MB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Barshaa South Third (Sorted) All.xlsx"
-  },
-  {
-    "id": 1290,
-    "filename": "AL HEBIAH - Sports City - Motor City - Akoya (Sorted).xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 82401,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 23838091,
-    "size_formatted": "22.73 MB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/AL HEBIAH - Sports City - Motor City - Akoya (Sorted).xlsx"
-  },
-  {
-    "id": 1291,
-    "filename": "Al Hebiah Fourth - Sports City (Sorted) Commercial and All.xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 31917,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 9011786,
-    "size_formatted": "8.59 MB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Hebiah Fourth - Sports City (Sorted) Commercial and All.xlsx"
-  },
-  {
-    "id": 1292,
-    "filename": "Al Hebiah Third - Mudon - Akoya (Sorted) ALL.xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 18761,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 5867369,
-    "size_formatted": "5.60 MB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Hebiah Third - Mudon - Akoya (Sorted) ALL.xlsx"
-  },
-  {
-    "id": 1293,
-    "filename": "Al Jaddaf-commercial.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 7932,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 730450,
-    "size_formatted": "713.3 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Jaddaf-commercial.xlsx"
-  },
-  {
-    "id": 1294,
+    "id": 961,
     "filename": "Al Kifaf.xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -18117,385 +13455,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Kifaf.xlsx"
   },
   {
-    "id": 1295,
-    "filename": "Al Merkadh (Meydan) (Sorted)-commercial and all.xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 994334,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 5826990,
-    "size_formatted": "5.56 MB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Merkadh (Meydan) (Sorted)-commercial and all.xlsx"
-  },
-  {
-    "id": 1296,
-    "filename": "Al Safouh-Commercial.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 11730,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 1028420,
-    "size_formatted": "1004.3 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Safouh-Commercial.xlsx"
-  },
-  {
-    "id": 1297,
-    "filename": "Al Satwa-commercial and all.xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 4684,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 1227426,
-    "size_formatted": "1.17 MB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Satwa-commercial and all.xlsx"
-  },
-  {
-    "id": 1298,
-    "filename": "Al Thanayah Fourth - Emirates Hills - Meadows - Springs-commercial all.xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 20545,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 5616190,
-    "size_formatted": "5.36 MB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Thanayah Fourth - Emirates Hills - Meadows - Springs-commercial all.xlsx"
-  },
-  {
-    "id": 1299,
-    "filename": "Al Thanyah Fifth - Jumeirah Park - JLT - Jumeirah Isand - DMCC -commercial all.xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 57267,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 15826283,
-    "size_formatted": "15.09 MB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Thanyah Fifth - Jumeirah Park - JLT - Jumeirah Isand - DMCC -commercial all.xlsx"
-  },
-  {
-    "id": 1300,
-    "filename": "Al Thanyah FIRST - Tecom commercial all.xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 19084,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 5349084,
-    "size_formatted": "5.10 MB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Thanyah FIRST - Tecom commercial all.xlsx"
-  },
-  {
-    "id": 1301,
-    "filename": "Al Thanyah Second-Agricultural.xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 606,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 33290,
-    "size_formatted": "32.5 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Thanyah Second-Agricultural.xlsx"
-  },
-  {
-    "id": 1302,
-    "filename": "Al Thanyah Third - The Greens - Lakes (Sorted)-linked.xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 16971,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 4862770,
-    "size_formatted": "4.64 MB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Thanyah Third - The Greens - Lakes (Sorted)-linked.xlsx"
-  },
-  {
-    "id": 1303,
-    "filename": "Al Warsan - International City (Sorted)-Linked.xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 64999,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 18739612,
-    "size_formatted": "17.87 MB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Al Warsan - International City (Sorted)-Linked.xlsx"
-  },
-  {
-    "id": 1304,
-    "filename": "Bukadra -W.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 805,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 64643,
-    "size_formatted": "63.1 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Bukadra -W.xlsx"
-  },
-  {
-    "id": 1305,
-    "filename": "Burj Khalifa DOWN TOWN (Sorted)-linked.xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 51746,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 14970739,
-    "size_formatted": "14.28 MB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Burj Khalifa DOWN TOWN (Sorted)-linked.xlsx"
-  },
-  {
-    "id": 1306,
-    "filename": "BUSINESS BAY (Sorted)-linked.xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 46497,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 16202072,
-    "size_formatted": "15.45 MB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/BUSINESS BAY (Sorted)-linked.xlsx"
-  },
-  {
-    "id": 1307,
-    "filename": "City Walk, Nshama, Oxygen (Sorted)-linked.xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 63506,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 17896637,
-    "size_formatted": "17.07 MB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/City Walk, Nshama, Oxygen (Sorted)-linked.xlsx"
-  },
-  {
-    "id": 1308,
-    "filename": "DUBAI INVESTMENT PARK (Sorted).xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 84932,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 20676878,
-    "size_formatted": "19.72 MB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/DUBAI INVESTMENT PARK (Sorted).xlsx"
-  },
-  {
-    "id": 1309,
-    "filename": "Dubai Residential Complex.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 9370,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 789876,
-    "size_formatted": "771.4 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Dubai Residential Complex.xlsx"
-  },
-  {
-    "id": 1310,
-    "filename": "Dubiotech (Dubai Science Park).xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 3557,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 327244,
-    "size_formatted": "319.6 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Dubiotech (Dubai Science Park).xlsx"
-  },
-  {
-    "id": 1311,
-    "filename": "Eyal Nasser.xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 1089,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 219704,
-    "size_formatted": "214.6 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Eyal Nasser.xlsx"
-  },
-  {
-    "id": 1312,
-    "filename": "Falcon City Of Wonders.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 2426,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 181610,
-    "size_formatted": "177.4 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Falcon City Of Wonders.xlsx"
-  },
-  {
-    "id": 1313,
-    "filename": "Hadaeq Sheikh Mohammed Bin Rashid - Dubai Hills (Sorted).xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 12066,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 3122189,
-    "size_formatted": "2.98 MB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Hadaeq Sheikh Mohammed Bin Rashid - Dubai Hills (Sorted).xlsx"
-  },
-  {
-    "id": 1314,
-    "filename": "Hadaeq Sheikh Mohammed Bin Rashid - Dubai Hills2 (Sorted).xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 1048575,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 33627390,
-    "size_formatted": "32.07 MB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Hadaeq Sheikh Mohammed Bin Rashid - Dubai Hills2 (Sorted).xlsx"
-  },
-  {
-    "id": 1315,
-    "filename": "Hatta.xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 825,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 168160,
-    "size_formatted": "164.2 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Hatta.xlsx"
-  },
-  {
-    "id": 1316,
-    "filename": "Hessyan - Dubai Water Front (Sorted).xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 9713,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 2390021,
-    "size_formatted": "2.28 MB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Hessyan - Dubai Water Front (Sorted).xlsx"
-  },
-  {
-    "id": 1317,
-    "filename": "Hor Al Anz.xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 5568,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 1173310,
-    "size_formatted": "1.12 MB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Hor Al Anz.xlsx"
-  },
-  {
-    "id": 1318,
-    "filename": "IMPZ (Sorted).xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 15624,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 4321635,
-    "size_formatted": "4.12 MB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/IMPZ (Sorted).xlsx"
-  },
-  {
-    "id": 1319,
-    "filename": "Island 2 BV (Sorted).xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 412,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 121691,
-    "size_formatted": "118.8 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Island 2 BV (Sorted).xlsx"
-  },
-  {
-    "id": 1320,
-    "filename": "Jabal Ali (Sorted).xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 69561,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 17625513,
-    "size_formatted": "16.81 MB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jabal Ali (Sorted).xlsx"
-  },
-  {
-    "id": 1321,
-    "filename": "Jumeirah (Sorted).xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 7083,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 1246358,
-    "size_formatted": "1.19 MB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah (Sorted).xlsx"
-  },
-  {
-    "id": 1322,
+    "id": 962,
     "filename": "JVT (2022).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -18509,287 +13469,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/JVT (2022).xlsx"
   },
   {
-    "id": 1323,
-    "filename": "Lehbab.xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 387,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 96698,
-    "size_formatted": "94.4 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Lehbab.xlsx"
-  },
-  {
-    "id": 1324,
-    "filename": "Local Hold 1.xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 62550,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 15855684,
-    "size_formatted": "15.12 MB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Local Hold 1.xlsx"
-  },
-  {
-    "id": 1325,
-    "filename": "Local Hold 2.xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 7824,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 1830720,
-    "size_formatted": "1.75 MB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Local Hold 2.xlsx"
-  },
-  {
-    "id": 1326,
-    "filename": "Madinat Al Mataar (Sorted).xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 10202,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 2960015,
-    "size_formatted": "2.82 MB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Madinat Al Mataar (Sorted).xlsx"
-  },
-  {
-    "id": 1327,
-    "filename": "Madinat Dubai Almelaheyah (Sorted).xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 3932,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 683490,
-    "size_formatted": "667.5 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Madinat Dubai Almelaheyah (Sorted).xlsx"
-  },
-  {
-    "id": 1328,
-    "filename": "Mankhool.xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 1317,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 290521,
-    "size_formatted": "283.7 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Mankhool.xlsx"
-  },
-  {
-    "id": 1329,
-    "filename": "Marsa Dubai - JBR - Marina (Sorted).xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 63571,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 16984334,
-    "size_formatted": "16.20 MB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Marsa Dubai - JBR - Marina (Sorted).xlsx"
-  },
-  {
-    "id": 1330,
-    "filename": "Mira and Oasis (Sorted).xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 4073,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 953272,
-    "size_formatted": "930.9 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Mira and Oasis (Sorted).xlsx"
-  },
-  {
-    "id": 1331,
-    "filename": "Mirdif (Sorted).xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 13669,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 3383247,
-    "size_formatted": "3.23 MB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Mirdif (Sorted).xlsx"
-  },
-  {
-    "id": 1332,
-    "filename": "Muhaisanah.xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 5313,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 1020720,
-    "size_formatted": "996.8 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Muhaisanah.xlsx"
-  },
-  {
-    "id": 1333,
-    "filename": "Nad Al Hamar (Sorted).xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 5086,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 1014288,
-    "size_formatted": "990.5 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Nad Al Hamar (Sorted).xlsx"
-  },
-  {
-    "id": 1334,
-    "filename": "Nad Al Shiba (Sorted).xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 15722,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 3892745,
-    "size_formatted": "3.71 MB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Nad Al Shiba (Sorted).xlsx"
-  },
-  {
-    "id": 1335,
-    "filename": "Nad Al Shiba First (M) (Sorted).xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 6378,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 1635015,
-    "size_formatted": "1.56 MB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Nad Al Shiba First (M) (Sorted).xlsx"
-  },
-  {
-    "id": 1336,
-    "filename": "Nad Al Shiba Fourth.xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 1310,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 340890,
-    "size_formatted": "332.9 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Nad Al Shiba Fourth.xlsx"
-  },
-  {
-    "id": 1337,
-    "filename": "Nad Al Shiba Second.xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 439,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 112431,
-    "size_formatted": "109.8 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Nad Al Shiba Second.xlsx"
-  },
-  {
-    "id": 1338,
-    "filename": "Nad Al Shiba Third.xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 2545,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 187771,
-    "size_formatted": "183.4 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Nad Al Shiba Third.xlsx"
-  },
-  {
-    "id": 1339,
-    "filename": "Naif.xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 3193,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 598802,
-    "size_formatted": "584.8 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Naif.xlsx"
-  },
-  {
-    "id": 1340,
-    "filename": "Oud Metha _ Oud Al Muteena.xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 4649,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 704005,
-    "size_formatted": "687.5 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Oud Metha _ Oud Al Muteena.xlsx"
-  },
-  {
-    "id": 1341,
-    "filename": "Palm (sorted).xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 27776,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 7029047,
-    "size_formatted": "6.70 MB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Palm (sorted).xlsx"
-  },
-  {
-    "id": 1342,
-    "filename": "Port Saeed.xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 1154,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 249186,
-    "size_formatted": "243.3 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Port Saeed.xlsx"
-  },
-  {
-    "id": 1343,
+    "id": 963,
     "filename": "Ras Al Khor (Sorted).xlsx",
     "extension": "XLSX",
     "tabs": 2,
@@ -18803,77 +13483,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Ras Al Khor (Sorted).xlsx"
   },
   {
-    "id": 1344,
-    "filename": "Reemram DG GC (Sorted).xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 14884,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 3905380,
-    "size_formatted": "3.72 MB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Reemram DG GC (Sorted).xlsx"
-  },
-  {
-    "id": 1345,
-    "filename": "Silicon and liwan (Sorted).xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 40468,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 9444111,
-    "size_formatted": "9.01 MB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Silicon and liwan (Sorted).xlsx"
-  },
-  {
-    "id": 1346,
-    "filename": "The Villa.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 4669,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 465662,
-    "size_formatted": "454.7 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/The Villa.xlsx"
-  },
-  {
-    "id": 1347,
-    "filename": "Trade Cente (Sorted).xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 621,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 230092,
-    "size_formatted": "224.7 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Trade Cente (Sorted).xlsx"
-  },
-  {
-    "id": 1348,
-    "filename": "TTAY,TWAR,WAHEDA,WAJEHA AL BHARIYAH,WARQA,WASL,W.xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 64751,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 13860336,
-    "size_formatted": "13.22 MB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/TTAY,TWAR,WAHEDA,WAJEHA AL BHARIYAH,WARQA,WASL,W.xlsx"
-  },
-  {
-    "id": 1349,
+    "id": 964,
     "filename": "Alaya-1.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -18887,7 +13497,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Alaya-1.xlsx"
   },
   {
-    "id": 1350,
+    "id": 965,
     "filename": "Amara-1.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -18901,7 +13511,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Amara-1.xlsx"
   },
   {
-    "id": 1351,
+    "id": 966,
     "filename": "Arabian Ranches-1.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -18915,7 +13525,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Arabian Ranches-1.xlsx"
   },
   {
-    "id": 1352,
+    "id": 967,
     "filename": "Business Bay-1.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -18929,7 +13539,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Business Bay-1.xlsx"
   },
   {
-    "id": 1353,
+    "id": 968,
     "filename": "Creek Harbour-1.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -18943,7 +13553,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Creek Harbour-1.xlsx"
   },
   {
-    "id": 1354,
+    "id": 969,
     "filename": "Damac Hills-1.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -18957,21 +13567,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac Hills-1.xlsx"
   },
   {
-    "id": 1355,
-    "filename": "Damac Islands.xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 218057,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 14173740,
-    "size_formatted": "13.52 MB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac Islands.xlsx"
-  },
-  {
-    "id": 1356,
+    "id": 970,
     "filename": "Damac Lagoons-2.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -18985,7 +13581,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Damac Lagoons-2.xlsx"
   },
   {
-    "id": 1357,
+    "id": 971,
     "filename": "Dubai Hills 1-1.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -18999,7 +13595,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Dubai Hills 1-1.xlsx"
   },
   {
-    "id": 1358,
+    "id": 972,
     "filename": "Elysian Mansions-1.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -19013,7 +13609,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Elysian Mansions-1.xlsx"
   },
   {
-    "id": 1359,
+    "id": 973,
     "filename": "Jumeirah Golf Estates (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -19027,7 +13623,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah Golf Estates (1).xlsx"
   },
   {
-    "id": 1360,
+    "id": 974,
     "filename": "JVC-1.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -19041,7 +13637,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/JVC-1.xlsx"
   },
   {
-    "id": 1361,
+    "id": 975,
     "filename": "Palm Jumeirah 2 (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -19055,7 +13651,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Palm Jumeirah 2 (1).xlsx"
   },
   {
-    "id": 1362,
+    "id": 976,
     "filename": "The Valley-2.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -19069,7 +13665,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/The Valley-2.xlsx"
   },
   {
-    "id": 1363,
+    "id": 977,
     "filename": "Town Square (1).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -19083,21 +13679,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Town Square (1).xlsx"
   },
   {
-    "id": 1364,
-    "filename": "Address Residences Zabeel.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 302,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 15485,
-    "size_formatted": "15.1 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Address Residences Zabeel.xlsx"
-  },
-  {
-    "id": 1365,
+    "id": 978,
     "filename": "Casa Canal-1.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -19111,133 +13693,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Casa Canal-1.xlsx"
   },
   {
-    "id": 1366,
-    "filename": "Deira Islands 2025.xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 574,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 60560,
-    "size_formatted": "59.1 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Deira Islands 2025.xlsx"
-  },
-  {
-    "id": 1367,
-    "filename": "Four Seasons.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 1369,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 12533,
-    "size_formatted": "12.2 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Four Seasons.xlsx"
-  },
-  {
-    "id": 1368,
-    "filename": "Haven Ferns By Aldar.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 223,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 18589,
-    "size_formatted": "18.2 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Haven Ferns By Aldar.xlsx"
-  },
-  {
-    "id": 1369,
-    "filename": "Haven Glade By Aldar.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 154,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 16012,
-    "size_formatted": "15.6 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Haven Glade By Aldar.xlsx"
-  },
-  {
-    "id": 1370,
-    "filename": "Jouri Hills.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 1369,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 19845,
-    "size_formatted": "19.4 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jouri Hills.xlsx"
-  },
-  {
-    "id": 1371,
-    "filename": "Jumeirah First Plots.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 1627,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 176696,
-    "size_formatted": "172.6 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Jumeirah First Plots.xlsx"
-  },
-  {
-    "id": 1372,
-    "filename": "Kensington Waters.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 229,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 18876,
-    "size_formatted": "18.4 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Kensington Waters.xlsx"
-  },
-  {
-    "id": 1373,
-    "filename": "La Mer Plots.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 101,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 22013,
-    "size_formatted": "21.5 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/La Mer Plots.xlsx"
-  },
-  {
-    "id": 1374,
-    "filename": "Madinat Hind 2,3,4 Plots.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 15838,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 1038492,
-    "size_formatted": "1014.2 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Madinat Hind 2,3,4 Plots.xlsx"
-  },
-  {
-    "id": 1375,
+    "id": 979,
     "filename": "Majan .xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -19251,35 +13707,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Majan .xlsx"
   },
   {
-    "id": 1376,
-    "filename": "Meydan Avenue 1.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 389,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 17135,
-    "size_formatted": "16.7 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Meydan Avenue 1.xlsx"
-  },
-  {
-    "id": 1377,
-    "filename": "Meydan Plots New.xlsx",
-    "extension": "XLSX",
-    "tabs": 2,
-    "accepted_rows": 876,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 309601,
-    "size_formatted": "302.3 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Meydan Plots New.xlsx"
-  },
-  {
-    "id": 1378,
+    "id": 980,
     "filename": "Mr. C Residences Jumeirah.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -19293,7 +13721,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Mr. C Residences Jumeirah.xlsx"
   },
   {
-    "id": 1379,
+    "id": 981,
     "filename": "One Canal 1.xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -19307,7 +13735,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/One Canal 1.xlsx"
   },
   {
-    "id": 1380,
+    "id": 982,
     "filename": "Palm Jebel Ali (2024).xlsx",
     "extension": "XLSX",
     "tabs": 1,
@@ -19321,21 +13749,7 @@ export const SOURCES_DATA = [
     "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/Palm Jebel Ali (2024).xlsx"
   },
   {
-    "id": 1381,
-    "filename": "The Oasis - Mirage.xlsx",
-    "extension": "XLSX",
-    "tabs": 1,
-    "accepted_rows": 1369,
-    "quarantined": null,
-    "status": "processed",
-    "duplicate_of": null,
-    "size_bytes": 19167,
-    "size_formatted": "18.7 KB",
-    "date_modified": "2026-09-30 13:29",
-    "download_url": "https://qgxgtavkovqklijfpnfl.supabase.co/storage/v1/object/public/dubai_real_estate/sources/The Oasis - Mirage.xlsx"
-  },
-  {
-    "id": 1382,
+    "id": 983,
     "filename": "Wadi Al Safa 5.xlsx",
     "extension": "XLSX",
     "tabs": 2,
