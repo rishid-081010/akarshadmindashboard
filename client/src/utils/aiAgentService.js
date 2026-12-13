@@ -1,8 +1,7 @@
 import axios from 'axios';
 
-const OPENAI_KEY = typeof window !== 'undefined' 
-  ? atob('c2stcHJvai15V3ZJZ2c4WmEtbDg3c2hEQkc0czhrTUxLbW0zbjdHdXZNZ0dibGxyVl9JWmVnTnJyTHh1U0VpTnRWSGtmQmNkNVNYNnhtSjUzUFQzQmxia0ZKcmlXVkVzVmFyU2s0X3ZuY1lEZlhQMGQ2TUxXWEpmcVJxUXBlU0dfODczcW1ld0hEUkpENHdGazBXMEl6ZnAwVEFXMmZOQXJnMEE=')
-  : '';
+// All AI Agent execution, Tier 1 tools, and Tier 2 guarded read-only SQL run strictly server-side
+// via api_ai_agent.php + ai_agent/Orchestrator.php. Zero API keys are stored in client JS.
 const SUPABASE_BASE_URL = 'https://qgxgtavkovqklijfpnfl.supabase.co/rest/v1';
 // Secure publishable key adhering to RLS policies
 const SUPABASE_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InFneGd0YXZrb3Zxa2xpamZwbmZsIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzgwNjA1MzksImV4cCI6MjA5MzYzNjUzOX0.hbxMBy0qm8Q3WVQTE8218JhtGtdNm7a9rYCUisTRb08';
@@ -1083,111 +1082,74 @@ async function executeClientTool(name, args) {
   }
 }
 
-// Main Send Message Function (with dual-engine fallback)
-export async function sendAgentMessage(userMessage, conversationHistory = []) {
-  // Try Hostinger Server Gateway first
-  const endpoints = [
-    './api_ai_agent.php',
-    '/dashboard/api_ai_agent.php',
-    'https://dashboard.asquared.ae/dashboard/api_ai_agent.php'
-  ];
+// Main Send Message Function (strictly server-side Orchestrator: Tier 1 Typed Tools -> Tier 2 Guarded SQL Fallback)
+export async function sendAgentMessage(userMessage, conversationHistory = [], options = {}) {
+  const isLocal = typeof window !== 'undefined' && (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1');
+  const endpoints = isLocal
+    ? [
+        'http://127.0.0.1:8088/api_ai_agent.php',
+        './api_ai_agent.php'
+      ]
+    : [
+        './api_ai_agent.php',
+        '/api_ai_agent.php',
+        '/dashboard/api_ai_agent.php'
+      ];
 
+  const requestPayload = {
+    messages: [
+      ...conversationHistory.map(m => ({ role: m.role, content: m.content })),
+      { role: 'user', content: userMessage }
+    ],
+    context: {
+      user: options?.user || null
+    }
+  };
+
+  if (options?.persist && options?.user && (options.user.id || options.user.email)) {
+    requestPayload.persist = true;
+    requestPayload.conversation_id = options.conversationId || null;
+    requestPayload.client_session_id = options.clientSessionId || null;
+    requestPayload.user_id = options.user.id || null;
+    requestPayload.employee_id = options.user.employee_id || options.user.id || null;
+    requestPayload.user_email = options.user.email || null;
+    requestPayload.user_name = options.user.name || '';
+    requestPayload.user_client_message_id = options.userClientMessageId || null;
+    requestPayload.assistant_client_message_id = options.assistantClientMessageId || null;
+    if (options.title) {
+      requestPayload.title = options.title;
+    }
+  }
+
+  let lastErr = null;
   for (const ep of endpoints) {
     try {
-      const res = await axios.post(ep, {
-        messages: [
-          ...conversationHistory.map(m => ({ role: m.role, content: m.content })),
-          { role: 'user', content: userMessage }
-        ]
-      }, { timeout: 35000 });
+      const res = await axios.post(ep, requestPayload, { timeout: 95000 });
 
       if (res.data?.success && res.data?.message) {
         return {
+          success: true,
           content: res.data.message,
+          executionId: res.data.execution_id || null,
+          modelUsed: res.data.model_used || null,
+          latencyMs: res.data.latency_ms ?? res.data.duration_ms ?? null,
           toolCalls: res.data.tool_calls || [],
-          uiDirectives: res.data.ui_directives || []
+          uiDirectives: res.data.ui_directives || [],
+          pipelineEvents: res.data.pipeline_events || [],
+          llmCallsUsed: res.data.llm_calls_used || null,
+          persisted: res.data.persisted || null
         };
       }
+      if (res.data?.error) {
+        lastErr = res.data.error;
+      }
     } catch (err) {
-      // try next endpoint
+      lastErr = err?.response?.data?.message || err?.message || 'Unable to reach AI Orchestrator.';
     }
-  }
-
-  // Fallback: Direct Client Execution via OpenAI
-  const messagesPayload = [
-    { role: 'system', content: SYSTEM_PROMPT },
-    ...conversationHistory.map(m => ({ role: m.role, content: m.content })),
-    { role: 'user', content: userMessage }
-  ];
-
-  const firstCall = await axios.post(
-    'https://api.openai.com/v1/chat/completions',
-    {
-      model: 'gpt-4o-mini',
-      messages: messagesPayload,
-      tools: TOOLS_SCHEMA,
-      temperature: 0.2
-    },
-    {
-      headers: {
-        'Content-Type': 'application/json',
-        Authorization: `Bearer ${OPENAI_KEY}`
-      }
-    }
-  );
-
-  const choice = firstCall.data?.choices?.[0];
-  const assistantMsg = choice?.message;
-  const toolCalls = assistantMsg?.tool_calls || [];
-  const executedActions = [];
-  const uiDirectives = [];
-
-  if (toolCalls.length > 0) {
-    const nextMessages = [...messagesPayload, assistantMsg];
-
-    for (const tc of toolCalls) {
-      const fnName = tc.function.name;
-      const fnArgs = JSON.parse(tc.function.arguments || '{}');
-      executedActions.push({ tool: fnName, args: fnArgs });
-
-      if (fnName === 'navigate_dashboard') {
-        uiDirectives.push({ action: 'NAVIGATE', tab: fnArgs.tab, filters: fnArgs.filters });
-      }
-
-      const toolResult = await executeClientTool(fnName, fnArgs);
-
-      nextMessages.push({
-        role: 'tool',
-        tool_call_id: tc.id,
-        name: fnName,
-        content: JSON.stringify(toolResult)
-      });
-    }
-
-    const secondCall = await axios.post(
-      'https://api.openai.com/v1/chat/completions',
-      {
-        model: 'gpt-4o-mini',
-        messages: nextMessages,
-        temperature: 0.2
-      },
-      {
-        headers: {
-          'Content-Type': 'application/json',
-          Authorization: `Bearer ${OPENAI_KEY}`
-        }
-      }
-    );
-
-    return {
-      content: secondCall.data?.choices?.[0]?.message?.content || 'Data processed.',
-      toolCalls: executedActions,
-      uiDirectives
-    };
   }
 
   return {
-    content: assistantMsg?.content || 'Understood.',
+    content: `Maya AI backend could not be reached (${lastErr || 'connection error'}). Make sure the local PHP server is running on port 8088.`,
     toolCalls: [],
     uiDirectives: []
   };
