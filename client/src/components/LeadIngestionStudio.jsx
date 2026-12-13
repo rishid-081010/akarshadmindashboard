@@ -15,8 +15,11 @@ import {
   generateCleanCSV,
   generateCleanRowsArray,
   getFullCleanedFileFromDB,
+  storeRawFileInDB,
+  getRawFileFromIDB,
   queryNemotronColumnMapping
 } from '../utils/leadCleanerClient';
+import { sbFetch } from '../utils/supabaseClient';
 import SourcesDirectory from './SourcesDirectory';
 import CleanedFilesDirectory from './CleanedFilesDirectory';
 
@@ -42,6 +45,7 @@ export default function LeadIngestionStudio({ initialOpenLibrary = false }) {
   const [loadingSources, setLoadingSources] = useState(true);
   const [sourcesSearch, setSourcesSearch] = useState('');
   const [downloadingSourceId, setDownloadingSourceId] = useState(null);
+  const [downloadingCleanedSourceId, setDownloadingCleanedSourceId] = useState(null);
 
   // Sync cleaned files with Supabase cloud on mount so files cleaned by any team member or client show up
   useEffect(() => {
@@ -175,6 +179,79 @@ export default function LeadIngestionStudio({ initialOpenLibrary = false }) {
     }, 1500);
   };
 
+  const handleDownloadCleanedFromOwners = async (sourceItem, e) => {
+    if (e) e.stopPropagation();
+    if (!sourceItem?.filename) return;
+    setDownloadingCleanedSourceId(sourceItem.id);
+    try {
+      const allRows = [];
+      const pageSize = 1000;
+      let offset = 0;
+      while (true) {
+        const rows = await sbFetch(
+          `/owners_data?vendor_source_file=eq.${encodeURIComponent(sourceItem.filename)}&select=full_name,phone_normalized,building_name,master_area,unit_number,email,nationality,property_type,purchase_price,vendor_source_file&limit=${pageSize}&offset=${offset}`,
+          { noCache: true }
+        );
+        if (!Array.isArray(rows) || rows.length === 0) break;
+        allRows.push(...rows);
+        if (rows.length < pageSize) break;
+        offset += pageSize;
+      }
+
+      if (allRows.length === 0) {
+        setError(`No cleaned rows found in Owners Data for "${sourceItem.filename}".`);
+        setTimeout(() => setError(null), 4000);
+        return;
+      }
+
+      const headers = ['full_name', 'phone_normalized', 'building_name', 'master_area', 'unit_number', 'email', 'nationality', 'property_type', 'purchase_price', 'vendor_source_file'];
+      const esc = (v) => {
+        const s = v === null || v === undefined ? '' : String(v);
+        return /[",\n\r]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
+      };
+      const csvLines = [headers.join(','), ...allRows.map((r) => headers.map((h) => esc(r[h])).join(','))];
+      const blob = new Blob([csvLines.join('\n')], { type: 'text/csv;charset=utf-8;' });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement('a');
+      const baseName = sourceItem.filename.replace(/\.[^/.]+$/, '');
+      link.href = url;
+      link.download = `${baseName}_CLEANED.csv`;
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      URL.revokeObjectURL(url);
+    } catch (err) {
+      console.error('Failed downloading cleaned rows from owners_data:', err);
+      setError('Failed to download cleaned file from Owners Data.');
+      setTimeout(() => setError(null), 4000);
+    } finally {
+      setDownloadingCleanedSourceId(null);
+    }
+  };
+
+  const handleDownloadRawHistoryItem = async (historyItem, e) => {
+    if (e) e.stopPropagation();
+    try {
+      const rawRecord = await getRawFileFromIDB(historyItem.fileName);
+      if (!rawRecord || !rawRecord.rawBuffer) {
+        setError(`Raw file for "${historyItem.fileName}" is not cached locally (legacy entry).`);
+        setTimeout(() => setError(null), 4000);
+        return;
+      }
+      const blob = new Blob([rawRecord.rawBuffer], { type: rawRecord.rawType || 'application/octet-stream' });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement('a');
+      link.href = url;
+      link.download = rawRecord.rawName || historyItem.fileName;
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      URL.revokeObjectURL(url);
+    } catch (err) {
+      console.warn('Failed downloading raw history file:', err);
+    }
+  };
+
   const handleDownloadHistoryItem = async (historyItem, e, formatOverride = null) => {
     if (e) e.stopPropagation();
     if (previewData && (previewData.fileName === historyItem.fileName || previewData.filename === historyItem.fileName) && previewData.clean_leads && previewData.clean_leads.length > 0) {
@@ -295,6 +372,7 @@ export default function LeadIngestionStudio({ initialOpenLibrary = false }) {
     if (!file) return;
     setLoading(true);
     setError(null);
+    storeRawFileInDB(file.name, file).catch(() => {});
 
     let localMatrix = null;
 
@@ -1352,17 +1430,27 @@ export default function LeadIngestionStudio({ initialOpenLibrary = false }) {
                   <div className="flex items-center gap-1.5 shrink-0 opacity-0 group-hover:opacity-100 transition-opacity duration-150">
                     <button
                       type="button"
+                      onClick={(e) => handleDownloadRawHistoryItem(item, e)}
+                      className="px-2 py-1 rounded-lg bg-white/5 hover:bg-slate-600/30 text-slate-300 border border-white/10 transition-all cursor-pointer text-[10px] font-semibold flex items-center gap-1"
+                      title="Download Raw Uploaded File"
+                    >
+                      <Download className="w-3 h-3" />
+                      <span>Raw</span>
+                    </button>
+                    <button
+                      type="button"
                       onClick={(e) => handleDownloadHistoryItem(item, e)}
-                      className="p-2 rounded-lg bg-white/5 hover:bg-blue-600/20 text-slate-400 hover:text-blue-300 border border-white/10 hover:border-blue-500/30 transition-all cursor-pointer"
+                      className="px-2 py-1 rounded-lg bg-emerald-600/15 hover:bg-emerald-600/30 text-emerald-300 border border-emerald-500/30 transition-all cursor-pointer text-[10px] font-semibold flex items-center gap-1"
                       title={item.fileName?.endsWith('.xlsx') || item.fileName?.endsWith('.xls') ? "Download Cleaned Excel" : "Download Cleaned CSV"}
                     >
-                      <Download className="w-3.5 h-3.5" />
+                      <Download className="w-3 h-3" />
+                      <span>Cleaned</span>
                     </button>
                     {item.cleanLeadsSample && item.cleanLeadsSample.length > 0 && (
                       <button
                         type="button"
                         onClick={() => handleReinspectHistoryItem(item)}
-                        className="p-2 rounded-lg bg-white/5 hover:bg-emerald-600/20 text-slate-400 hover:text-emerald-300 border border-white/10 hover:border-emerald-500/30 transition-all cursor-pointer"
+                        className="p-1.5 rounded-lg bg-white/5 hover:bg-blue-600/20 text-slate-400 hover:text-blue-300 border border-white/10 hover:border-blue-500/30 transition-all cursor-pointer"
                         title="Inspect in preview table"
                       >
                         <Eye className="w-3.5 h-3.5" />
@@ -1458,19 +1546,36 @@ export default function LeadIngestionStudio({ initialOpenLibrary = false }) {
                     </div>
                   </div>
 
-                  <button
-                    type="button"
-                    onClick={(e) => handleDownloadSource(item, e)}
-                    disabled={downloadingSourceId === item.id}
-                    className="p-2 rounded-lg bg-white/5 hover:bg-blue-600/20 text-slate-400 hover:text-blue-300 border border-white/10 hover:border-blue-500/30 transition-all cursor-pointer shrink-0 opacity-0 group-hover:opacity-100"
-                    title={`Download ${item.filename}`}
-                  >
-                    {downloadingSourceId === item.id ? (
-                      <Loader2 className="w-3.5 h-3.5 animate-spin text-blue-400" />
-                    ) : (
-                      <Download className="w-3.5 h-3.5" />
-                    )}
-                  </button>
+                  <div className="flex items-center gap-1.5 shrink-0 opacity-0 group-hover:opacity-100 transition-opacity duration-150">
+                    <button
+                      type="button"
+                      onClick={(e) => handleDownloadSource(item, e)}
+                      disabled={downloadingSourceId === item.id}
+                      className="px-2 py-1 rounded-lg bg-white/5 hover:bg-blue-600/20 text-slate-300 hover:text-blue-300 border border-white/10 hover:border-blue-500/30 transition-all cursor-pointer text-[10px] font-semibold flex items-center gap-1"
+                      title={`Download Raw ${item.filename}`}
+                    >
+                      {downloadingSourceId === item.id ? (
+                        <Loader2 className="w-3 h-3 animate-spin text-blue-400" />
+                      ) : (
+                        <Download className="w-3 h-3" />
+                      )}
+                      <span>Raw</span>
+                    </button>
+                    <button
+                      type="button"
+                      onClick={(e) => handleDownloadCleanedFromOwners(item, e)}
+                      disabled={downloadingCleanedSourceId === item.id}
+                      className="px-2 py-1 rounded-lg bg-emerald-600/15 hover:bg-emerald-600/30 text-emerald-300 border border-emerald-500/30 transition-all cursor-pointer text-[10px] font-semibold flex items-center gap-1"
+                      title={`Download Cleaned CSV from Owners Data for ${item.filename}`}
+                    >
+                      {downloadingCleanedSourceId === item.id ? (
+                        <Loader2 className="w-3 h-3 animate-spin text-emerald-400" />
+                      ) : (
+                        <Download className="w-3 h-3" />
+                      )}
+                      <span>Cleaned</span>
+                    </button>
+                  </div>
                 </div>
               ))
             )}

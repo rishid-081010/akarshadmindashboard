@@ -1344,6 +1344,43 @@ export async function getFullCleanedFileFromDB(fileName) {
   }
 }
 
+export async function storeRawFileInDB(fileName, fileObj) {
+  if (!fileName || !fileObj) return;
+  try {
+    const db = await openCleanedDB();
+    if (!db) return;
+    const buffer = await fileObj.arrayBuffer();
+    const tx = db.transaction(IDB_STORE, 'readwrite');
+    const store = tx.objectStore(IDB_STORE);
+    store.put({
+      fileName: `raw::${fileName}`,
+      rawName: fileObj.name || fileName,
+      rawType: fileObj.type || 'application/octet-stream',
+      rawBuffer: buffer,
+      savedAt: new Date().toISOString()
+    });
+  } catch (e) {
+    console.warn('IndexedDB raw store note:', e);
+  }
+}
+
+export async function getRawFileFromIDB(fileName) {
+  try {
+    const db = await openCleanedDB();
+    if (!db) return null;
+    return new Promise((resolve) => {
+      const tx = db.transaction(IDB_STORE, 'readonly');
+      const store = tx.objectStore(IDB_STORE);
+      const req = store.get(`raw::${fileName}`);
+      req.onsuccess = () => resolve(req.result || null);
+      req.onerror = () => resolve(null);
+    });
+  } catch (e) {
+    console.warn('IndexedDB raw read note:', e);
+    return null;
+  }
+}
+
 export const DEFAULT_CLEANED_HISTORY = [
   {
     id: 'clean_seed_1',
