@@ -15,6 +15,19 @@ export default defineConfig({
         target: 'http://localhost:5000',
         changeOrigin: true,
       },
+      '/api_ai_agent.php': {
+        target: 'http://127.0.0.1:8088',
+        changeOrigin: true,
+      },
+      '/dashboard/api_ai_agent.php': {
+        target: 'http://127.0.0.1:8088',
+        changeOrigin: true,
+        rewrite: (path) => path.replace(/^\/dashboard/, ''),
+      },
+      '/api_ai_chats.php': {
+        target: 'http://127.0.0.1:8088',
+        changeOrigin: true,
+      },
     },
   },
   build: {
