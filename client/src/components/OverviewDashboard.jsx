@@ -22,6 +22,10 @@ import {
   fetchTeamRoleSummary,
   fetchSuperadminVoiceSummary,
   fetchBitrixActiveListings,
+  fetchDataCleaningSummary,
+  fetchBitrixInboundLeadsSummary,
+  fetchBitrixOutboundLeadsSummary,
+  fetchBitrixOutboundCallsSummary,
 } from '../utils/overviewRoleService';
 import { TICKETS_UPDATED_EVENT } from '../utils/ticketService';
 import AgentWorkbench from './overview/AgentWorkbench';
@@ -112,6 +116,40 @@ export default function OverviewDashboard({
     agents: 0,
   });
   const [loadingTeam, setLoadingTeam] = useState(false);
+
+  const [cleaningSummary, setCleaningSummary] = useState({
+    totalFilesCleaned: 0,
+    totalCleanLeads: 0,
+  });
+  const [loadingCleaning, setLoadingCleaning] = useState(false);
+
+  const [inboundLeads, setInboundLeads] = useState({
+    period: 'overall',
+    totalInbound: 0,
+    totalCrmLeads: 0,
+    channels: [],
+  });
+  const [inboundPeriod, setInboundPeriod] = useState('overall');
+  const [loadingInboundLeads, setLoadingInboundLeads] = useState(false);
+  const inboundReqIdRef = useRef(0);
+
+  const [outboundLeads, setOutboundLeads] = useState({
+    period: 'overall',
+    totalInbound: 0,
+    channels: [],
+  });
+  const [outboundPeriod, setOutboundPeriod] = useState('overall');
+  const [loadingOutboundLeads, setLoadingOutboundLeads] = useState(false);
+  const outboundReqIdRef = useRef(0);
+
+  const [outboundCalls, setOutboundCalls] = useState({
+    period: 'overall',
+    totalInbound: 0,
+    channels: [],
+  });
+  const [outboundCallsPeriod, setOutboundCallsPeriod] = useState('overall');
+  const [loadingOutboundCalls, setLoadingOutboundCalls] = useState(false);
+  const outboundCallsReqIdRef = useRef(0);
 
   const [voiceData, setVoiceData] = useState({
     totalCallsToday: 0,
@@ -209,6 +247,62 @@ export default function OverviewDashboard({
       const shouldFetchTickets = Boolean(permMap.tickets);
       const shouldFetchPipeline = role === 'agent' && Boolean(permMap.activity);
       const shouldFetchTeam = role === 'superadmin' || Boolean(permMap.roles);
+      const shouldFetchCleaning = Boolean(permMap.leads);
+
+      if (shouldFetchCleaning) {
+        setLoadingCleaning(true);
+        tasks.push(
+          fetchDataCleaningSummary()
+            .then((res) => {
+              if (isCurrent() && res) setCleaningSummary(res);
+            })
+            .finally(() => isCurrent() && setLoadingCleaning(false))
+        );
+      } else {
+        setLoadingCleaning(false);
+      }
+
+      if (role !== 'agent') {
+        const inReqId = ++inboundReqIdRef.current;
+        setLoadingInboundLeads(true);
+        tasks.push(
+          fetchBitrixInboundLeadsSummary(inboundPeriod, forceRefresh)
+            .then((res) => {
+              if (isCurrent() && inReqId === inboundReqIdRef.current && res) setInboundLeads(res);
+            })
+            .finally(() => {
+              if (isCurrent() && inReqId === inboundReqIdRef.current) setLoadingInboundLeads(false);
+            })
+        );
+
+        const outReqId = ++outboundReqIdRef.current;
+        setLoadingOutboundLeads(true);
+        tasks.push(
+          fetchBitrixOutboundLeadsSummary(outboundPeriod, forceRefresh)
+            .then((res) => {
+              if (isCurrent() && outReqId === outboundReqIdRef.current && res) setOutboundLeads(res);
+            })
+            .finally(() => {
+              if (isCurrent() && outReqId === outboundReqIdRef.current) setLoadingOutboundLeads(false);
+            })
+        );
+
+        const outCallsReqId = ++outboundCallsReqIdRef.current;
+        setLoadingOutboundCalls(true);
+        tasks.push(
+          fetchBitrixOutboundCallsSummary(outboundCallsPeriod, forceRefresh)
+            .then((res) => {
+              if (isCurrent() && outCallsReqId === outboundCallsReqIdRef.current && res) setOutboundCalls(res);
+            })
+            .finally(() => {
+              if (isCurrent() && outCallsReqId === outboundCallsReqIdRef.current) setLoadingOutboundCalls(false);
+            })
+        );
+      } else {
+        setLoadingInboundLeads(false);
+        setLoadingOutboundLeads(false);
+        setLoadingOutboundCalls(false);
+      }
 
       if (shouldFetchPortfolio) {
         setLoadingPortfolio(true);
@@ -422,6 +516,48 @@ export default function OverviewDashboard({
     }
   };
 
+  const handleInboundPeriodChange = async (nextPeriod) => {
+    setInboundPeriod(nextPeriod);
+    const inReqId = ++inboundReqIdRef.current;
+    setLoadingInboundLeads(true);
+    try {
+      const res = await fetchBitrixInboundLeadsSummary(nextPeriod, false);
+      if (inReqId === inboundReqIdRef.current && res) {
+        setInboundLeads(res);
+      }
+    } finally {
+      if (inReqId === inboundReqIdRef.current) setLoadingInboundLeads(false);
+    }
+  };
+
+  const handleOutboundPeriodChange = async (nextPeriod) => {
+    setOutboundPeriod(nextPeriod);
+    const outReqId = ++outboundReqIdRef.current;
+    setLoadingOutboundLeads(true);
+    try {
+      const res = await fetchBitrixOutboundLeadsSummary(nextPeriod, false);
+      if (outReqId === outboundReqIdRef.current && res) {
+        setOutboundLeads(res);
+      }
+    } finally {
+      if (outReqId === outboundReqIdRef.current) setLoadingOutboundLeads(false);
+    }
+  };
+
+  const handleOutboundCallsPeriodChange = async (nextPeriod) => {
+    setOutboundCallsPeriod(nextPeriod);
+    const reqId = ++outboundCallsReqIdRef.current;
+    setLoadingOutboundCalls(true);
+    try {
+      const res = await fetchBitrixOutboundCallsSummary(nextPeriod, false);
+      if (reqId === outboundCallsReqIdRef.current && res) {
+        setOutboundCalls(res);
+      }
+    } finally {
+      if (reqId === outboundCallsReqIdRef.current) setLoadingOutboundCalls(false);
+    }
+  };
+
   const safeNavigate = (tab) => {
     if (onNavigate && tab) onNavigate(tab);
   };
@@ -498,6 +634,20 @@ export default function OverviewDashboard({
           listings={listings}
           tickets={tickets}
           teamSummary={teamSummary}
+          cleaningSummary={cleaningSummary}
+          loadingCleaning={loadingCleaning}
+          inboundLeads={inboundLeads}
+          loadingInboundLeads={loadingInboundLeads}
+          inboundPeriod={inboundPeriod}
+          onInboundPeriodChange={handleInboundPeriodChange}
+          outboundLeads={outboundLeads}
+          loadingOutboundLeads={loadingOutboundLeads}
+          outboundPeriod={outboundPeriod}
+          onOutboundPeriodChange={handleOutboundPeriodChange}
+          outboundCalls={outboundCalls}
+          loadingOutboundCalls={loadingOutboundCalls}
+          outboundCallsPeriod={outboundCallsPeriod}
+          onOutboundCallsPeriodChange={handleOutboundCallsPeriodChange}
           voiceData={voiceData}
           voiceCostSummary={voiceCostSummary}
           loadingVoiceSummary={loadingVoiceSummary}

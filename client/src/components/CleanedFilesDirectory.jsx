@@ -4,6 +4,7 @@ import {
   FileText, CheckCircle2, ShieldCheck, Filter, ArrowUpDown, 
   Sparkles, Layers, Database, AlertCircle 
 } from 'lucide-react';
+import SmoothSelect from './SmoothSelect';
 
 export default function CleanedFilesDirectory({ 
   onClose, 
@@ -249,50 +250,51 @@ export default function CleanedFilesDirectory({
         <div className="flex flex-wrap items-center justify-between gap-3 mt-3 pt-3 border-t border-[#1b2b3d]/80 text-xs">
           <div className="flex flex-wrap items-center gap-3">
             {/* Property Type Filter */}
-            <div className="flex items-center gap-1.5 bg-[#06111e] border border-[#1b2b3d] rounded-lg px-2.5 py-1">
+            <div className="flex items-center gap-1.5">
               <span className="font-medium text-slate-400">Type:</span>
-              <select 
-                value={selectedPropertyType} 
-                onChange={(e) => { setSelectedPropertyType(e.target.value); setCurrentPage(1); }}
-                className="bg-transparent text-white outline-none cursor-pointer font-medium"
-              >
-                <option value="All" className="bg-[#0c1829]">All Types</option>
-                {propertyTypes.map(t => (
-                  <option key={t} value={t} className="bg-[#0c1829]">{t}</option>
-                ))}
-              </select>
+              <SmoothSelect
+                value={selectedPropertyType}
+                onChange={(val) => { setSelectedPropertyType(val); setCurrentPage(1); }}
+                buttonClassName="py-1.5"
+                options={[
+                  { value: 'All', label: 'All Types' },
+                  ...propertyTypes.map(t => ({ value: t, label: t })),
+                ]}
+              />
             </div>
 
             {/* Status Filter */}
-            <div className="flex items-center gap-1.5 bg-[#06111e] border border-[#1b2b3d] rounded-lg px-2.5 py-1">
+            <div className="flex items-center gap-1.5">
               <span className="font-medium text-slate-400">Status:</span>
-              <select 
-                value={selectedStatus} 
-                onChange={(e) => { setSelectedStatus(e.target.value); setCurrentPage(1); }}
-                className="bg-transparent text-white outline-none cursor-pointer font-medium"
-              >
-                <option value="All" className="bg-[#0c1829]">All Statuses</option>
-                <option value="Clean & Verified" className="bg-[#0c1829]">Clean &amp; Verified</option>
-                <option value="Pushed to CRM" className="bg-[#0c1829]">Pushed to CRM</option>
-              </select>
+              <SmoothSelect
+                value={selectedStatus}
+                onChange={(val) => { setSelectedStatus(val); setCurrentPage(1); }}
+                buttonClassName="py-1.5"
+                options={[
+                  { value: 'All', label: 'All Statuses' },
+                  { value: 'Clean & Verified', label: 'Clean & Verified' },
+                  { value: 'Pushed to CRM', label: 'Pushed to CRM' },
+                ]}
+              />
             </div>
 
             {/* Sort Filter */}
-            <div className="flex items-center gap-1.5 bg-[#06111e] border border-[#1b2b3d] rounded-lg px-2.5 py-1">
+            <div className="flex items-center gap-1.5">
               <span className="font-medium text-slate-400">Sort:</span>
-              <select 
-                value={sortBy} 
-                onChange={(e) => setSortBy(e.target.value)}
-                className="bg-transparent text-white outline-none cursor-pointer font-medium"
-              >
-                <option value="date_desc" className="bg-[#0c1829]">Cleaned Date (Newest)</option>
-                <option value="date_asc" className="bg-[#0c1829]">Cleaned Date (Oldest)</option>
-                <option value="clean_desc" className="bg-[#0c1829]">Clean Rows (High to Low)</option>
-                <option value="clean_asc" className="bg-[#0c1829]">Clean Rows (Low to High)</option>
-                <option value="total_desc" className="bg-[#0c1829]">Total Rows (High to Low)</option>
-                <option value="name_asc" className="bg-[#0c1829]">File Name (A–Z)</option>
-                <option value="name_desc" className="bg-[#0c1829]">File Name (Z–A)</option>
-              </select>
+              <SmoothSelect
+                value={sortBy}
+                onChange={(val) => setSortBy(val)}
+                buttonClassName="py-1.5"
+                options={[
+                  { value: 'date_desc', label: 'Cleaned Date (Newest)' },
+                  { value: 'date_asc', label: 'Cleaned Date (Oldest)' },
+                  { value: 'clean_desc', label: 'Clean Rows (High to Low)' },
+                  { value: 'clean_asc', label: 'Clean Rows (Low to High)' },
+                  { value: 'total_desc', label: 'Total Rows (High to Low)' },
+                  { value: 'name_asc', label: 'File Name (A–Z)' },
+                  { value: 'name_desc', label: 'File Name (Z–A)' },
+                ]}
+              />
             </div>
           </div>
 

@@ -8,6 +8,7 @@ import axios from 'axios';
 import Owner360Detail from './Owner360Detail';
 import Building360Detail from './Building360Detail';
 import SearchableCombobox from './SearchableCombobox';
+import SmoothSelect from './SmoothSelect';
 import { authService } from '../utils/authService';
 
 const SUPABASE_API_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InFneGd0YXZrb3Zxa2xpamZwbmZsIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzgwNjA1MzksImV4cCI6MjA5MzYzNjUzOX0.hbxMBy0qm8Q3WVQTE8218JhtGtdNm7a9rYCUisTRb08';
@@ -517,23 +518,22 @@ export default function Buildings() {
             </div>
           )}
 
-          <div className="relative w-full md:w-44">
-            <select
-              value={sortBy}
-              onChange={(e) => {
-                setSortBy(e.target.value);
-                setCurrentPage(1);
-              }}
-              className="w-full bg-[#06111e] border border-[#1a2c42] text-white text-[13px] rounded-xl px-3.5 py-2.5 appearance-none focus:outline-none focus:border-blue-500/60 cursor-pointer font-medium"
-            >
-              <option value="most_owners" className="bg-[#0c1829]">Most Owners</option>
-              <option value="most_units" className="bg-[#0c1829]">Most Units</option>
-              <option value="coverage" className="bg-[#0c1829]">Phone Coverage</option>
-              <option value="sale_psf" className="bg-[#0c1829]">Median DLD PSF</option>
-              <option value="name" className="bg-[#0c1829]">Name (A-Z)</option>
-            </select>
-            <ChevronDown className="w-4 h-4 text-slate-400 absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none" />
-          </div>
+          <SmoothSelect
+            value={sortBy}
+            onChange={(val) => {
+              setSortBy(val);
+              setCurrentPage(1);
+            }}
+            className="w-full md:w-44"
+            buttonClassName="bg-[#06111e] border-[#1a2c42] text-[13px] py-2.5"
+            options={[
+              { value: 'most_owners', label: 'Most Owners' },
+              { value: 'most_units', label: 'Most Units' },
+              { value: 'coverage', label: 'Phone Coverage' },
+              { value: 'sale_psf', label: 'Median DLD PSF' },
+              { value: 'name', label: 'Name (A-Z)' },
+            ]}
+          />
 
           <button
             onClick={() => {

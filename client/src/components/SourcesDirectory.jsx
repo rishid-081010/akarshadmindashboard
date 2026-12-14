@@ -1,5 +1,6 @@
 import React, { useState, useMemo, useEffect } from 'react';
 import { Download, ChevronLeft, ChevronRight, Search, X, Loader2, Minimize2 } from 'lucide-react';
+import SmoothSelect from './SmoothSelect';
 
 const escRegex = (s) => s.replace(/[-\/\\^$*+?.()|[\]{}]/g, '\\$&');
 
@@ -258,67 +259,69 @@ export default function SourcesDirectory({ isModal = false, onClose = null, sour
         <div className="flex flex-wrap items-center justify-between gap-3 pt-4 mt-4 border-t border-[#233549] text-xs text-slate-400">
           <div className="flex flex-wrap items-center gap-2.5">
             {/* Format Filter */}
-            <div className="flex items-center gap-1.5 bg-[#06111e] border border-[#1b2b3d] rounded-lg px-2.5 py-1">
+            <div className="flex items-center gap-1.5">
               <span className="font-medium text-slate-400">Format:</span>
-              <select 
-                value={selectedFormat} 
-                onChange={(e) => { setSelectedFormat(e.target.value); setCurrentPage(1); }}
-                className="bg-transparent text-white outline-none cursor-pointer font-medium"
-              >
-                <option value="All" className="bg-[#0c1829]">All Formats</option>
-                <option value="XLSX" className="bg-[#0c1829]">XLSX</option>
-                <option value="XLS" className="bg-[#0c1829]">XLS</option>
-              </select>
+              <SmoothSelect
+                value={selectedFormat}
+                onChange={(val) => { setSelectedFormat(val); setCurrentPage(1); }}
+                buttonClassName="py-1.5"
+                options={[
+                  { value: 'All', label: 'All Formats' },
+                  { value: 'XLSX', label: 'XLSX' },
+                  { value: 'XLS', label: 'XLS' },
+                ]}
+              />
             </div>
 
             {/* Size Filter */}
-            <div className="flex items-center gap-1.5 bg-[#06111e] border border-[#1b2b3d] rounded-lg px-2.5 py-1">
+            <div className="flex items-center gap-1.5">
               <span className="font-medium text-slate-400">Size:</span>
-              <select 
-                value={selectedSizeFilter} 
-                onChange={(e) => { setSelectedSizeFilter(e.target.value); setCurrentPage(1); }}
-                className="bg-transparent text-white outline-none cursor-pointer font-medium"
-              >
-                <option value="All" className="bg-[#0c1829]">All Sizes</option>
-                <option value="<500KB" className="bg-[#0c1829]">&lt; 500 KB</option>
-                <option value="500KB-2MB" className="bg-[#0c1829]">500 KB – 2 MB</option>
-                <option value="2MB-10MB" className="bg-[#0c1829]">2 MB – 10 MB</option>
-                <option value=">10MB" className="bg-[#0c1829]">&gt; 10 MB</option>
-              </select>
+              <SmoothSelect
+                value={selectedSizeFilter}
+                onChange={(val) => { setSelectedSizeFilter(val); setCurrentPage(1); }}
+                buttonClassName="py-1.5"
+                options={[
+                  { value: 'All', label: 'All Sizes' },
+                  { value: '<500KB', label: '< 500 KB' },
+                  { value: '500KB-2MB', label: '500 KB – 2 MB' },
+                  { value: '2MB-10MB', label: '2 MB – 10 MB' },
+                  { value: '>10MB', label: '> 10 MB' },
+                ]}
+              />
             </div>
 
             {/* Status Filter */}
-            <div className="flex items-center gap-1.5 bg-[#06111e] border border-[#1b2b3d] rounded-lg px-2.5 py-1">
+            <div className="flex items-center gap-1.5">
               <span className="font-medium text-slate-400">Status:</span>
-              <select 
-                value={selectedStatusFilter} 
-                onChange={(e) => { setSelectedStatusFilter(e.target.value); setCurrentPage(1); }}
-                className="bg-transparent text-white outline-none cursor-pointer font-medium"
-              >
-                <option value="All" className="bg-[#0c1829]">All Statuses</option>
-                <option value="processed" className="bg-[#0c1829]">Processed</option>
-                <option value="duplicate" className="bg-[#0c1829]">Duplicates</option>
-              </select>
+              <SmoothSelect
+                value={selectedStatusFilter}
+                onChange={(val) => { setSelectedStatusFilter(val); setCurrentPage(1); }}
+                buttonClassName="py-1.5"
+                options={[
+                  { value: 'All', label: 'All Statuses' },
+                  { value: 'processed', label: 'Processed' },
+                  { value: 'duplicate', label: 'Duplicates' },
+                ]}
+              />
             </div>
 
             {/* Sort Filter */}
-            <div className="flex items-center gap-1.5 bg-[#06111e] border border-[#1b2b3d] rounded-lg px-2.5 py-1">
+            <div className="flex items-center gap-1.5">
               <span className="font-medium text-slate-400">Sort:</span>
-              <select 
-                value={sortBy} 
-                onChange={(e) => setSortBy(e.target.value)}
-                className="bg-transparent text-white outline-none cursor-pointer font-medium"
-              >
-                <option value="default" className="bg-[#0c1829]">
-                  {searchTerm.trim() ? "Relevance (Best Match)" : "Default Order"}
-                </option>
-                <option value="name_asc" className="bg-[#0c1829]">File Name (A–Z)</option>
-                <option value="name_desc" className="bg-[#0c1829]">File Name (Z–A)</option>
-                <option value="rows_desc" className="bg-[#0c1829]">Accepted Rows (High to Low)</option>
-                <option value="rows_asc" className="bg-[#0c1829]">Accepted Rows (Low to High)</option>
-                <option value="size_desc" className="bg-[#0c1829]">File Size (Largest)</option>
-                <option value="size_asc" className="bg-[#0c1829]">File Size (Smallest)</option>
-              </select>
+              <SmoothSelect
+                value={sortBy}
+                onChange={(val) => setSortBy(val)}
+                buttonClassName="py-1.5"
+                options={[
+                  { value: 'default', label: searchTerm.trim() ? 'Relevance (Best Match)' : 'Default Order' },
+                  { value: 'name_asc', label: 'File Name (A–Z)' },
+                  { value: 'name_desc', label: 'File Name (Z–A)' },
+                  { value: 'rows_desc', label: 'Accepted Rows (High to Low)' },
+                  { value: 'rows_asc', label: 'Accepted Rows (Low to High)' },
+                  { value: 'size_desc', label: 'File Size (Largest)' },
+                  { value: 'size_asc', label: 'File Size (Smallest)' },
+                ]}
+              />
             </div>
           </div>
 

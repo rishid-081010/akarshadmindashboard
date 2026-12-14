@@ -1,6 +1,6 @@
 import React from 'react';
 import {
-  PhoneCall, Flame, Bot, CheckCircle2, ChevronRight, ArrowRight,
+  PhoneCall, Flame, Bot, CheckCircle2, ChevronRight, ArrowRight, ArrowUpRight,
   Building2, ExternalLink, ChevronDown, Check, Phone, MessageSquare,
   Users, Home, LifeBuoy, ShieldAlert, Clock, Sparkles, Search, Settings, Plus
 } from 'lucide-react';
@@ -47,6 +47,7 @@ export function KpiStatCard({
   href,
   onClick,
   loading = false,
+  className = '',
 }) {
   const isExternal = typeof href === 'string' && href.length > 0;
   const interactive = isExternal || typeof onClick === 'function';
@@ -56,8 +57,8 @@ export function KpiStatCard({
 
   const content = (
     <>
-      <div className="flex items-center justify-between gap-2 mb-3">
-        <h3 className="text-sm font-bold text-white group-hover:text-[#e2e0cc] transition-colors tracking-tight leading-snug truncate">
+      <div className="flex items-start justify-between gap-1.5 mb-3">
+        <h3 className="text-[13px] font-bold text-white group-hover:text-[#e2e0cc] transition-colors tracking-tight leading-snug line-clamp-2 break-words min-w-0">
           {label}
         </h3>
         {(badge || interactive) && (
@@ -68,9 +69,13 @@ export function KpiStatCard({
               </span>
             )}
             {isExternal ? (
-              <ExternalLink className="w-3.5 h-3.5 text-slate-400 group-hover:text-[#b7a990] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
+              <span className="w-7 h-7 rounded-lg bg-white/5 border border-white/10 group-hover:border-[#b7a990]/50 flex items-center justify-center transition-colors">
+                <ArrowUpRight className="w-3.5 h-3.5 text-slate-300 group-hover:text-[#b7a990]" />
+              </span>
             ) : interactive ? (
-              <ChevronRight className="w-4 h-4 text-slate-400 group-hover:text-[#b7a990] group-hover:translate-x-0.5 transition-all" />
+              <span className="w-7 h-7 rounded-lg bg-white/5 border border-white/10 group-hover:border-[#b7a990]/50 flex items-center justify-center transition-colors">
+                <ArrowUpRight className="w-3.5 h-3.5 text-slate-300 group-hover:text-[#b7a990]" />
+              </span>
             ) : null}
           </div>
         )}
@@ -80,15 +85,15 @@ export function KpiStatCard({
         {loading ? (
           <div className="h-[68px] w-full rounded-lg bg-white/10 animate-pulse" />
         ) : hasSections ? (
-          <div className="grid grid-cols-2 gap-3 divide-x divide-white/10">
+          <div className="grid grid-cols-2 gap-5 divide-x divide-white/10">
             {sections.map((sec, sIdx) => (
-              <div key={sec.title || sIdx} className={sIdx > 0 ? 'pl-3' : ''}>
-                <div className="text-[10px] font-semibold uppercase tracking-wider text-slate-400 mb-1.5 truncate">
+              <div key={sec.title || sIdx} className={sIdx > 0 ? 'pl-5' : ''}>
+                <div className="text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-2 truncate">
                   {sec.title}
                 </div>
-                <div className="space-y-1">
+                <div className="space-y-1.5">
                   {(sec.metrics || []).map((m) => (
-                    <div key={m.label} className="flex items-center justify-between gap-2 text-xs leading-tight">
+                    <div key={m.label} className="flex items-center justify-between gap-3 text-xs sm:text-sm leading-tight">
                       <span className="text-slate-400 truncate">{m.label}</span>
                       <span
                         className={`font-sans font-bold tabular-nums whitespace-nowrap ${
@@ -104,14 +109,14 @@ export function KpiStatCard({
             ))}
           </div>
         ) : hasHeroValue && hasMetrics ? (
-          <div className="flex items-center justify-between gap-3.5">
-            <div className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight font-sans tabular-nums leading-none shrink-0">
+          <div className="flex items-center justify-between gap-3">
+            <div className="text-3xl font-extrabold text-white tracking-tight font-sans tabular-nums leading-none shrink-0">
               {value}
             </div>
-            <div className="flex-1 min-w-0 border-l border-white/10 pl-3.5 space-y-1.5">
+            <div className="flex-1 min-w-0 border-l border-white/10 pl-3 space-y-1.5">
               {metrics.map((m) => (
-                <div key={m.label} className="flex items-baseline justify-between gap-2 leading-tight">
-                  <span className="text-xs font-medium text-slate-400 truncate">
+                <div key={m.label} className="flex items-center justify-between gap-2 leading-tight">
+                  <span className="text-xs font-medium text-slate-400 whitespace-nowrap">
                     {m.label}
                   </span>
                   <span
@@ -128,7 +133,7 @@ export function KpiStatCard({
         ) : hasMetrics ? (
           <div className="space-y-1.5">
             {metrics.map((m) => (
-              <div key={m.label} className="flex items-baseline justify-between gap-2 leading-tight">
+              <div key={m.label} className="flex items-center justify-between gap-2 leading-tight">
                 <span className="text-xs font-medium text-slate-400 whitespace-nowrap">
                   {m.label}
                 </span>
@@ -161,7 +166,7 @@ export function KpiStatCard({
         href={href}
         target="_blank"
         rel="noreferrer"
-        className="ds-card px-5 py-4 flex flex-col justify-between ds-card-interactive cursor-pointer group"
+        className={`ds-card px-5 py-4 flex flex-col justify-between ds-card-interactive cursor-pointer group ${className}`}
       >
         {content}
       </a>
@@ -185,7 +190,7 @@ export function KpiStatCard({
       }
       className={`ds-card px-5 py-4 flex flex-col justify-between ${
         interactive ? 'ds-card-interactive cursor-pointer group' : ''
-      }`}
+      } ${className}`}
     >
       {content}
     </div>
