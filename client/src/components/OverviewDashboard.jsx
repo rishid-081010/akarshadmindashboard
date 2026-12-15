@@ -97,10 +97,10 @@ export default function OverviewDashboard({
       }
   );
   const [loadingPortfolio, setLoadingPortfolio] = useState(false);
-  const [bootOverlayVisible, setBootOverlayVisible] = useState(() => !initialSnapshot);
+  const [bootOverlayVisible, setBootOverlayVisible] = useState(true);
   const [bootFadingOut, setBootFadingOut] = useState(false);
-  const [bootProgress, setBootProgress] = useState(initialSnapshot ? 100 : 4);
-  const hasBootedRef = useRef(Boolean(initialSnapshot));
+  const [bootProgress, setBootProgress] = useState(4);
+  const hasBootedRef = useRef(false);
 
   const [listings, setListings] = useState(
     () =>
@@ -516,17 +516,17 @@ export default function OverviewDashboard({
         const totalWeight = Math.max(1, taskItems.reduce((sum, item) => sum + item.weight, 0));
         let settledWeight = 0;
         const startTime = performance.now();
-        let estimatedMs = 3400;
+        let estimatedMs = 6500;
         try {
           const savedMs = Number(localStorage.getItem('asquared_overview_load_ms'));
-          if (Number.isFinite(savedMs) && savedMs >= 800 && savedMs <= 5000) {
+          if (Number.isFinite(savedMs) && savedMs >= 1000 && savedMs <= 30000) {
             estimatedMs = savedMs;
           }
         } catch {
           // ignore storage errors
         }
 
-        let displayedProgress = 6;
+        let displayedProgress = 4;
         let rafId = null;
         let allSettled = false;
 
@@ -534,12 +534,12 @@ export default function OverviewDashboard({
           if (!isCurrent()) return;
           const elapsed = performance.now() - startTime;
           const weightRatio = settledWeight / totalWeight;
-          const timeRatio = 1 - Math.exp((-2.6 * elapsed) / estimatedMs);
+          const timeRatio = 1 - Math.exp((-2.2 * elapsed) / estimatedMs);
           const targetPct = allSettled
             ? 100
-            : Math.min(99.2, (weightRatio * 0.55 + timeRatio * 0.45) * 99.2);
+            : Math.min(99.2, (weightRatio * 0.65 + timeRatio * 0.35) * 99.2);
 
-          displayedProgress += (targetPct - displayedProgress) * (allSettled ? 0.42 : 0.16);
+          displayedProgress += (targetPct - displayedProgress) * (allSettled ? 0.35 : 0.14);
           if (allSettled && displayedProgress > 99.6) {
             displayedProgress = 100;
           }
@@ -552,25 +552,14 @@ export default function OverviewDashboard({
 
         rafId = requestAnimationFrame(tickProgress);
 
-        const corePromises = [];
-        const externalPromises = [];
-        for (const item of taskItems) {
-          const tracked = item.promise.finally(() => {
+        const trackedTasks = taskItems.map((item) =>
+          item.promise.finally(() => {
             settledWeight += item.weight;
-          });
-          if (item.isCore) corePromises.push(tracked);
-          else externalPromises.push(tracked);
-        }
-
-        const allExternalSettled = Promise.allSettled(externalPromises);
-        const externalDeadline = new Promise((resolve) => setTimeout(resolve, 3500));
+          })
+        );
 
         try {
-          // Wait for all core Supabase data, and allow external Bitrix/n8n up to 3.5s max before revealing UI
-          await Promise.all([
-            Promise.allSettled(corePromises),
-            Promise.race([allExternalSettled, externalDeadline]),
-          ]);
+          await Promise.allSettled(trackedTasks);
         } finally {
           allSettled = true;
         }
@@ -578,7 +567,7 @@ export default function OverviewDashboard({
         if (isCurrent()) {
           const actualMs = Math.round(performance.now() - startTime);
           try {
-            if (actualMs >= 500 && actualMs <= 5000) {
+            if (actualMs >= 500 && actualMs <= 30000) {
               localStorage.setItem('asquared_overview_load_ms', String(actualMs));
             }
           } catch {
@@ -593,8 +582,8 @@ export default function OverviewDashboard({
               hasBootedRef.current = true;
               setBootOverlayVisible(false);
               setBootFadingOut(false);
-            }, 160);
-          }, 90);
+            }, 200);
+          }, 140);
         } else if (rafId) {
           cancelAnimationFrame(rafId);
         }

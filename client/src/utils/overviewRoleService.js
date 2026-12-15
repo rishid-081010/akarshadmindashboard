@@ -573,7 +573,7 @@ export async function fetchBitrixOutboundLeadsSummary(period = 'overall', forceR
         const url =
           g.type === 'crm_lead'
             ? `${BITRIX_DIRECT_BASE}crm.lead.list.json?select[]=ID&filter[SOURCE_ID]=${encodeURIComponent(g.sourceId)}${leadDateFilter}`
-            : `${BITRIX_DIRECT_BASE}crm.item.list.json?entityTypeId=1100&filter[categoryId]=44&filter[stageId]=${encodeURIComponent(g.stage)}${spaDateFilter}`;
+            : `${BITRIX_DIRECT_BASE}crm.item.list.json?entityTypeId=1100&select[]=id&filter[categoryId]=44&filter[stageId]=${encodeURIComponent(g.stage)}${spaDateFilter}`;
         const res = await fetch(url);
         const json = res.ok ? await res.json() : {};
         return {
@@ -627,7 +627,7 @@ export async function fetchBitrixOutboundCallsSummary(period = 'overall', forceR
       OUTBOUND_CALL_STAGE_GROUPS.map(async (g) => {
         const qs = g.stages.map((s) => `filter[stageId][]=${encodeURIComponent(s)}`).join('&');
         const res = await fetch(
-          `${BITRIX_DIRECT_BASE}crm.item.list.json?entityTypeId=1100&filter[categoryId]=44&${qs}${dateFilter}`
+          `${BITRIX_DIRECT_BASE}crm.item.list.json?entityTypeId=1100&select[]=id&filter[categoryId]=44&${qs}${dateFilter}`
         );
         const json = res.ok ? await res.json() : {};
         return {
