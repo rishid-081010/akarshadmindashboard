@@ -704,7 +704,7 @@ const getUserPromptsCacheKey = (user) => `maya_ai_saved_prompts_v2_${getUserIden
 const getUserPromptsMigrationFlagKey = (user) => `maya_ai_prompts_v1_migrated_${getUserIdentityKey(user)}`;
 const isUserAdminRole = (user) => (user?.role || '').toString().toLowerCase().replace(/[\s_-]+/g, '').includes('admin');
 
-export default function AIAgent({ currentUser, setActiveTab }) {
+export default function AIAgent({ currentUser, setActiveTab, onRefresh, isRefreshing = false }) {
   const activeUser = currentUser || authService.getCurrentUser();
   const activeUserKey = (activeUser?.id || activeUser?.email || '').toString().toLowerCase().trim();
   const userCacheKey = getUserSessionsCacheKey(activeUser);
@@ -1974,25 +1974,38 @@ export default function AIAgent({ currentUser, setActiveTab }) {
             <span className="text-sm font-semibold text-white tracking-tight">Maya AI</span>
           </div>
 
-          <button
-            type="button"
-            onClick={toggleFullscreen}
-            className="flex items-center gap-1.5 px-3 py-1.5 text-xs text-slate-300 hover:text-white bg-[#0c1829] hover:bg-[#183153] border border-[#233549] hover:border-blue-500/40 rounded-xl transition-colors cursor-pointer shadow-sm"
-            title={isFullscreen ? 'Exit full screen (Esc)' : 'Enter full screen'}
-          >
-            {isFullscreen ? (
-              <>
-                <Minimize2 className="w-3.5 h-3.5 text-blue-400" />
-                <span>Exit full screen</span>
-                <span className="text-[10px] text-slate-500 font-mono ml-0.5">Esc</span>
-              </>
-            ) : (
-              <>
-                <Maximize2 className="w-3.5 h-3.5 text-blue-400" />
-                <span>Enter full screen</span>
-              </>
+          <div className="flex items-center gap-2">
+            {onRefresh && (
+              <button
+                type="button"
+                onClick={onRefresh}
+                disabled={isRefreshing}
+                className="ds-btn-secondary"
+              >
+                <RefreshCw className={`w-3.5 h-3.5 text-[#b7a990] ${isRefreshing ? 'animate-spin' : ''}`} />
+                <span>{isRefreshing ? 'Syncing...' : 'Refresh'}</span>
+              </button>
             )}
-          </button>
+            <button
+              type="button"
+              onClick={toggleFullscreen}
+              className="flex items-center gap-1.5 px-3 py-1.5 text-xs text-slate-300 hover:text-white bg-[#0c1829] hover:bg-[#183153] border border-[#233549] hover:border-blue-500/40 rounded-xl transition-colors cursor-pointer shadow-sm"
+              title={isFullscreen ? 'Exit full screen (Esc)' : 'Enter full screen'}
+            >
+              {isFullscreen ? (
+                <>
+                  <Minimize2 className="w-3.5 h-3.5 text-blue-400" />
+                  <span>Exit full screen</span>
+                  <span className="text-[10px] text-slate-500 font-mono ml-0.5">Esc</span>
+                </>
+              ) : (
+                <>
+                  <Maximize2 className="w-3.5 h-3.5 text-blue-400" />
+                  <span>Enter full screen</span>
+                </>
+              )}
+            </button>
+          </div>
         </div>
 
         {/* ─── Archived Conversation Notice Banner ─── */}
