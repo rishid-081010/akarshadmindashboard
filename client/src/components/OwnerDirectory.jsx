@@ -8,6 +8,7 @@ import {
 import axios from 'axios';
 import Owner360Detail from './Owner360Detail';
 import SearchableCombobox from './SearchableCombobox';
+import SmoothSelect from './SmoothSelect';
 import ownerFiltersMetadata from '../data/ownerFiltersMetadata.json';
 import { parseIdQuery } from '../utils/idParser';
 import { featureAccessService } from '../utils/featureAccessService';
@@ -909,22 +910,21 @@ export default function OwnerDirectory({ globalAgentId = '6', globalAgentName = 
             {/* Right: Sort Dropdown */}
             <div className="flex items-center gap-2">
               <span className="text-xs font-semibold text-slate-400 hidden sm:inline">Sort</span>
-              <div className="relative">
-                <select
-                  value={sortBy}
-                  onChange={(e) => setSortBy(e.target.value)}
-                  className="bg-[#06111e]/60 hover:bg-[#06111e]/80 border border-white/15 focus:border-[#b7a990] rounded-xl pl-3 pr-8 py-2 text-xs font-medium text-white outline-none cursor-pointer transition-all appearance-none backdrop-blur-md"
-                >
-                  <option value="Most Properties" className="bg-[#0c1829] text-white">Most Properties (Portfolio)</option>
-                  <option value="Name A–Z" className="bg-[#0c1829] text-white">Name A–Z</option>
-                  <option value="Name Z–A" className="bg-[#0c1829] text-white">Name Z–A</option>
-                  <option value="Price: High to Low" className="bg-[#0c1829] text-white">Price: High to Low</option>
-                  <option value="Price: Low to High" className="bg-[#0c1829] text-white">Price: Low to High</option>
-                  <option value="Lead ID (Newest)" className="bg-[#0c1829] text-white">Lead ID (Newest)</option>
-                  <option value="Lead ID (Oldest)" className="bg-[#0c1829] text-white">Lead ID (Oldest)</option>
-                </select>
-                <ChevronDown className="absolute right-2.5 top-1/2 -translate-y-1/2 w-3.5 h-3.5 text-slate-400 pointer-events-none" />
-              </div>
+              <SmoothSelect
+                value={sortBy}
+                onChange={(val) => setSortBy(val)}
+                menuAlign="right"
+                className="min-w-[200px]"
+                options={[
+                  { value: 'Most Properties', label: 'Most Properties (Portfolio)' },
+                  { value: 'Name A–Z', label: 'Name A–Z' },
+                  { value: 'Name Z–A', label: 'Name Z–A' },
+                  { value: 'Price: High to Low', label: 'Price: High to Low' },
+                  { value: 'Price: Low to High', label: 'Price: Low to High' },
+                  { value: 'Lead ID (Newest)', label: 'Lead ID (Newest)' },
+                  { value: 'Lead ID (Oldest)', label: 'Lead ID (Oldest)' },
+                ]}
+              />
             </div>
           </div>
         </div>
@@ -1067,18 +1067,12 @@ export default function OwnerDirectory({ globalAgentId = '6', globalAgentName = 
                   <label className="text-xs font-semibold text-white/70 block mb-1.5">
                     Type
                   </label>
-                  <div className="relative">
-                    <select
-                      value={propertyTypeFilter}
-                      onChange={(e) => { setPropertyTypeFilter(e.target.value); setCurrentPage(1); }}
-                      className="w-full bg-[#0b162c] hover:bg-[#0f1d3a] border border-white/15 focus:border-blue-500 rounded-xl px-3.5 py-2.5 text-sm font-medium text-white outline-none cursor-pointer transition-all appearance-none"
-                    >
-                      {PROPERTY_SUBTYPES.map(t => (
-                        <option key={t} value={t} className="bg-slate-900 text-white">{t}</option>
-                      ))}
-                    </select>
-                    <ChevronDown className="absolute right-3 top-1/2 -translate-y-1/2 w-4 h-4 text-white/40 pointer-events-none" />
-                  </div>
+                  <SmoothSelect
+                    value={propertyTypeFilter}
+                    onChange={(val) => { setPropertyTypeFilter(val); setCurrentPage(1); }}
+                    buttonClassName="py-2.5 text-sm bg-[#0b162c] hover:bg-[#0f1d3a]"
+                    options={PROPERTY_SUBTYPES}
+                  />
                 </div>
 
                 {/* Bedrooms */}
@@ -1086,22 +1080,20 @@ export default function OwnerDirectory({ globalAgentId = '6', globalAgentName = 
                   <label className="text-xs font-semibold text-white/70 block mb-1.5">
                     Bedrooms
                   </label>
-                  <div className="relative">
-                    <select
-                      value={bedroomsFilter}
-                      onChange={(e) => { setBedroomsFilter(e.target.value); setCurrentPage(1); }}
-                      className="w-full h-10 bg-[#0b162c] hover:bg-[#0f1d3a] border border-white/15 focus:border-blue-500 rounded-xl px-3.5 text-sm font-medium text-white outline-none cursor-pointer transition-all appearance-none"
-                    >
-                      <option value="Any" className="bg-slate-900 text-white">Any</option>
-                      <option value="0" className="bg-slate-900 text-white">0 (Studio)</option>
-                      <option value="1" className="bg-slate-900 text-white">1 Bedroom</option>
-                      <option value="2" className="bg-slate-900 text-white">2 Bedrooms</option>
-                      <option value="3" className="bg-slate-900 text-white">3 Bedrooms</option>
-                      <option value="4" className="bg-slate-900 text-white">4 Bedrooms</option>
-                      <option value="5" className="bg-slate-900 text-white">5+ Bedrooms</option>
-                    </select>
-                    <ChevronDown className="absolute right-3 top-1/2 -translate-y-1/2 w-4 h-4 text-white/40 pointer-events-none" />
-                  </div>
+                  <SmoothSelect
+                    value={bedroomsFilter}
+                    onChange={(val) => { setBedroomsFilter(val); setCurrentPage(1); }}
+                    buttonClassName="h-10 text-sm bg-[#0b162c] hover:bg-[#0f1d3a]"
+                    options={[
+                      { value: 'Any', label: 'Any' },
+                      { value: '0', label: '0 (Studio)' },
+                      { value: '1', label: '1 Bedroom' },
+                      { value: '2', label: '2 Bedrooms' },
+                      { value: '3', label: '3 Bedrooms' },
+                      { value: '4', label: '4 Bedrooms' },
+                      { value: '5', label: '5+ Bedrooms' },
+                    ]}
+                  />
                 </div>
 
                 {/* Source File */}
@@ -1151,20 +1143,16 @@ export default function OwnerDirectory({ globalAgentId = '6', globalAgentName = 
                   <label className="text-xs font-semibold text-white/70 block mb-1.5">
                     Agent
                   </label>
-                  <div className="relative">
-                    <select
-                      value={agentFilter}
-                      onChange={(e) => { setAgentFilter(e.target.value); setCurrentPage(1); }}
-                      className="w-full bg-[#0b162c] hover:bg-[#0f1d3a] border border-white/15 focus:border-blue-500 rounded-xl px-3.5 py-2.5 text-sm font-medium text-white outline-none cursor-pointer transition-all appearance-none"
-                    >
-                      <option value="Any" className="bg-slate-900 text-white">Any</option>
-                      <option value="Unassigned" className="bg-slate-900 text-white">Unassigned</option>
-                      {availableAgents.map(ag => (
-                        <option key={ag.id} value={ag.name} className="bg-slate-900 text-white">{ag.name}</option>
-                      ))}
-                    </select>
-                    <ChevronDown className="absolute right-3 top-1/2 -translate-y-1/2 w-4 h-4 text-white/40 pointer-events-none" />
-                  </div>
+                  <SmoothSelect
+                    value={agentFilter}
+                    onChange={(val) => { setAgentFilter(val); setCurrentPage(1); }}
+                    buttonClassName="py-2.5 text-sm bg-[#0b162c] hover:bg-[#0f1d3a]"
+                    options={[
+                      { value: 'Any', label: 'Any' },
+                      { value: 'Unassigned', label: 'Unassigned' },
+                      ...availableAgents.map(ag => ({ value: ag.name, label: ag.name })),
+                    ]}
+                  />
                 </div>
 
                 {/* Phone */}
@@ -1172,18 +1160,12 @@ export default function OwnerDirectory({ globalAgentId = '6', globalAgentName = 
                   <label className="text-xs font-semibold text-white/70 block mb-1.5">
                     Phone
                   </label>
-                  <div className="relative">
-                    <select
-                      value={phoneFilter}
-                      onChange={(e) => { setPhoneFilter(e.target.value); setCurrentPage(1); }}
-                      className="w-full bg-[#0b162c] hover:bg-[#0f1d3a] border border-white/15 focus:border-blue-500 rounded-xl px-3.5 py-2.5 text-sm font-medium text-white outline-none cursor-pointer transition-all appearance-none"
-                    >
-                      <option value="Any" className="bg-slate-900 text-white">Any</option>
-                      <option value="Yes" className="bg-slate-900 text-white">Yes</option>
-                      <option value="No" className="bg-slate-900 text-white">No</option>
-                    </select>
-                    <ChevronDown className="absolute right-3 top-1/2 -translate-y-1/2 w-4 h-4 text-white/40 pointer-events-none" />
-                  </div>
+                  <SmoothSelect
+                    value={phoneFilter}
+                    onChange={(val) => { setPhoneFilter(val); setCurrentPage(1); }}
+                    buttonClassName="py-2.5 text-sm bg-[#0b162c] hover:bg-[#0f1d3a]"
+                    options={['Any', 'Yes', 'No']}
+                  />
                 </div>
 
                 {/* Deed Party Role */}
@@ -1191,20 +1173,18 @@ export default function OwnerDirectory({ globalAgentId = '6', globalAgentName = 
                   <label className="text-xs font-semibold text-white/70 block mb-1.5">
                     Deed Party Role
                   </label>
-                  <div className="relative">
-                    <select
-                      value={classificationFilter}
-                      onChange={(e) => { setClassificationFilter(e.target.value); setCurrentPage(1); }}
-                      className="w-full bg-[#0b162c] hover:bg-[#0f1d3a] border border-white/15 focus:border-blue-500 rounded-xl px-3.5 py-2.5 text-sm font-medium text-white outline-none cursor-pointer transition-all appearance-none"
-                    >
-                      <option value="Any" className="bg-slate-900 text-white">Any</option>
-                      <option value="OWNER" className="bg-slate-900 text-white">Confirmed Owner</option>
-                      <option value="BUYER" className="bg-slate-900 text-white">Buyer</option>
-                      <option value="TENANT" className="bg-slate-900 text-white">Tenant</option>
-                      <option value="UNKNOWN" className="bg-slate-900 text-white">Unknown Classification</option>
-                    </select>
-                    <ChevronDown className="absolute right-3 top-1/2 -translate-y-1/2 w-4 h-4 text-white/40 pointer-events-none" />
-                  </div>
+                  <SmoothSelect
+                    value={classificationFilter}
+                    onChange={(val) => { setClassificationFilter(val); setCurrentPage(1); }}
+                    buttonClassName="py-2.5 text-sm bg-[#0b162c] hover:bg-[#0f1d3a]"
+                    options={[
+                      { value: 'Any', label: 'Any' },
+                      { value: 'OWNER', label: 'Confirmed Owner' },
+                      { value: 'BUYER', label: 'Buyer' },
+                      { value: 'TENANT', label: 'Tenant' },
+                      { value: 'UNKNOWN', label: 'Unknown Classification' },
+                    ]}
+                  />
                 </div>
 
                 {/* Portfolio Size */}
@@ -1212,19 +1192,17 @@ export default function OwnerDirectory({ globalAgentId = '6', globalAgentName = 
                   <label className="text-xs font-semibold text-white/70 block mb-1.5">
                     Portfolio Size
                   </label>
-                  <div className="relative">
-                    <select
-                      value={portfolioSizeFilter}
-                      onChange={(e) => { setPortfolioSizeFilter(e.target.value); setCurrentPage(1); }}
-                      className="w-full bg-[#0b162c] hover:bg-[#0f1d3a] border border-white/15 focus:border-blue-500 rounded-xl px-3.5 py-2.5 text-sm font-medium text-white outline-none cursor-pointer transition-all appearance-none"
-                    >
-                      <option value="Any" className="bg-slate-900 text-white">Any Size</option>
-                      <option value="Single Unit" className="bg-slate-900 text-white">Single Unit (1 Property)</option>
-                      <option value="Multi-Unit (2+)" className="bg-slate-900 text-white">Multi-Unit (2+ Properties)</option>
-                      <option value="Large Portfolio (5+)" className="bg-slate-900 text-white">VIP Portfolio (5+ Properties)</option>
-                    </select>
-                    <ChevronDown className="absolute right-3 top-1/2 -translate-y-1/2 w-4 h-4 text-white/40 pointer-events-none" />
-                  </div>
+                  <SmoothSelect
+                    value={portfolioSizeFilter}
+                    onChange={(val) => { setPortfolioSizeFilter(val); setCurrentPage(1); }}
+                    buttonClassName="py-2.5 text-sm bg-[#0b162c] hover:bg-[#0f1d3a]"
+                    options={[
+                      { value: 'Any', label: 'Any Size' },
+                      { value: 'Single Unit', label: 'Single Unit (1 Property)' },
+                      { value: 'Multi-Unit (2+)', label: 'Multi-Unit (2+ Properties)' },
+                      { value: 'Large Portfolio (5+)', label: 'VIP Portfolio (5+ Properties)' },
+                    ]}
+                  />
                 </div>
 
                 {/* CRM Status */}
@@ -1232,17 +1210,15 @@ export default function OwnerDirectory({ globalAgentId = '6', globalAgentName = 
                   <label className="text-xs font-semibold text-white/70 block mb-1.5">
                     CRM Status
                   </label>
-                  <div className="relative">
-                    <select
-                      value={inCrmOnly ? 'In CRM' : 'Any'}
-                      onChange={(e) => { setInCrmOnly(e.target.value === 'In CRM'); setCurrentPage(1); }}
-                      className="w-full bg-[#0b162c] hover:bg-[#0f1d3a] border border-white/15 focus:border-blue-500 rounded-xl px-3.5 py-2.5 text-sm font-medium text-white outline-none cursor-pointer transition-all appearance-none"
-                    >
-                      <option value="Any" className="bg-slate-900 text-white">Any</option>
-                      <option value="In CRM" className="bg-slate-900 text-white">In CRM Only (Bitrix24 Synced)</option>
-                    </select>
-                    <ChevronDown className="absolute right-3 top-1/2 -translate-y-1/2 w-4 h-4 text-white/40 pointer-events-none" />
-                  </div>
+                  <SmoothSelect
+                    value={inCrmOnly ? 'In CRM' : 'Any'}
+                    onChange={(val) => { setInCrmOnly(val === 'In CRM'); setCurrentPage(1); }}
+                    buttonClassName="py-2.5 text-sm bg-[#0b162c] hover:bg-[#0f1d3a]"
+                    options={[
+                      { value: 'Any', label: 'Any' },
+                      { value: 'In CRM', label: 'In CRM Only (Bitrix24 Synced)' },
+                    ]}
+                  />
                 </div>
 
                 {/* Show Unpopulated */}
@@ -1250,17 +1226,15 @@ export default function OwnerDirectory({ globalAgentId = '6', globalAgentName = 
                   <label className="text-xs font-semibold text-white/70 block mb-1.5">
                     Show Unpopulated
                   </label>
-                  <div className="relative">
-                    <select
-                      value={showUnpopulated ? 'Show' : 'Hide'}
-                      onChange={(e) => { setShowUnpopulated(e.target.value === 'Show'); setCurrentPage(1); }}
-                      className="w-full bg-[#0b162c] hover:bg-[#0f1d3a] border border-white/15 focus:border-blue-500 rounded-xl px-3.5 py-2.5 text-sm font-medium text-white outline-none cursor-pointer transition-all appearance-none"
-                    >
-                      <option value="Hide" className="bg-slate-900 text-white">Hide Unpopulated (Populated Only)</option>
-                      <option value="Show" className="bg-slate-900 text-white">Show Unpopulated (All Records)</option>
-                    </select>
-                    <ChevronDown className="absolute right-3 top-1/2 -translate-y-1/2 w-4 h-4 text-white/40 pointer-events-none" />
-                  </div>
+                  <SmoothSelect
+                    value={showUnpopulated ? 'Show' : 'Hide'}
+                    onChange={(val) => { setShowUnpopulated(val === 'Show'); setCurrentPage(1); }}
+                    buttonClassName="py-2.5 text-sm bg-[#0b162c] hover:bg-[#0f1d3a]"
+                    options={[
+                      { value: 'Hide', label: 'Hide Unpopulated (Populated Only)' },
+                      { value: 'Show', label: 'Show Unpopulated (All Records)' },
+                    ]}
+                  />
                 </div>
 
               </div>

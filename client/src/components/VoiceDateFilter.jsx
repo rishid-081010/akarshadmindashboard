@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
-import { ChevronLeft, ChevronRight, Calendar as CalendarIcon, Database, Check } from 'lucide-react';
+import { ChevronLeft, ChevronRight, Calendar as CalendarIcon, Database, Check, Download, Loader2 } from 'lucide-react';
+import { downloadOrGenerateAuditPdf } from '../utils/clientAuditPdfGenerator';
 
 const MONTH_NAMES = [
   'January', 'February', 'March', 'April', 'May', 'June',
@@ -41,6 +42,20 @@ export default function VoiceDateFilter({
 }) {
   // Today reference in DB context (Dubai GST)
   const TODAY_STR = getDubaiToday();
+
+  const [downloadingAudit, setDownloadingAudit] = useState(false);
+
+  const handleDownloadDayAudit = async () => {
+    if (!selectedDate || downloadingAudit) return;
+    setDownloadingAudit(true);
+    try {
+      await downloadOrGenerateAuditPdf(selectedDate, 'all');
+    } catch (err) {
+      console.warn('Audit download failed:', err);
+    } finally {
+      setDownloadingAudit(false);
+    }
+  };
 
   // Parse initial selected date for month/year view
   const initialDate = selectedDate ? new Date(selectedDate + 'T00:00:00Z') : new Date(TODAY_STR + 'T00:00:00Z');
@@ -566,12 +581,22 @@ export default function VoiceDateFilter({
           )}
         </div>
 
-        <button
-          onClick={handleJumpToToday}
-          className="px-3 py-1.5 rounded-lg bg-emerald-500/10 text-emerald-400 hover:bg-emerald-500/20 font-semibold transition-colors shrink-0 ml-2"
-        >
-          Today
-        </button>
+        {currentMode === 'Day' && selectedDate && (
+          <button
+            type="button"
+            onClick={handleDownloadDayAudit}
+            disabled={downloadingAudit}
+            className="px-3 py-1.5 rounded-lg bg-[#0c1a2e] hover:bg-[#132642] text-slate-200 hover:text-white border border-[#1b2b3d] hover:border-blue-500/40 text-xs font-medium flex items-center gap-1.5 transition-colors shrink-0 ml-2 cursor-pointer disabled:opacity-60"
+            title={`Download daily audit for ${selectedDate}`}
+          >
+            {downloadingAudit ? (
+              <Loader2 className="w-3.5 h-3.5 animate-spin text-blue-400" />
+            ) : (
+              <Download className="w-3.5 h-3.5 text-blue-400" />
+            )}
+            <span>Download Audit</span>
+          </button>
+        )}
       </div>
     </div>
   );

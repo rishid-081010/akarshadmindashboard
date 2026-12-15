@@ -725,12 +725,22 @@ export default function LeadIngestionStudio({ initialOpenLibrary = false }) {
   return (
     <div className="h-full w-full overflow-y-auto pr-2 custom-scrollbar">
       <div className="w-full space-y-6">
-        {/* Top Header */}
+      {/* Top Header */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
           <h1 className="ds-page-title">
             Data Cleaning &amp; Lead Import
           </h1>
+        </div>
+        <div className="flex flex-wrap items-center gap-3">
+          <div className="ds-subcard px-3.5 py-2 flex items-center gap-2 text-xs">
+            <span className="text-slate-400 font-medium">Files Cleaned:</span>
+            <span className="font-bold text-white tabular-nums">{cleanedHistory.length.toLocaleString()}</span>
+          </div>
+          <div className="ds-subcard px-3.5 py-2 flex items-center gap-2 text-xs">
+            <span className="text-slate-400 font-medium">Raw Datasets:</span>
+            <span className="font-bold text-emerald-300 tabular-nums">{sourcesList.length.toLocaleString()}</span>
+          </div>
         </div>
       </div>
 

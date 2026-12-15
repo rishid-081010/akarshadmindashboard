@@ -4,6 +4,7 @@ import {
   RefreshCw, Send, ExternalLink, Paperclip, Loader2, Lock,
   UserCheck, MessageSquare, X, FileText, AlertCircle
 } from 'lucide-react';
+import SmoothSelect from './SmoothSelect';
 import {
   TICKET_CATEGORIES,
   TICKET_PRIORITIES,
@@ -463,18 +464,16 @@ export default function SupportTickets({
                 className="ds-input !pl-9 !pr-3"
               />
             </div>
-            <select
+            <SmoothSelect
               value={categoryFilter}
-              onChange={(e) => setCategoryFilter(e.target.value)}
-              className="ds-input !w-auto font-medium cursor-pointer shrink-0"
-            >
-              <option value="all" className="bg-[#0c1829]">All Types</option>
-              {TICKET_CATEGORIES.map((c) => (
-                <option key={c.id} value={c.id} className="bg-[#0c1829]">
-                  {c.label}
-                </option>
-              ))}
-            </select>
+              onChange={(val) => setCategoryFilter(val)}
+              menuAlign="right"
+              className="min-w-[140px] shrink-0"
+              options={[
+                { value: 'all', label: 'All Types' },
+                ...TICKET_CATEGORIES.map((c) => ({ value: c.id, label: c.label })),
+              ]}
+            />
           </div>
         </div>
       </div>

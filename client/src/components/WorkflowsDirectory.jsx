@@ -8,6 +8,7 @@ import {
 } from 'lucide-react';
 import axios from 'axios';
 import initialTelemetry from '../../public/n8n_telemetry.json';
+import SmoothSelect from './SmoothSelect';
 
 export default function WorkflowsDirectory() {
   const [data, setData] = useState(initialTelemetry || null);
@@ -581,60 +582,59 @@ export default function WorkflowsDirectory() {
           
           <div className="flex flex-wrap items-center gap-2.5">
             {/* Folder Filter Dropdown */}
-            <div className="flex items-center gap-2 bg-[#071322] border border-[#1e2f42] rounded-xl px-3 py-1.5 text-xs text-slate-300">
+            <div className="flex items-center gap-2 text-xs text-slate-300">
               <Layers3 className="w-3.5 h-3.5 text-slate-400" />
               <span className="text-slate-400">Folder:</span>
-              <select
+              <SmoothSelect
                 value={folderFilter}
-                onChange={(e) => setFolderFilter(e.target.value)}
-                className="bg-transparent text-white font-medium outline-none cursor-pointer pr-1"
-              >
-                <option value="all" className="bg-[#071322] text-white">All Folders ({summary.totalWorkflows})</option>
-                {folders.map(f => (
-                  <option key={f.name} value={f.name} className="bg-[#071322] text-white">
-                    {f.name} ({f.count})
-                  </option>
-                ))}
-              </select>
+                onChange={(val) => setFolderFilter(val)}
+                buttonClassName="py-1.5"
+                options={[
+                  { value: 'all', label: `All Folders (${summary.totalWorkflows})` },
+                  ...folders.map(f => ({ value: f.name, label: `${f.name} (${f.count})` })),
+                ]}
+              />
             </div>
 
             {/* Sort Dropdown */}
-            <div className="flex items-center gap-2 bg-[#071322] border border-[#1e2f42] rounded-xl px-3 py-1.5 text-xs text-slate-300">
+            <div className="flex items-center gap-2 text-xs text-slate-300">
               <ArrowUpDown className="w-3.5 h-3.5 text-slate-400" />
               <span className="text-slate-400">Sort:</span>
-              <select
+              <SmoothSelect
                 value={sortBy}
-                onChange={(e) => setSortBy(e.target.value)}
-                className="bg-transparent text-white font-medium outline-none cursor-pointer pr-1"
-              >
-                <option value="updated" className="bg-[#071322] text-white">Last modified in canvas</option>
-                <option value="executed" className="bg-[#071322] text-white">Last executed (recent)</option>
-                <option value="errors" className="bg-[#071322] text-white">Most errors today</option>
-                <option value="latency" className="bg-[#071322] text-white">Highest latency</option>
-                <option value="executions" className="bg-[#071322] text-white">Most executions today</option>
-                <option value="name-asc" className="bg-[#071322] text-white">Name (A-Z)</option>
-                <option value="name-desc" className="bg-[#071322] text-white">Name (Z-A)</option>
-                <option value="created" className="bg-[#071322] text-white">Creation date</option>
-              </select>
+                onChange={(val) => setSortBy(val)}
+                buttonClassName="py-1.5"
+                options={[
+                  { value: 'updated', label: 'Last modified in canvas' },
+                  { value: 'executed', label: 'Last executed (recent)' },
+                  { value: 'errors', label: 'Most errors today' },
+                  { value: 'latency', label: 'Highest latency' },
+                  { value: 'executions', label: 'Most executions today' },
+                  { value: 'name-asc', label: 'Name (A-Z)' },
+                  { value: 'name-desc', label: 'Name (Z-A)' },
+                  { value: 'created', label: 'Creation date' },
+                ]}
+              />
             </div>
 
             {/* Page Size Dropdown */}
-            <div className="flex items-center gap-1.5 bg-[#071322] border border-[#1e2f42] rounded-xl px-3 py-1.5 text-xs text-slate-300">
+            <div className="flex items-center gap-1.5 text-xs text-slate-300">
               <span className="text-slate-400">Show:</span>
-              <select
+              <SmoothSelect
                 value={pageSize}
-                onChange={(e) => {
-                  setPageSize(e.target.value === 'all' ? 'all' : Number(e.target.value));
+                onChange={(val) => {
+                  setPageSize(val === 'all' ? 'all' : Number(val));
                   setCurrentPage(1);
                 }}
-                className="bg-transparent text-white font-medium outline-none cursor-pointer pr-1"
-              >
-                <option value={15} className="bg-[#071322] text-white">15 per page</option>
-                <option value={25} className="bg-[#071322] text-white">25 per page</option>
-                <option value={50} className="bg-[#071322] text-white">50 per page</option>
-                <option value={100} className="bg-[#071322] text-white">100 per page</option>
-                <option value="all" className="bg-[#071322] text-white">All workflows</option>
-              </select>
+                buttonClassName="py-1.5"
+                options={[
+                  { value: 15, label: '15 per page' },
+                  { value: 25, label: '25 per page' },
+                  { value: 50, label: '50 per page' },
+                  { value: 100, label: '100 per page' },
+                  { value: 'all', label: 'All workflows' },
+                ]}
+              />
             </div>
           </div>
 

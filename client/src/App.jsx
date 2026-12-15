@@ -1,9 +1,10 @@
 // Production Build: v2.1.3-rental-form-agent-name-20261025-172000
-import React, { useState, useEffect, lazy, Suspense } from 'react';
+import React, { useState, useEffect, useRef, lazy, Suspense } from 'react';
 import axios from 'axios';
 import { Search, Clock, Database, ShieldCheck, Sparkles, User, Loader2, Eye, AlertTriangle, RefreshCw } from 'lucide-react';
 import Sidebar from './components/Sidebar';
 import OverviewDashboard from './components/OverviewDashboard';
+import FloatingScrollControls from './components/FloatingScrollControls';
 import Login from './components/Login';
 import { authService, IMPERSONATION_EVENT, REVOCATION_NOTICE_KEY } from './utils/authService';
 import { featureAccessService, FEATURE_ACCESS_EVENT } from './utils/featureAccessService';
@@ -155,6 +156,7 @@ class TabErrorBoundary extends React.Component {
 }
 
 export default function App() {
+  const mainScrollRef = useRef(null);
   const [currentUser, setCurrentUser] = useState(() => authService.getCurrentUser());
   const [impersonationState, setImpersonationState] = useState(() => authService.isImpersonating());
   const initialRoute = getRouteInfo();
@@ -454,8 +456,9 @@ export default function App() {
         <div className="flex-1 flex flex-col min-w-0 h-full overflow-hidden relative z-10">
           {/* Main Architectural Container: Frosted Glass Pavilion */}
           <main 
-            className={`flex-1 rounded-2xl p-4 lg:p-6 relative flex flex-col min-h-0 backdrop-blur-2xl border border-white/15 shadow-2xl ${
-              activeTab === 'overview' ? 'overflow-y-auto custom-scrollbar' : 'overflow-hidden'
+            ref={mainScrollRef}
+            className={`flex-1 rounded-2xl p-4 lg:p-6 pr-16 lg:pr-16 relative flex flex-col min-h-0 backdrop-blur-2xl border border-white/15 shadow-2xl ${
+              activeTab === 'overview' ? 'overflow-y-auto [&::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none]' : 'overflow-hidden'
             }`}
             style={{
               background: 'rgba(12, 24, 41, 0.48)',
@@ -575,6 +578,7 @@ export default function App() {
           </TabErrorBoundary>
           </div>
         </main>
+        <FloatingScrollControls containerRef={mainScrollRef} />
       </div>
       </div>
 

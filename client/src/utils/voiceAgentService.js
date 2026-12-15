@@ -77,6 +77,17 @@ const ASSISTANT_NAME_ALIASES = {
   'e607b96c-b152-42d3-bf78-24dddb7a2d78': 'Maya',
 };
 
+const AGENT_ASSISTANT_IDS = {
+  '2816c620-9705-450e-9683-5652dc1194a6': [
+    '2816c620-9705-450e-9683-5652dc1194a6',
+    'e607b96c-b152-42d3-bf78-24dddb7a2d78',
+  ],
+};
+
+function getAgentAssistantIds(primaryId) {
+  return AGENT_ASSISTANT_IDS[primaryId] || [primaryId];
+}
+
 function resolveAssistantName(assistantId) {
   return AGENTS_CONFIG[assistantId]?.name || ASSISTANT_NAME_ALIASES[assistantId] || 'AI Agent';
 }
@@ -395,22 +406,44 @@ export async function fetchVoiceOverview(filterParams) {
       if (s.assistant_id) agentSummaryMap[s.assistant_id] = s;
     });
 
-    // Format all configured agents data with live exact counts
+    // Format all configured agents data with live exact counts (merging any alias assistant IDs)
     const agentsList = AGENT_IDS.map(id => {
       const conf = AGENTS_CONFIG[id];
-      const st = agentSummaryMap[id] || {
-        total_calls: 0,
-        answered_calls: 0,
-        dropped_calls: 0,
-        qualified_leads: 0,
-        total_cost: 0,
-        total_duration_seconds: 0,
-        avg_duration_seconds: 0,
-        is_active_24h: false,
-        last_call_at: null
-      };
+      const ids = getAgentAssistantIds(id);
+      const matching = ids.map(aid => agentSummaryMap[aid]).filter(Boolean);
+
+      const st = matching.length > 0
+        ? matching.reduce((acc, cur) => {
+            const curDur = (Number(cur.avg_duration_seconds) || 0) * (Number(cur.answered_calls) || 0);
+            const accDur = (Number(acc.avg_duration_seconds) || 0) * (Number(acc.answered_calls) || 0);
+            const totalAns = (Number(acc.answered_calls) || 0) + (Number(cur.answered_calls) || 0);
+            return {
+              total_calls: (Number(acc.total_calls) || 0) + (Number(cur.total_calls) || 0),
+              answered_calls: totalAns,
+              dropped_calls: (Number(acc.dropped_calls) || 0) + (Number(cur.dropped_calls) || 0),
+              qualified_leads: (Number(acc.qualified_leads) || 0) + (Number(cur.qualified_leads) || 0),
+              total_cost: (Number(acc.total_cost) || 0) + (Number(cur.total_cost) || 0),
+              total_duration_seconds: (Number(acc.total_duration_seconds) || 0) + (Number(cur.total_duration_seconds) || 0),
+              avg_duration_seconds: totalAns > 0 ? Math.round((accDur + curDur) / totalAns) : 0,
+              is_active_24h: Boolean(acc.is_active_24h || cur.is_active_24h),
+              last_call_at: acc.last_call_at || cur.last_call_at
+            };
+          }, {})
+        : {
+            total_calls: 0,
+            answered_calls: 0,
+            dropped_calls: 0,
+            qualified_leads: 0,
+            total_cost: 0,
+            total_duration_seconds: 0,
+            avg_duration_seconds: 0,
+            is_active_24h: false,
+            last_call_at: null
+          };
 
       const agentCalls = Number(st.total_calls) || 0;
+      const agentConnected = Number(st.answered_calls) || 0;
+      const agentDropped = Number(st.dropped_calls) || 0;
       const agentQualified = Number(st.qualified_leads) || 0;
       const cvr = agentCalls > 0 ? ((agentQualified / agentCalls) * 100).toFixed(1) + '%' : '0.0%';
       const agentCost = Number(st.total_cost) || 0;
@@ -420,7 +453,10 @@ export async function fetchVoiceOverview(filterParams) {
         ...conf,
         calls: agentCalls.toLocaleString(),
         rawCalls: agentCalls,
-        drops: (Number(st.dropped_calls) || 0).toLocaleString(),
+        connected: agentConnected.toLocaleString(),
+        rawConnected: agentConnected,
+        drops: agentDropped.toLocaleString(),
+        rawDrops: agentDropped,
         qualified: agentQualified,
         cvr,
         cost: costPerLead,
@@ -465,8 +501,25 @@ export async function fetchVoiceOverview(filterParams) {
   }
 }
 
-// Fetch detailed 360 data for a specific agent with full-scope hero KPIs
-export async function fetchVoiceAgent360(assistantId, filterParams, page = 1, pageSize = 30, search = '', statusFilter = 'ALL') {
+async function fetchWithRetry(url, options = {}, retries = 1) {
+  let lastErr;
+  for (let attempt = 0; attempt <= retries; attempt++) {
+    try {
+      const res = await fetch(url, options);
+      if (res.ok || res.status < 500) return res;
+      lastErr = new Error(`HTTP ${res.status}`);
+    } catch (err) {
+      lastErr = err;
+    }
+    if (attempt < retries) {
+      await new Promise((r) => setTimeout(r, 300 * (attempt + 1)));
+    }
+  }
+  throw lastErr || new Error('Request failed');
+}
+
+// Fetch detailed 360 data for a specific agent with full-scope hero KPIs and resilient fallbacks
+export async function fetchVoiceAgent360(assistantId, filterParams, page = 1, pageSize = 25, search = '', statusFilter = 'ALL') {
   const conf = AGENTS_CONFIG[assistantId] || AGENTS_CONFIG['682cf6ae-23fd-44f3-a4a3-756998cd62c1'];
   const { start, end, label } = getDateRange(filterParams);
 
@@ -476,36 +529,23 @@ export async function fetchVoiceAgent360(assistantId, filterParams, page = 1, pa
     'Content-Type': 'application/json'
   };
 
-  // 1. Fetch exact aggregate metrics for this assistant across the full filtered scope & all-time
-  const [scopeMetricsRes, allTimeMetricsRes] = await Promise.all([
-    fetch(`${SUPABASE_PROJECT_URL}/rest/v1/rpc/get_voice_metrics_v2`, {
-      method: 'POST',
-      headers: rpcHeaders,
-      body: JSON.stringify({
-        p_start_time: start || null,
-        p_end_time: end || null,
-        p_assistant_id: assistantId
-      })
-    }),
-    fetch(`${SUPABASE_PROJECT_URL}/rest/v1/rpc/get_voice_metrics_v2`, {
-      method: 'POST',
-      headers: rpcHeaders,
-      body: JSON.stringify({
-        p_start_time: null,
-        p_end_time: null,
-        p_assistant_id: assistantId
-      })
-    })
-  ]);
+  const headers = {
+    'apikey': SUPABASE_KEY,
+    'Authorization': `Bearer ${SUPABASE_KEY}`,
+    'Range-Unit': 'items',
+    'Prefer': 'count=exact'
+  };
 
-  const scopeMetrics = scopeMetricsRes.ok ? await scopeMetricsRes.json() : {};
-  const allTimeMetrics = allTimeMetricsRes.ok ? await allTimeMetricsRes.json() : {};
+  const assistantIds = getAgentAssistantIds(assistantId);
+  const assistantFilter = assistantIds.length > 1
+    ? `assistantId=in.(${assistantIds.map(encodeURIComponent).join(',')})`
+    : `assistantId=eq.${encodeURIComponent(assistantId)}`;
 
-  // 2. Fetch paginated call logs for this assistant
-  let queryUrl = `${SUPABASE_BASE_URL}/vapi_call_logs?assistantId=eq.${assistantId}&select=*`;
+  // Build paginated call logs query
+  let queryUrl = `${SUPABASE_BASE_URL}/vapi_call_logs?${assistantFilter}&select=id,created_at,customer_name,customer_phone,duration_seconds,status,voice_call_status,cost_usd,recording_url,transcript,summary,note`;
   if (start) queryUrl += `&created_at=gte.${encodeURIComponent(start)}`;
   if (end) queryUrl += `&created_at=lt.${encodeURIComponent(end)}`;
-  
+
   if (search && search.trim()) {
     const q = search.trim();
     queryUrl += `&or=(customer_phone.ilike.*${encodeURIComponent(q)}*,customer_name.ilike.*${encodeURIComponent(q)}*)`;
@@ -524,25 +564,71 @@ export async function fetchVoiceAgent360(assistantId, filterParams, page = 1, pa
   const offset = (page - 1) * pageSize;
   queryUrl += `&order=created_at.desc.nullslast&limit=${pageSize}&offset=${offset}`;
 
-  const headers = {
-    'apikey': SUPABASE_KEY,
-    'Authorization': `Bearer ${SUPABASE_KEY}`,
-    'Range-Unit': 'items',
-    'Prefer': 'count=exact'
-  };
+  const [scopeResult, allTimeResult, callsResult] = await Promise.allSettled([
+    fetchWithRetry(`${SUPABASE_PROJECT_URL}/rest/v1/rpc/get_voice_metrics_v2`, {
+      method: 'POST',
+      headers: rpcHeaders,
+      body: JSON.stringify({
+        p_start_time: start || null,
+        p_end_time: end || null,
+        p_assistant_id: assistantId
+      })
+    }),
+    fetchWithRetry(`${SUPABASE_PROJECT_URL}/rest/v1/rpc/get_voice_metrics_v2`, {
+      method: 'POST',
+      headers: rpcHeaders,
+      body: JSON.stringify({
+        p_start_time: null,
+        p_end_time: null,
+        p_assistant_id: assistantId
+      })
+    }),
+    fetchWithRetry(queryUrl, { headers })
+  ]);
 
-  const response = await fetch(queryUrl, { headers });
-  if (!response.ok) throw new Error(`Agent 360 query failed: ${response.statusText}`);
+  const scopeOk = scopeResult.status === 'fulfilled' && scopeResult.value.ok;
+  const allTimeOk = allTimeResult.status === 'fulfilled' && allTimeResult.value.ok;
+  const callsOk = callsResult.status === 'fulfilled' && callsResult.value.ok;
 
-  const calls = await response.json();
-  const contentRange = response.headers.get('Content-Range') || '';
-  const match = contentRange.match(/\/(\d+)/);
-  const totalFilteredCalls = match ? parseInt(match[1], 10) : Number(scopeMetrics.total_calls || calls.length);
+  if (!scopeOk && !allTimeOk && !callsOk) {
+    throw new Error('Unable to reach Supabase voice telemetry.');
+  }
+
+  let scopeMetrics = scopeOk ? await scopeResult.value.json().catch(() => ({})) : {};
+  const allTimeMetrics = allTimeOk ? await allTimeResult.value.json().catch(() => ({})) : {};
+
+  let calls = [];
+  let totalFilteredCalls = 0;
+  if (callsOk) {
+    calls = await callsResult.value.json().catch(() => []);
+    const contentRange = callsResult.value.headers.get('Content-Range') || '';
+    const match = contentRange.match(/\/(\d+)/);
+    totalFilteredCalls = match ? parseInt(match[1], 10) : calls.length;
+  }
+
+  // Fallback: if scope RPC failed, compute safe metrics from direct table count/sample
+  if (!scopeOk && callsOk) {
+    const answered = calls.filter(isCallAnswered).length;
+    const qualified = calls.filter(isQualifiedLead).length;
+    const totalCost = calls.reduce((acc, c) => acc + (Number(c.cost_usd) || 0), 0);
+    const totalDur = calls.reduce((acc, c) => acc + (Number(c.duration_seconds) || 0), 0);
+    const denom = totalFilteredCalls || calls.length || 1;
+    scopeMetrics = {
+      total_calls: totalFilteredCalls,
+      answered_calls: answered,
+      qualified_leads: qualified,
+      total_cost: Number(totalCost.toFixed(2)),
+      avg_duration_seconds: calls.length ? Math.round(totalDur / calls.length) : 0,
+      answer_rate: Number(((answered / denom) * 100).toFixed(1)),
+      qualification_rate: Number(((qualified / denom) * 100).toFixed(1)),
+    };
+  }
 
   return {
     agent: {
       ...conf,
-      allTimeTotal: Number(allTimeMetrics.total_calls) || 0
+      allTimeTotal: Number(allTimeMetrics.total_calls) || Number(scopeMetrics.total_calls) || 0,
+      allTimeCost: Number(allTimeMetrics.total_cost) || 0
     },
     label,
     calls,
@@ -550,7 +636,8 @@ export async function fetchVoiceAgent360(assistantId, filterParams, page = 1, pa
     metrics: scopeMetrics,
     page,
     pageSize,
-    totalPages: Math.ceil(totalFilteredCalls / pageSize) || 1
+    totalPages: Math.max(1, Math.ceil(totalFilteredCalls / pageSize)),
+    degraded: !scopeOk || !callsOk
   };
 }
 
@@ -1125,4 +1212,442 @@ export function subscribeToVoiceTelemetry(onEvents) {
     console.warn('[Realtime Telemetry] Failed to initiate subscription:', err);
     return () => {};
   }
+}
+
+function classifyCallOutcome(voiceStatus, summary, v2Outcome) {
+  const vs = String(voiceStatus || '').toLowerCase();
+  const sum = String(summary || '').toLowerCase();
+  const o2 = String(v2Outcome || '').toLowerCase();
+
+  if (
+    o2 === 'qualified' ||
+    vs.includes('awaiting availability') ||
+    vs.includes('create buyers lead') ||
+    vs.includes('broker handled') ||
+    ((sum.includes('interested') || sum.includes('willing to sell') || sum.includes('willing to rent')) &&
+      !sum.includes('not interested') &&
+      !sum.includes('declined') &&
+      !sum.includes('no longer interested'))
+  ) {
+    return { category: 'qualified', label: 'Qualified' };
+  }
+
+  if (
+    o2 === 'callback_requested' ||
+    vs.includes('callback') ||
+    sum.includes('call back') ||
+    sum.includes('callback') ||
+    sum.includes('call later') ||
+    sum.includes('busy right now')
+  ) {
+    return { category: 'call_later', label: 'Call Later' };
+  }
+
+  if (
+    o2 === 'not_interested' ||
+    o2 === 'opt_out' ||
+    vs.includes('no action') ||
+    sum.includes('not interested') ||
+    sum.includes('declined') ||
+    sum.includes('no longer interested')
+  ) {
+    return { category: 'not_interested', label: 'Not Interested' };
+  }
+
+  if (
+    o2 === 'no_answer' ||
+    o2 === 'busy' ||
+    o2 === 'voicemail' ||
+    vs.includes('no answer') ||
+    vs === 'did_not_answer'
+  ) {
+    return { category: 'no_answer', label: 'No Answer' };
+  }
+
+  return { category: 'other', label: voiceStatus || v2Outcome || 'Completed' };
+}
+
+/**
+ * Fetch playable call recordings from vapi_call_logs (V1) and call_attempts (V2)
+ * filtered by active date range and outcome category.
+ */
+export async function fetchCallRecordings(filterParams, outcomeFilter = 'all', limit = 60) {
+  const { start, end } = getDateRange(filterParams || {});
+  const fetchLimit = outcomeFilter === 'all' ? limit : Math.max(limit * 3, 180);
+
+  let v1Query =
+    `${SUPABASE_BASE_URL}/vapi_call_logs?select=id,assistantId,customer_phone,customer_name,duration_seconds,status,voice_call_status,recording_url,summary,created_at` +
+    `&recording_url=ilike.*supabase.co/storage*&order=created_at.desc.nullslast&limit=${fetchLimit}`;
+
+  if (start) v1Query += `&created_at=gte.${encodeURIComponent(start)}`;
+  if (end) v1Query += `&created_at=lt.${encodeURIComponent(end)}`;
+
+  if (outcomeFilter === 'qualified') {
+    v1Query += `&or=(voice_call_status.ilike.*Awaiting%20availability*,voice_call_status.ilike.*Create%20buyers%20lead*,voice_call_status.ilike.*Broker%20Handled*,summary.ilike.*interested*)`;
+  } else if (outcomeFilter === 'call_later') {
+    v1Query += `&or=(voice_call_status.ilike.*callback*,summary.ilike.*callback*,summary.ilike.*call%20back*,summary.ilike.*call%20later*)`;
+  } else if (outcomeFilter === 'not_interested') {
+    v1Query += `&or=(voice_call_status.ilike.*no%20action*,summary.ilike.*not%20interested*,summary.ilike.*declined*)`;
+  } else if (outcomeFilter === 'no_answer') {
+    v1Query += `&or=(voice_call_status.ilike.*No%20answer*,voice_call_status.eq.did_not_answer)`;
+  }
+
+  let v2Query =
+    `${SUPABASE_BASE_URL}/call_attempts?select=id,provider_call_id,agent_id,duration_seconds,outcome,qualification_notes,recording_url,initiated_at` +
+    `&recording_url=not.is.null&recording_url=neq.&order=initiated_at.desc.nullslast&limit=${limit}`;
+
+  if (start) v2Query += `&initiated_at=gte.${encodeURIComponent(start)}`;
+  if (end) v2Query += `&initiated_at=lt.${encodeURIComponent(end)}`;
+
+  if (outcomeFilter === 'qualified') {
+    v2Query += `&outcome=eq.qualified`;
+  } else if (outcomeFilter === 'call_later') {
+    v2Query += `&outcome=eq.callback_requested`;
+  } else if (outcomeFilter === 'not_interested') {
+    v2Query += `&outcome=in.(not_interested,opt_out)`;
+  } else if (outcomeFilter === 'no_answer') {
+    v2Query += `&outcome=in.(no_answer,busy,voicemail)`;
+  }
+
+  const headers = {
+    apikey: SUPABASE_KEY,
+    Authorization: `Bearer ${SUPABASE_KEY}`,
+  };
+
+  const [v1Res, v2Res] = await Promise.all([
+    fetch(v1Query, { headers }).then((r) => (r.ok ? r.json() : [])).catch(() => []),
+    fetch(v2Query, { headers }).then((r) => (r.ok ? r.json() : [])).catch(() => []),
+  ]);
+
+  const byUrl = new Map();
+
+  for (const row of Array.isArray(v1Res) ? v1Res : []) {
+    if (!row?.recording_url) continue;
+    const classified = classifyCallOutcome(row.voice_call_status, row.summary, null);
+    if (outcomeFilter !== 'all' && classified.category !== outcomeFilter) continue;
+    const agentCfg = AGENTS_CONFIG[row.assistantId];
+    byUrl.set(row.recording_url, {
+      id: row.id,
+      customerName: row.customer_name || null,
+      customerPhone: row.customer_phone || 'Unknown',
+      agentName: agentCfg?.name || 'Voice Agent',
+      durationSeconds: Number(row.duration_seconds || 0),
+      createdAt: row.created_at,
+      recordingUrl: row.recording_url,
+      outcomeCategory: classified.category,
+      outcomeLabel: classified.label,
+    });
+  }
+
+  for (const row of Array.isArray(v2Res) ? v2Res : []) {
+    if (!row?.recording_url || byUrl.has(row.recording_url)) continue;
+    const classified = classifyCallOutcome(null, row.qualification_notes, row.outcome);
+    if (outcomeFilter !== 'all' && classified.category !== outcomeFilter) continue;
+    const agentCfg = AGENTS_CONFIG[row.agent_id];
+    byUrl.set(row.recording_url, {
+      id: row.provider_call_id || row.id,
+      customerName: null,
+      customerPhone: 'V2 Lead Call',
+      agentName: agentCfg?.name || row.agent_id || 'Voice Agent',
+      durationSeconds: Number(row.duration_seconds || 0),
+      createdAt: row.initiated_at,
+      recordingUrl: row.recording_url,
+      outcomeCategory: classified.category,
+      outcomeLabel: classified.label,
+    });
+  }
+
+  return Array.from(byUrl.values())
+    .sort((a, b) => new Date(b.createdAt || 0).getTime() - new Date(a.createdAt || 0).getTime())
+    .slice(0, limit);
+}
+
+function classifyDirectoryAttempt(row) {
+  const st = (row.status || '').toLowerCase();
+  const base = classifyCallOutcome(row.voice_call_status, '', row.summary || row.note || '');
+  if (base.category !== 'other') return base;
+  if (st === 'voicemail') return { category: 'voicemail', label: 'Voicemail' };
+  if (st === 'customer-busy') return { category: 'busy', label: 'Busy' };
+  if (st === 'customer-did-not-answer' || st === 'silence-timed-out') {
+    return { category: 'no_answer', label: 'No Answer' };
+  }
+  if (Number(row.duration_seconds) > 0) return { category: 'answered', label: 'Answered' };
+  return { category: 'no_answer', label: 'No Answer' };
+}
+
+function resolveDirectoryDateBounds(datePreset, startDate, endDate) {
+  const dubaiNow = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Dubai' }).format(new Date());
+  const addDays = (ymd, delta) => {
+    const [y, m, d] = ymd.split('-').map(Number);
+    const dt = new Date(Date.UTC(y, m - 1, d + delta));
+    return dt.toISOString().split('T')[0];
+  };
+
+  if (datePreset === 'today') {
+    return {
+      start: `${dubaiNow}T00:00:00+04:00`,
+      end: `${addDays(dubaiNow, 1)}T00:00:00+04:00`,
+    };
+  }
+  if (datePreset === '7d') {
+    return {
+      start: `${addDays(dubaiNow, -6)}T00:00:00+04:00`,
+      end: `${addDays(dubaiNow, 1)}T00:00:00+04:00`,
+    };
+  }
+  if (datePreset === '30d') {
+    return {
+      start: `${addDays(dubaiNow, -29)}T00:00:00+04:00`,
+      end: `${addDays(dubaiNow, 1)}T00:00:00+04:00`,
+    };
+  }
+  if (datePreset === 'custom') {
+    return {
+      start: startDate ? `${startDate}T00:00:00+04:00` : null,
+      end: endDate ? `${addDays(endDate, 1)}T00:00:00+04:00` : null,
+    };
+  }
+  return { start: null, end: null };
+}
+
+/**
+ * Fetch and group calls into lead-level rows (Attempt 1, 2, 3... combined in one row)
+ * with server-side filtering by search, agent, outcome, duration, date, and recording availability.
+ */
+export async function fetchCallDirectory({
+  search = '',
+  agentId = 'ALL',
+  outcome = 'all',
+  durationPreset = 'all',
+  minDuration = '',
+  maxDuration = '',
+  datePreset = 'all',
+  startDate = '',
+  endDate = '',
+  hasRecording = false,
+  multiAttemptOnly = false,
+  sortBy = 'newest',
+  page = 1,
+  pageSize = 20,
+} = {}) {
+  const selectCols = 'id,created_at,customer_name,customer_phone,duration_seconds,status,voice_call_status,cost_usd,recording_url,summary,note,assistantId';
+  let queryUrl = `${SUPABASE_BASE_URL}/vapi_call_logs?select=${selectCols}`;
+
+  // 1. Agent filter (supports Maya's historical alias)
+  if (agentId && agentId !== 'ALL') {
+    const ids = getAgentAssistantIds(agentId);
+    if (ids.length > 1) {
+      queryUrl += `&assistantId=in.(${ids.map(encodeURIComponent).join(',')})`;
+    } else {
+      queryUrl += `&assistantId=eq.${encodeURIComponent(agentId)}`;
+    }
+  }
+
+  // 2. Date filter
+  const { start, end } = resolveDirectoryDateBounds(datePreset, startDate, endDate);
+  if (start) queryUrl += `&created_at=gte.${encodeURIComponent(start)}`;
+  if (end) queryUrl += `&created_at=lt.${encodeURIComponent(end)}`;
+
+  // 3. Duration filter
+  let dMin = null;
+  let dMax = null;
+  if (durationPreset === '0') {
+    dMin = 0;
+    dMax = 0;
+  } else if (durationPreset === '1-10') {
+    dMin = 1;
+    dMax = 10;
+  } else if (durationPreset === '10-20') {
+    dMin = 10;
+    dMax = 20;
+  } else if (durationPreset === '20-60') {
+    dMin = 20;
+    dMax = 60;
+  } else if (durationPreset === '60+') {
+    dMin = 60;
+  } else if (durationPreset === 'custom') {
+    if (minDuration !== '' && !Number.isNaN(Number(minDuration))) dMin = Math.max(0, Number(minDuration));
+    if (maxDuration !== '' && !Number.isNaN(Number(maxDuration))) dMax = Math.max(0, Number(maxDuration));
+  }
+  if (dMin !== null) queryUrl += `&duration_seconds=gte.${dMin}`;
+  if (dMax !== null) queryUrl += `&duration_seconds=lte.${dMax}`;
+
+  // 4. Playable recording filter
+  if (hasRecording) {
+    queryUrl += `&recording_url=ilike.*supabase.co/storage*`;
+  }
+
+  // 5. Outcome filter (server-side narrowing)
+  if (outcome === 'qualified') {
+    queryUrl += `&or=(voice_call_status.ilike.*Awaiting%20availability*,voice_call_status.ilike.*Create%20buyers%20lead*,voice_call_status.ilike.*Broker%20Handled*)`;
+  } else if (outcome === 'call_later') {
+    queryUrl += `&or=(voice_call_status.ilike.*callback*,summary.ilike.*callback*,summary.ilike.*call%20back*,summary.ilike.*call%20later*)`;
+  } else if (outcome === 'not_interested') {
+    queryUrl += `&or=(voice_call_status.ilike.*no%20action*,summary.ilike.*not%20interested*,summary.ilike.*declined*)`;
+  } else if (outcome === 'answered') {
+    queryUrl += `&duration_seconds=gt.0`;
+  } else if (outcome === 'voicemail') {
+    queryUrl += `&status=eq.voicemail`;
+  } else if (outcome === 'busy') {
+    queryUrl += `&status=eq.customer-busy`;
+  } else if (outcome === 'no_answer') {
+    queryUrl += `&or=(status.eq.customer-did-not-answer,voice_call_status.ilike.*no%20answer*,voice_call_status.eq.did_not_answer)`;
+  }
+
+  // 6. Search filter (lead name, phone, or exact UUID call ID)
+  if (search && search.trim()) {
+    const q = search.trim();
+    const isUuid = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(q);
+    if (isUuid) {
+      queryUrl += `&or=(id.eq.${encodeURIComponent(q)},customer_phone.ilike.*${encodeURIComponent(q)}*,customer_name.ilike.*${encodeURIComponent(q)}*)`;
+    } else {
+      queryUrl += `&or=(customer_phone.ilike.*${encodeURIComponent(q)}*,customer_name.ilike.*${encodeURIComponent(q)}*)`;
+    }
+  }
+
+  // 7. Ordering & batch window
+  let orderClause = 'created_at.desc.nullslast';
+  if (sortBy === 'oldest') orderClause = 'created_at.asc.nullslast';
+  else if (sortBy === 'longest') orderClause = 'duration_seconds.desc.nullslast';
+  else if (sortBy === 'shortest') orderClause = 'duration_seconds.asc.nullslast';
+
+  const batchSize = 1000;
+  const batchOffset = Math.max(0, (page - 1) * pageSize);
+  queryUrl += `&order=${orderClause}&limit=${batchSize}&offset=${batchOffset}`;
+
+  const headers = {
+    apikey: SUPABASE_KEY,
+    Authorization: `Bearer ${SUPABASE_KEY}`,
+    'Range-Unit': 'items',
+    Prefer: 'count=exact',
+  };
+
+  const res = await fetchWithRetry(queryUrl, { headers });
+  if (!res.ok) throw new Error(`Call directory query failed: ${res.status}`);
+
+  const rawRows = await res.json();
+  const contentRange = res.headers.get('Content-Range') || '';
+  const countMatch = contentRange.match(/\/(\d+)/);
+  const totalRawCalls = countMatch ? parseInt(countMatch[1], 10) : rawRows.length;
+
+  // Group attempts by normalized phone (fallback to row.id when phone is missing)
+  const groups = new Map();
+  for (const row of Array.isArray(rawRows) ? rawRows : []) {
+    const rawPhone = (row.customer_phone || '').trim();
+    const normPhone = rawPhone ? rawPhone.replace(/\s+/g, '') : `id:${row.id}`;
+    const classified = classifyDirectoryAttempt(row);
+    const isPlayable = Boolean(row.recording_url && row.recording_url.includes('supabase.co/storage'));
+
+    const attempt = {
+      id: row.id,
+      createdAt: row.created_at,
+      durationSeconds: Number(row.duration_seconds) || 0,
+      costUsd: Number(row.cost_usd) || 0,
+      outcome: classified,
+      agentName: resolveAssistantName(row.assistantId),
+      assistantId: row.assistantId,
+      recordingUrl: row.recording_url || '',
+      isPlayable,
+      summary: row.summary || row.note || '',
+    };
+
+    if (!groups.has(normPhone)) {
+      groups.set(normPhone, {
+        key: normPhone,
+        leadName: (row.customer_name || '').trim() || rawPhone || 'Unknown Lead',
+        phone: rawPhone || '—',
+        attempts: [attempt],
+      });
+    } else {
+      const g = groups.get(normPhone);
+      if (g.leadName === rawPhone || g.leadName === 'Unknown Lead') {
+        if (row.customer_name && row.customer_name.trim()) {
+          g.leadName = row.customer_name.trim();
+        }
+      }
+      g.attempts.push(attempt);
+    }
+  }
+
+  let groupedRows = Array.from(groups.values()).map((g) => {
+    // Sort attempts chronologically so Attempt #1 is oldest and latest is last
+    const chrono = [...g.attempts].sort(
+      (a, b) => new Date(a.createdAt || 0).getTime() - new Date(b.createdAt || 0).getTime()
+    );
+    const numbered = chrono.map((a, idx) => ({ ...a, attemptNumber: idx + 1 }));
+    const latest = numbered[numbered.length - 1];
+    const bestPlayable = [...numbered].reverse().find((a) => a.isPlayable) || null;
+    const totalDurationSeconds = numbered.reduce((s, a) => s + a.durationSeconds, 0);
+
+    return {
+      key: g.key,
+      leadName: g.leadName,
+      phone: g.phone,
+      latestCallId: latest.id,
+      latestDate: latest.createdAt,
+      agentName: latest.agentName,
+      durationSeconds: latest.durationSeconds,
+      totalDurationSeconds,
+      latestOutcome: latest.outcome,
+      playableRecordingUrl: bestPlayable ? bestPlayable.recordingUrl : '',
+      playableAttemptId: bestPlayable ? bestPlayable.id : null,
+      attemptCount: numbered.length,
+      attempts: numbered,
+    };
+  });
+
+  if (multiAttemptOnly) {
+    groupedRows = groupedRows.filter((r) => r.attemptCount >= 2);
+  }
+
+  if (sortBy === 'most_attempts') {
+    groupedRows.sort((a, b) => b.attemptCount - a.attemptCount);
+  }
+
+  const totalPages = Math.max(1, Math.ceil(totalRawCalls / pageSize));
+  const finalRows = groupedRows.slice(0, pageSize);
+
+  // Backfill permanent Supabase Storage recordings for any displayed lead missing one in the current window
+  const phonesMissingAudio = finalRows
+    .filter((r) => !r.playableRecordingUrl && r.phone && r.phone !== '—')
+    .map((r) => r.phone);
+
+  if (phonesMissingAudio.length > 0) {
+    try {
+      const inList = phonesMissingAudio.map((p) => `"${p.replace(/"/g, '')}"`).join(',');
+      const recUrl = `${SUPABASE_BASE_URL}/vapi_call_logs?select=id,customer_phone,recording_url,created_at&customer_phone=in.(${encodeURIComponent(inList)})&recording_url=ilike.*supabase.co/storage*&order=created_at.desc.nullslast&limit=200`;
+      const recRes = await fetchWithRetry(recUrl, {
+        headers: { apikey: SUPABASE_KEY, Authorization: `Bearer ${SUPABASE_KEY}` },
+      });
+      if (recRes.ok) {
+        const recRows = await recRes.json();
+        const recByPhone = new Map();
+        for (const rr of Array.isArray(recRows) ? recRows : []) {
+          const norm = (rr.customer_phone || '').trim().replace(/\s+/g, '');
+          if (norm && rr.recording_url && !recByPhone.has(norm)) {
+            recByPhone.set(norm, rr);
+          }
+        }
+        for (const row of finalRows) {
+          if (!row.playableRecordingUrl) {
+            const match = recByPhone.get(row.key);
+            if (match) {
+              row.playableRecordingUrl = match.recording_url;
+              row.playableAttemptId = match.id;
+            }
+          }
+        }
+      }
+    } catch (e) {
+      // Non-fatal: keep rows without backfill
+    }
+  }
+
+  return {
+    rows: finalRows,
+    totalRawCalls,
+    page,
+    pageSize,
+    totalPages,
+  };
 }

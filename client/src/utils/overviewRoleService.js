@@ -138,7 +138,7 @@ export async function fetchListingsSnapshot(currentUser, matchedBitrixAgentId = 
     };
 
     const prioritizedRecent = [...assignedRows, ...list.filter((l) => !isListingAssignedToUser(l, currentUser, matchedBitrixAgentId))]
-      .slice(0, 4)
+      .slice(0, 10)
       .map(mapListingCard);
 
     return {
@@ -298,6 +298,12 @@ export async function fetchTicketsSummary(currentUser) {
         resolved: assignedResolved,
         unresolved: assignedList.length - assignedResolved,
       },
+      assignedTickets: [...assignedList].sort((a, b) => {
+        const sa = statusOrder[a.status] || 9;
+        const sb = statusOrder[b.status] || 9;
+        if (sa !== sb) return sa - sb;
+        return new Date(b.created_at || 0).getTime() - new Date(a.created_at || 0).getTime();
+      }),
       recentTickets: sorted.slice(0, 4),
     };
   } catch (err) {
@@ -424,6 +430,259 @@ function summarizeBitrixListingItems(items) {
     totalItems: items.length,
     source: 'bitrix_spa_1096',
   };
+}
+
+import { fetchCleanedFilesHistoryFromCloud } from './leadCleanerClient';
+
+const INBOUND_SOURCE_GROUPS = [
+  { key: 'bayut', name: 'Bayut', color: '#10b981', ids: ['UC_XU1CGV', 'UC_KB3OIM', 'UC_I3E05O', 'SRC_BAYUT'] },
+  { key: 'property_finder', name: 'Property Finder', color: '#b7a990', ids: ['UC_DD38ZP', 'UC_N5AW2B', 'UC_2NT7D6', 'SRC_PROPERTY_FINDER'] },
+  { key: 'google_web', name: 'Google & Web', color: '#60a5fa', ids: ['UC_FLZAKU', 'WEB', 'WEBFORM', '9'] },
+  { key: 'whatsapp_direct', name: 'WhatsApp & Direct', color: '#2dd4bf', ids: ['CALLCENTER24WHATSAPP', '8|CHATONDESK', 'CALL', 'EMAIL', 'CALLBACK'] },
+  { key: 'dubizzle', name: 'Dubizzle', color: '#e2e0cc', ids: ['UC_5NTXHK', 'UC_5PD5PE', 'UC_L0IVI3', 'SRC_DUBIZZLE'] },
+  { key: 'meta_social', name: 'Meta & Social', color: '#94a3b8', ids: ['UC_2PVF81', '4|FBINSTAGRAMDIRECT', 'SRC_FACEBOOK_MESSENGER'] },
+];
+
+const OUTBOUND_CALL_STAGE_GROUPS = [
+  { key: 'no_answer', name: 'No Answer', color: '#94a3b8', stages: ['DT1100_44:CLIENT'] },
+  { key: 'import_data', name: 'Import Data', color: '#60a5fa', stages: ['DT1100_44:NEW'] },
+  { key: 'contacted', name: 'Contacted', color: '#2dd4bf', stages: ['DT1100_44:UC_5B620Q'] },
+  { key: 'ready_call', name: 'Ready for Call', color: '#b7a990', stages: ['DT1100_44:ASQ_READY_CALL'] },
+  {
+    key: 'interested',
+    name: 'Interested & Qualified',
+    color: '#10b981',
+    stages: ['DT1100_44:UC_4IMVM8', 'DT1100_44:SUCCESS', 'DT1100_44:UC_HGMTGR'],
+  },
+  {
+    key: 'not_interested',
+    name: 'Not Interested / Failed',
+    color: '#e2e0cc',
+    stages: ['DT1100_44:UC_QE3TNO', 'DT1100_44:UC_R5D0DH', 'DT1100_44:FAIL'],
+  },
+];
+
+const OUTBOUND_LEAD_GROUPS = [
+  { key: 'interested_sell_rent', name: 'Interested to Sell/Rent', color: '#10b981', type: 'spa1100', stage: 'DT1100_44:UC_4IMVM8' },
+  { key: 'owner_data_crm', name: 'Owner Data (CRM)', color: '#60a5fa', type: 'crm_lead', sourceId: 'UC_8GVZBY' },
+  { key: 'has_property', name: 'Has Property', color: '#2dd4bf', type: 'spa1100', stage: 'DT1100_44:UC_HGMTGR' },
+  { key: 'telesales_crm', name: 'TeleSales (CRM)', color: '#b7a990', type: 'crm_lead', sourceId: 'UC_3ZZYAR' },
+  { key: 'success', name: 'Success', color: '#e2e0cc', type: 'spa1100', stage: 'DT1100_44:SUCCESS' },
+];
+
+const _inboundCacheByPeriod = new Map();
+const _outboundCacheByPeriod = new Map();
+const _outboundCallsCacheByPeriod = new Map();
+
+function getInboundPeriodStart(period) {
+  if (!period || period === 'overall') return null;
+  const dubaiToday = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Dubai' }).format(new Date());
+  const [y, m, d] = dubaiToday.split('-').map(Number);
+
+  if (period === 'today') {
+    return `${dubaiToday}T00:00:00+04:00`;
+  }
+  if (period === 'this_week') {
+    const dt = new Date(Date.UTC(y, m - 1, d - 6));
+    return `${dt.toISOString().split('T')[0]}T00:00:00+04:00`;
+  }
+  if (period === 'this_month') {
+    const ym = `${String(y).padStart(4, '0')}-${String(m).padStart(2, '0')}-01`;
+    return `${ym}T00:00:00+04:00`;
+  }
+  return null;
+}
+
+/**
+ * Fetch live inbound leads breakdown by channel from Bitrix24 CRM (crm.lead.list),
+ * supporting period filtering: 'today' | 'this_week' | 'this_month' | 'overall'.
+ */
+export async function fetchBitrixInboundLeadsSummary(period = 'overall', forceRefresh = false) {
+  const safePeriod = ['today', 'this_week', 'this_month', 'overall'].includes(period) ? period : 'overall';
+  const now = Date.now();
+  const cached = _inboundCacheByPeriod.get(safePeriod);
+  if (!forceRefresh && cached && now - cached.at < PORTFOLIO_CACHE_TTL) {
+    return cached.data;
+  }
+
+  try {
+    const startIso = getInboundPeriodStart(safePeriod);
+    const dateFilter = startIso ? `&filter[${encodeURIComponent('>=DATE_CREATE')}]=${encodeURIComponent(startIso)}` : '';
+
+    const [allRes, ...groupResults] = await Promise.all([
+      fetch(`${BITRIX_DIRECT_BASE}crm.lead.list.json?select[]=ID${dateFilter}`).then((r) => (r.ok ? r.json() : {})),
+      ...INBOUND_SOURCE_GROUPS.map(async (g) => {
+        const qs = g.ids.map((id) => `filter[SOURCE_ID][]=${encodeURIComponent(id)}`).join('&');
+        const res = await fetch(`${BITRIX_DIRECT_BASE}crm.lead.list.json?select[]=ID&${qs}${dateFilter}`);
+        const json = res.ok ? await res.json() : {};
+        return {
+          key: g.key,
+          name: g.name,
+          color: g.color,
+          count: Number(json?.total || 0),
+        };
+      }),
+    ]);
+
+    const sorted = groupResults.sort((a, b) => b.count - a.count);
+    const totalInbound = sorted.reduce((sum, item) => sum + item.count, 0);
+    const totalCrmLeads = Number(allRes?.total || totalInbound);
+
+    const payload = {
+      period: safePeriod,
+      totalInbound,
+      totalCrmLeads,
+      channels: sorted,
+    };
+    _inboundCacheByPeriod.set(safePeriod, { data: payload, at: now });
+    return payload;
+  } catch (err) {
+    console.warn('Failed to fetch Bitrix inbound leads summary:', err);
+    return {
+      period: safePeriod,
+      totalInbound: 0,
+      totalCrmLeads: 0,
+      channels: INBOUND_SOURCE_GROUPS.map((g) => ({ key: g.key, name: g.name, color: g.color, count: 0 })),
+    };
+  }
+}
+
+/**
+ * Fetch live outbound leads breakdown from Bitrix24 (qualified SPA 1100 owner stages +
+ * converted Owner Data / TeleSales CRM leads), supporting period filtering.
+ */
+export async function fetchBitrixOutboundLeadsSummary(period = 'overall', forceRefresh = false) {
+  const safePeriod = ['today', 'this_week', 'this_month', 'overall'].includes(period) ? period : 'overall';
+  const now = Date.now();
+  const cached = _outboundCacheByPeriod.get(safePeriod);
+  if (!forceRefresh && cached && now - cached.at < PORTFOLIO_CACHE_TTL) {
+    return cached.data;
+  }
+
+  try {
+    const startIso = getInboundPeriodStart(safePeriod);
+    const spaDateFilter = startIso
+      ? `&filter[${encodeURIComponent('>=movedTime')}]=${encodeURIComponent(startIso)}`
+      : '';
+    const leadDateFilter = startIso
+      ? `&filter[${encodeURIComponent('>=DATE_CREATE')}]=${encodeURIComponent(startIso)}`
+      : '';
+
+    const groupResults = await Promise.all(
+      OUTBOUND_LEAD_GROUPS.map(async (g) => {
+        const url =
+          g.type === 'crm_lead'
+            ? `${BITRIX_DIRECT_BASE}crm.lead.list.json?select[]=ID&filter[SOURCE_ID]=${encodeURIComponent(g.sourceId)}${leadDateFilter}`
+            : `${BITRIX_DIRECT_BASE}crm.item.list.json?entityTypeId=1100&filter[categoryId]=44&filter[stageId]=${encodeURIComponent(g.stage)}${spaDateFilter}`;
+        const res = await fetch(url);
+        const json = res.ok ? await res.json() : {};
+        return {
+          key: g.key,
+          name: g.name,
+          color: g.color,
+          count: Number(json?.total || 0),
+        };
+      })
+    );
+
+    const sorted = groupResults.sort((a, b) => b.count - a.count);
+    const totalInbound = sorted.reduce((sum, item) => sum + item.count, 0);
+
+    const payload = {
+      period: safePeriod,
+      totalInbound,
+      channels: sorted,
+    };
+    _outboundCacheByPeriod.set(safePeriod, { data: payload, at: now });
+    return payload;
+  } catch (err) {
+    console.warn('Failed to fetch Bitrix outbound leads summary:', err);
+    return {
+      period: safePeriod,
+      totalInbound: 0,
+      channels: OUTBOUND_LEAD_GROUPS.map((g) => ({ key: g.key, name: g.name, color: g.color, count: 0 })),
+    };
+  }
+}
+
+/**
+ * Fetch live outbound calls stage breakdown from Bitrix24 SPA 1100
+ * (Telesales - Owners data, categoryId=44), supporting period filtering via movedTime.
+ */
+export async function fetchBitrixOutboundCallsSummary(period = 'overall', forceRefresh = false) {
+  const safePeriod = ['today', 'this_week', 'this_month', 'overall'].includes(period) ? period : 'overall';
+  const now = Date.now();
+  const cached = _outboundCallsCacheByPeriod.get(safePeriod);
+  if (!forceRefresh && cached && now - cached.at < PORTFOLIO_CACHE_TTL) {
+    return cached.data;
+  }
+
+  try {
+    const startIso = getInboundPeriodStart(safePeriod);
+    const dateFilter = startIso
+      ? `&filter[${encodeURIComponent('>=movedTime')}]=${encodeURIComponent(startIso)}`
+      : '';
+
+    const groupResults = await Promise.all(
+      OUTBOUND_CALL_STAGE_GROUPS.map(async (g) => {
+        const qs = g.stages.map((s) => `filter[stageId][]=${encodeURIComponent(s)}`).join('&');
+        const res = await fetch(
+          `${BITRIX_DIRECT_BASE}crm.item.list.json?entityTypeId=1100&filter[categoryId]=44&${qs}${dateFilter}`
+        );
+        const json = res.ok ? await res.json() : {};
+        return {
+          key: g.key,
+          name: g.name,
+          color: g.color,
+          count: Number(json?.total || 0),
+        };
+      })
+    );
+
+    const sorted = groupResults.sort((a, b) => b.count - a.count);
+    const totalInbound = sorted.reduce((sum, item) => sum + item.count, 0);
+
+    const payload = {
+      period: safePeriod,
+      totalInbound,
+      channels: sorted,
+    };
+    _outboundCallsCacheByPeriod.set(safePeriod, { data: payload, at: now });
+    return payload;
+  } catch (err) {
+    console.warn('Failed to fetch Bitrix outbound calls summary:', err);
+    return {
+      period: safePeriod,
+      totalInbound: 0,
+      channels: OUTBOUND_CALL_STAGE_GROUPS.map((g) => ({ key: g.key, name: g.name, color: g.color, count: 0 })),
+    };
+  }
+}
+
+/**
+ * Fetch Data Cleaning KPIs (total files cleaned & total clean leads) from Supabase cloud registry.
+ */
+export async function fetchDataCleaningSummary() {
+  try {
+    const history = await fetchCleanedFilesHistoryFromCloud();
+    const list = Array.isArray(history) ? history : [];
+    const weekAgoMs = Date.now() - 7 * 24 * 60 * 60 * 1000;
+    const weekList = list.filter((item) => {
+      const ts = new Date(item?.cleanedAt || item?.cleaned_at || item?.created_at || 0).getTime();
+      return Number.isFinite(ts) && ts >= weekAgoMs;
+    });
+    const totalCleanLeads = weekList.reduce(
+      (sum, item) => sum + Number(item?.cleanRows ?? item?.cleanCount ?? item?.clean_count ?? item?.validRows ?? 0),
+      0
+    );
+    return {
+      totalFilesCleaned: weekList.length,
+      totalCleanLeads,
+    };
+  } catch (err) {
+    console.warn('Failed to fetch data cleaning summary:', err);
+    return { totalFilesCleaned: 0, totalCleanLeads: 0 };
+  }
 }
 
 /**
