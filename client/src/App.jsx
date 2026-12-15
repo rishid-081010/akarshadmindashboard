@@ -462,7 +462,7 @@ export default function App() {
               boxShadow: '0 30px 60px -15px rgba(0, 0, 0, 0.85), inset 0 1px 1px 0 rgba(255, 255, 255, 0.25)'
             }}
           >
-          {activeTab !== 'overview' && (
+          {activeTab !== 'overview' && activeTab !== 'agent' && (
             <div className="flex items-center justify-end pb-3 mb-3 border-b border-white/10 shrink-0">
               <button
                 type="button"
@@ -513,7 +513,14 @@ export default function App() {
 
               {activeTab === 'voice' && isAllowed('voice') && <VoiceAgent />}
 
-              {activeTab === 'agent' && isAllowed('agent') && <AIAgent setActiveTab={setActiveTab} currentUser={currentUser} />}
+              {activeTab === 'agent' && isAllowed('agent') && (
+                <AIAgent
+                  setActiveTab={setActiveTab}
+                  currentUser={currentUser}
+                  onRefresh={handleGlobalRefresh}
+                  isRefreshing={isRefreshingPage}
+                />
+              )}
 
               {activeTab === 'leads' && isAllowed('leads') && (
                 <LeadIngestionStudio initialOpenLibrary={initialRoute?.autoOpenLibrary} />
