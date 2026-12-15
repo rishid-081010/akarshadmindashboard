@@ -1,7 +1,7 @@
 // Production Build: v2.1.3-rental-form-agent-name-20261025-172000
 import React, { useState, useEffect, lazy, Suspense } from 'react';
 import axios from 'axios';
-import { Search, Clock, Database, ShieldCheck, Sparkles, User, Loader2, Eye, AlertTriangle } from 'lucide-react';
+import { Search, Clock, Database, ShieldCheck, Sparkles, User, Loader2, Eye, AlertTriangle, RefreshCw } from 'lucide-react';
 import Sidebar from './components/Sidebar';
 import OverviewDashboard from './components/OverviewDashboard';
 import Login from './components/Login';
@@ -9,6 +9,7 @@ import { authService, IMPERSONATION_EVENT, REVOCATION_NOTICE_KEY } from './utils
 import { featureAccessService, FEATURE_ACCESS_EVENT } from './utils/featureAccessService';
 import RaiseTicketModal from './components/RaiseTicketModal';
 import { ticketService, TICKETS_UPDATED_EVENT } from './utils/ticketService';
+import { clearSbCache } from './utils/supabaseClient';
 
 // Lazy-loaded routes for sub-400kB initial bundle and instant page startup
 const Dashboard = lazy(() => import('./components/Dashboard'));
@@ -170,6 +171,15 @@ export default function App() {
   const [isRaiseTicketOpen, setIsRaiseTicketOpen] = useState(false);
   const [selectedTicketId, setSelectedTicketId] = useState(null);
   const [unreadTicketCount, setUnreadTicketCount] = useState(0);
+  const [refreshNonce, setRefreshNonce] = useState(0);
+  const [isRefreshingPage, setIsRefreshingPage] = useState(false);
+
+  const handleGlobalRefresh = () => {
+    setIsRefreshingPage(true);
+    clearSbCache();
+    setRefreshNonce((prev) => prev + 1);
+    setTimeout(() => setIsRefreshingPage(false), 400);
+  };
 
   // Sync unread support ticket count for sidebar badge
   useEffect(() => {
@@ -452,7 +462,21 @@ export default function App() {
               boxShadow: '0 30px 60px -15px rgba(0, 0, 0, 0.85), inset 0 1px 1px 0 rgba(255, 255, 255, 0.25)'
             }}
           >
-          <TabErrorBoundary key={activeTab} onReset={() => setActiveTab('overview')}>
+          {activeTab !== 'overview' && (
+            <div className="flex items-center justify-end pb-3 mb-3 border-b border-white/10 shrink-0">
+              <button
+                type="button"
+                onClick={handleGlobalRefresh}
+                disabled={isRefreshingPage}
+                className="ds-btn-secondary"
+              >
+                <RefreshCw className={`w-3.5 h-3.5 text-[#b7a990] ${isRefreshingPage ? 'animate-spin' : ''}`} />
+                <span>{isRefreshingPage ? 'Syncing...' : 'Refresh'}</span>
+              </button>
+            </div>
+          )}
+          <div className={activeTab === 'overview' ? 'contents' : 'flex-1 min-h-0 flex flex-col'}>
+          <TabErrorBoundary key={`${activeTab}-${refreshNonce}`} onReset={() => setActiveTab('overview')}>
             <Suspense fallback={<TabLoadingSkeleton />}>
               {/* Tab Views */}
               {activeTab === 'overview' && isAllowed('overview') && (
@@ -549,6 +573,7 @@ export default function App() {
               )}
             </Suspense>
           </TabErrorBoundary>
+          </div>
         </main>
       </div>
       </div>
