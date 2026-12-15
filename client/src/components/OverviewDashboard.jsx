@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useMemo, useCallback, useRef } from 'react';
+import { createPortal } from 'react-dom';
 import { RefreshCw, Eye, LifeBuoy } from 'lucide-react';
 import { supabase } from '../utils/supabaseClient';
 import {
@@ -79,6 +80,9 @@ export default function OverviewDashboard({
     buildingsCount: 28891,
   });
   const [loadingPortfolio, setLoadingPortfolio] = useState(false);
+  const [bootOverlayVisible, setBootOverlayVisible] = useState(true);
+  const [bootProgress, setBootProgress] = useState(8);
+  const hasBootedRef = useRef(false);
 
   const [listings, setListings] = useState({
     totalCount: 0,
@@ -432,7 +436,40 @@ export default function OverviewDashboard({
         }
       }
 
-      await Promise.allSettled(tasks);
+      if (!hasBootedRef.current) {
+        const totalTasks = Math.max(1, tasks.length);
+        let settledCount = 0;
+        const trackedTasks = tasks.map((p) =>
+          Promise.resolve(p).finally(() => {
+            settledCount += 1;
+            if (isCurrent()) {
+              const ratioPct = Math.round((settledCount / totalTasks) * 92);
+              setBootProgress((prev) => Math.max(prev, Math.min(94, ratioPct)));
+            }
+          })
+        );
+        const creepTimer = setInterval(() => {
+          if (!isCurrent()) return;
+          setBootProgress((prev) => {
+            if (prev >= 92) return prev;
+            return Math.min(92, prev + Math.max(0.6, (92 - prev) * 0.06));
+          });
+        }, 90);
+        try {
+          await Promise.allSettled(trackedTasks);
+        } finally {
+          clearInterval(creepTimer);
+        }
+        if (isCurrent()) {
+          setBootProgress(100);
+          setTimeout(() => {
+            hasBootedRef.current = true;
+            setBootOverlayVisible(false);
+          }, 240);
+        }
+      } else {
+        await Promise.allSettled(tasks);
+      }
     },
     [permMap, role, currentUser, selectedDate, applyVoiceStats]
   );
@@ -565,7 +602,33 @@ export default function OverviewDashboard({
   const displayName = currentUser?.name || currentUser?.email?.split('@')[0] || 'Team Member';
 
   return (
-    <div className="w-full flex flex-col gap-6 select-text text-white font-sans animate-fade-in pr-1 pb-16">
+    <>
+      {bootOverlayVisible &&
+        typeof document !== 'undefined' &&
+        createPortal(
+          <div className="fixed inset-0 z-[9999] bg-black flex flex-col items-center justify-center p-6 select-none">
+            <div className="w-64 sm:w-80 flex flex-col gap-2.5">
+              <div className="flex items-center justify-between text-[11px] font-medium text-slate-400">
+                <span>Loading dashboard...</span>
+                <span className="tabular-nums text-[#e2e0cc] font-semibold">
+                  {Math.round(bootProgress)}%
+                </span>
+              </div>
+              <div className="w-full h-1.5 rounded-full bg-white/[0.08] border border-white/10 overflow-hidden">
+                <div
+                  className="h-full rounded-full transition-[width] duration-200 ease-out"
+                  style={{
+                    width: `${Math.round(bootProgress)}%`,
+                    background: 'linear-gradient(90deg, rgba(183, 169, 144, 0.55) 0%, #b7a990 60%, #e2e0cc 100%)',
+                    boxShadow: '0 0 12px rgba(183, 169, 144, 0.4)',
+                  }}
+                />
+              </div>
+            </div>
+          </div>,
+          document.body
+        )}
+      <div className="w-full flex flex-col gap-6 select-text text-white font-sans animate-fade-in pr-1 pb-16">
       {/* ─── TOP HEADER BAR ────────────────────────────────────────────────── */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-1">
         <div className="flex items-center gap-2.5 flex-wrap">
@@ -667,6 +730,7 @@ export default function OverviewDashboard({
           onOpenRaiseTicket={onOpenRaiseTicket}
         />
       )}
-    </div>
+      </div>
+    </>
   );
 }
