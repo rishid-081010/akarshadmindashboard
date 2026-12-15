@@ -48,6 +48,20 @@ export default function OverviewDashboard({
   const telemetryRunIdRef = useRef(0);
 
   const role = normalizeRole(currentUser?.role);
+  const snapshotKey = `asquared_overview_snapshot_v1_${role}_${currentUser?.id || currentUser?.email || 'anon'}`;
+
+  const [initialSnapshot] = useState(() => {
+    try {
+      const raw = localStorage.getItem(snapshotKey);
+      if (!raw) return null;
+      const parsed = JSON.parse(raw);
+      if (!parsed || typeof parsed !== 'object' || !parsed.savedAt) return null;
+      if (Date.now() - parsed.savedAt > 24 * 60 * 60 * 1000) return null;
+      return parsed.data || null;
+    } catch {
+      return null;
+    }
+  });
 
   // Build reactive permission map synchronized with Roles -> Feature Visibility
   const permMap = useMemo(() => {
@@ -72,120 +86,160 @@ export default function OverviewDashboard({
     };
   }, []);
 
-  // Scoped Dashboard State
-  const [portfolio, setPortfolio] = useState({
-    verifiedOwnersCount: 2151474,
-    reachableOwnersCount: 1004882,
-    verifiedPropertiesCount: 3039403,
-    buildingsCount: 28891,
-  });
+  // Scoped Dashboard State (hydrated immediately from stale-while-revalidate snapshot when available)
+  const [portfolio, setPortfolio] = useState(
+    () =>
+      initialSnapshot?.portfolio || {
+        verifiedOwnersCount: 2151474,
+        reachableOwnersCount: 1004882,
+        verifiedPropertiesCount: 3039403,
+        buildingsCount: 28891,
+      }
+  );
   const [loadingPortfolio, setLoadingPortfolio] = useState(false);
-  const [bootOverlayVisible, setBootOverlayVisible] = useState(true);
-  const [bootProgress, setBootProgress] = useState(8);
-  const hasBootedRef = useRef(false);
+  const [bootOverlayVisible, setBootOverlayVisible] = useState(() => !initialSnapshot);
+  const [bootFadingOut, setBootFadingOut] = useState(false);
+  const [bootProgress, setBootProgress] = useState(initialSnapshot ? 100 : 4);
+  const hasBootedRef = useRef(Boolean(initialSnapshot));
 
-  const [listings, setListings] = useState({
-    totalCount: 0,
-    activeCount: 0,
-    completedCount: 0,
-    assignedCount: 0,
-    recentListings: [],
-  });
+  const [listings, setListings] = useState(
+    () =>
+      initialSnapshot?.listings || {
+        totalCount: 0,
+        activeCount: 0,
+        completedCount: 0,
+        assignedCount: 0,
+        recentListings: [],
+      }
+  );
   const [loadingListings, setLoadingListings] = useState(false);
 
-  const [tickets, setTickets] = useState({
-    total: 0,
-    openCount: 0,
-    inProgressCount: 0,
-    openTotal: 0,
-    resolvedCount: 0,
-    unreadCount: 0,
-    recentTickets: [],
-  });
+  const [tickets, setTickets] = useState(
+    () =>
+      initialSnapshot?.tickets || {
+        total: 0,
+        openCount: 0,
+        inProgressCount: 0,
+        openTotal: 0,
+        resolvedCount: 0,
+        unreadCount: 0,
+        recentTickets: [],
+      }
+  );
   const [loadingTickets, setLoadingTickets] = useState(false);
 
-  const [pipeline, setPipeline] = useState({
-    matchedAgent: null,
-    unlinked: false,
-    total: 0,
-    stageCounts: {},
-    priorityFollowUps: [],
-  });
+  const [pipeline, setPipeline] = useState(
+    () =>
+      initialSnapshot?.pipeline || {
+        matchedAgent: null,
+        unlinked: false,
+        total: 0,
+        stageCounts: {},
+        priorityFollowUps: [],
+      }
+  );
   const [loadingPipeline, setLoadingPipeline] = useState(false);
 
-  const [teamSummary, setTeamSummary] = useState({
-    totalUsers: 0,
-    superadmins: 0,
-    admins: 0,
-    agents: 0,
-  });
+  const [teamSummary, setTeamSummary] = useState(
+    () =>
+      initialSnapshot?.teamSummary || {
+        totalUsers: 0,
+        superadmins: 0,
+        admins: 0,
+        agents: 0,
+      }
+  );
   const [loadingTeam, setLoadingTeam] = useState(false);
 
-  const [cleaningSummary, setCleaningSummary] = useState({
-    totalFilesCleaned: 0,
-    totalCleanLeads: 0,
-  });
+  const [cleaningSummary, setCleaningSummary] = useState(
+    () =>
+      initialSnapshot?.cleaningSummary || {
+        totalFilesCleaned: 0,
+        totalCleanLeads: 0,
+      }
+  );
   const [loadingCleaning, setLoadingCleaning] = useState(false);
 
-  const [inboundLeads, setInboundLeads] = useState({
-    period: 'overall',
-    totalInbound: 0,
-    totalCrmLeads: 0,
-    channels: [],
-  });
+  const [inboundLeads, setInboundLeads] = useState(
+    () =>
+      initialSnapshot?.inboundLeads || {
+        period: 'overall',
+        totalInbound: 0,
+        totalCrmLeads: 0,
+        channels: [],
+      }
+  );
   const [inboundPeriod, setInboundPeriod] = useState('overall');
   const [loadingInboundLeads, setLoadingInboundLeads] = useState(false);
   const inboundReqIdRef = useRef(0);
 
-  const [outboundLeads, setOutboundLeads] = useState({
-    period: 'overall',
-    totalInbound: 0,
-    channels: [],
-  });
+  const [outboundLeads, setOutboundLeads] = useState(
+    () =>
+      initialSnapshot?.outboundLeads || {
+        period: 'overall',
+        totalInbound: 0,
+        channels: [],
+      }
+  );
   const [outboundPeriod, setOutboundPeriod] = useState('overall');
   const [loadingOutboundLeads, setLoadingOutboundLeads] = useState(false);
   const outboundReqIdRef = useRef(0);
 
-  const [outboundCalls, setOutboundCalls] = useState({
-    period: 'overall',
-    totalInbound: 0,
-    channels: [],
-  });
+  const [outboundCalls, setOutboundCalls] = useState(
+    () =>
+      initialSnapshot?.outboundCalls || {
+        period: 'overall',
+        totalInbound: 0,
+        channels: [],
+      }
+  );
   const [outboundCallsPeriod, setOutboundCallsPeriod] = useState('overall');
   const [loadingOutboundCalls, setLoadingOutboundCalls] = useState(false);
   const outboundCallsReqIdRef = useRef(0);
 
-  const [voiceData, setVoiceData] = useState({
-    totalCallsToday: 0,
-    answeredCallsToday: 0,
-    qualifiedLeadsToday: 0,
-    agents: AGENT_IDS.map((id) => ({
-      ...AGENTS_CONFIG[id],
-      callsToday: 0,
-      health: 'Standby',
-    })),
-  });
-  const [voiceCostSummary, setVoiceCostSummary] = useState({
-    dailyCalls: 0,
-    dailyCost: 0,
-    dailyCostPerCall: 0,
-    allTimeCalls: 0,
-    allTimeCost: 0,
-    allTimeCostPerCall: 0,
-  });
+  const [voiceData, setVoiceData] = useState(
+    () =>
+      initialSnapshot?.voiceData || {
+        totalCallsToday: 0,
+        answeredCallsToday: 0,
+        qualifiedLeadsToday: 0,
+        agents: AGENT_IDS.map((id) => ({
+          ...AGENTS_CONFIG[id],
+          callsToday: 0,
+          health: 'Standby',
+        })),
+      }
+  );
+  const [voiceCostSummary, setVoiceCostSummary] = useState(
+    () =>
+      initialSnapshot?.voiceCostSummary || {
+        dailyCalls: 0,
+        dailyCost: 0,
+        dailyCostPerCall: 0,
+        allTimeCalls: 0,
+        allTimeCost: 0,
+        allTimeCostPerCall: 0,
+      }
+  );
   const [loadingVoiceSummary, setLoadingVoiceSummary] = useState(false);
-  const [bitrixListings, setBitrixListings] = useState({
-    activeCount: 0,
-    publishedCount: 0,
-    pipelineCount: 0,
-    totalItems: 0,
-  });
+  const [bitrixListings, setBitrixListings] = useState(
+    () =>
+      initialSnapshot?.bitrixListings || {
+        activeCount: 0,
+        publishedCount: 0,
+        pipelineCount: 0,
+        totalItems: 0,
+      }
+  );
   const [loadingBitrixListings, setLoadingBitrixListings] = useState(false);
 
-  const [n8nData, setN8nData] = useState({
-    summary: { activeWorkflows: 0, totalExecutionsToday: 0, healthyWorkflows: 0, errorWorkflows: 0 },
-    workflows: [],
-  });
+  const [n8nData, setN8nData] = useState(
+    () =>
+      initialSnapshot?.n8nData || {
+        summary: { activeWorkflows: 0, totalExecutionsToday: 0, healthyWorkflows: 0, errorWorkflows: 0 },
+        workflows: [],
+      }
+  );
   const [loadingN8n, setLoadingN8n] = useState(false);
   const [showAllWorkflows, setShowAllWorkflows] = useState(false);
 
@@ -242,7 +296,11 @@ export default function OverviewDashboard({
     async (forceRefresh = false) => {
       const runId = ++telemetryRunIdRef.current;
       const isCurrent = () => telemetryRunIdRef.current === runId;
-      const tasks = [];
+      const taskItems = [];
+      const pushTask = (weight, promise) => {
+        taskItems.push({ weight, promise: Promise.resolve(promise) });
+        return promise;
+      };
 
       const shouldFetchPortfolio = permMap.owners || permMap.buildings;
       const shouldFetchVoice = Boolean(permMap.voice);
@@ -255,7 +313,8 @@ export default function OverviewDashboard({
 
       if (shouldFetchCleaning) {
         setLoadingCleaning(true);
-        tasks.push(
+        pushTask(
+          5,
           fetchDataCleaningSummary()
             .then((res) => {
               if (isCurrent() && res) setCleaningSummary(res);
@@ -269,7 +328,8 @@ export default function OverviewDashboard({
       if (role !== 'agent') {
         const inReqId = ++inboundReqIdRef.current;
         setLoadingInboundLeads(true);
-        tasks.push(
+        pushTask(
+          18,
           fetchBitrixInboundLeadsSummary(inboundPeriod, forceRefresh)
             .then((res) => {
               if (isCurrent() && inReqId === inboundReqIdRef.current && res) setInboundLeads(res);
@@ -281,7 +341,8 @@ export default function OverviewDashboard({
 
         const outReqId = ++outboundReqIdRef.current;
         setLoadingOutboundLeads(true);
-        tasks.push(
+        pushTask(
+          18,
           fetchBitrixOutboundLeadsSummary(outboundPeriod, forceRefresh)
             .then((res) => {
               if (isCurrent() && outReqId === outboundReqIdRef.current && res) setOutboundLeads(res);
@@ -293,7 +354,8 @@ export default function OverviewDashboard({
 
         const outCallsReqId = ++outboundCallsReqIdRef.current;
         setLoadingOutboundCalls(true);
-        tasks.push(
+        pushTask(
+          18,
           fetchBitrixOutboundCallsSummary(outboundCallsPeriod, forceRefresh)
             .then((res) => {
               if (isCurrent() && outCallsReqId === outboundCallsReqIdRef.current && res) setOutboundCalls(res);
@@ -310,7 +372,8 @@ export default function OverviewDashboard({
 
       if (shouldFetchPortfolio) {
         setLoadingPortfolio(true);
-        tasks.push(
+        pushTask(
+          12,
           fetchPortfolioOverviewCounts(forceRefresh)
             .then((res) => {
               if (isCurrent() && res) setPortfolio(res);
@@ -323,7 +386,8 @@ export default function OverviewDashboard({
 
       if (shouldFetchTickets) {
         setLoadingTickets(true);
-        tasks.push(
+        pushTask(
+          5,
           fetchTicketsSummary(currentUser)
             .then((res) => {
               if (isCurrent() && res) setTickets(res);
@@ -336,7 +400,8 @@ export default function OverviewDashboard({
 
       if (shouldFetchTeam) {
         setLoadingTeam(true);
-        tasks.push(
+        pushTask(
+          5,
           fetchTeamRoleSummary()
             .then((res) => {
               if (isCurrent() && res) setTeamSummary(res);
@@ -348,14 +413,16 @@ export default function OverviewDashboard({
       }
 
       if (shouldFetchVoice) {
-        tasks.push(
+        pushTask(
+          10,
           fetchVoiceOverview({ timeFilter: 'Daily', selectedDate }).then((res) => {
             if (isCurrent() && res) applyVoiceStats(res);
           })
         );
         if (role === 'superadmin') {
           setLoadingVoiceSummary(true);
-          tasks.push(
+          pushTask(
+            10,
             fetchSuperadminVoiceSummary(selectedDate)
               .then((res) => {
                 if (isCurrent() && res) setVoiceCostSummary(res);
@@ -371,7 +438,8 @@ export default function OverviewDashboard({
 
       if (role === 'superadmin' && shouldFetchListings) {
         setLoadingBitrixListings(true);
-        tasks.push(
+        pushTask(
+          6,
           fetchBitrixActiveListings()
             .then((res) => {
               if (isCurrent() && res) setBitrixListings(res);
@@ -384,7 +452,8 @@ export default function OverviewDashboard({
 
       if (shouldFetchWorkflows) {
         setLoadingN8n(true);
-        tasks.push(
+        pushTask(
+          14,
           fetchN8nWorkflows(forceRefresh)
             .then((res) => {
               if (isCurrent() && res) setN8nData(res);
@@ -403,11 +472,12 @@ export default function OverviewDashboard({
             return res;
           })
           .finally(() => isCurrent() && setLoadingPipeline(false));
-        tasks.push(pipelinePromise);
+        pushTask(6, pipelinePromise);
 
         if (shouldFetchListings) {
           setLoadingListings(true);
-          tasks.push(
+          pushTask(
+            6,
             pipelinePromise
               .then((pl) =>
                 fetchListingsSnapshot(currentUser, pl?.matchedAgent?.id || null, forceRefresh)
@@ -424,7 +494,8 @@ export default function OverviewDashboard({
         setLoadingPipeline(false);
         if (shouldFetchListings) {
           setLoadingListings(true);
-          tasks.push(
+          pushTask(
+            6,
             fetchListingsSnapshot(currentUser, null, forceRefresh)
               .then((res) => {
                 if (isCurrent() && res) setListings(res);
@@ -437,8 +508,8 @@ export default function OverviewDashboard({
       }
 
       if (!hasBootedRef.current) {
-        const totalTasks = Math.max(1, tasks.length);
-        let settledCount = 0;
+        const totalWeight = Math.max(1, taskItems.reduce((sum, item) => sum + item.weight, 0));
+        let settledWeight = 0;
         const startTime = performance.now();
         let estimatedMs = 6500;
         try {
@@ -450,29 +521,44 @@ export default function OverviewDashboard({
           // ignore storage errors
         }
 
-        const updateCalibratedProgress = () => {
+        let displayedProgress = 4;
+        let rafId = null;
+        let allSettled = false;
+
+        const tickProgress = () => {
           if (!isCurrent()) return;
           const elapsed = performance.now() - startTime;
-          const taskRatio = settledCount / totalTasks;
-          // Asymptotic time ratio that approaches 0.99 smoothly without ever stalling at a fixed %
-          const timeRatio = 1 - Math.exp((-2.4 * elapsed) / estimatedMs);
-          // Blend actual settled tasks (60%) with calibrated elapsed time (40%), capped at 99% until all tasks settle
-          const blendedPct = Math.min(99, Math.round((taskRatio * 0.6 + timeRatio * 0.4) * 99));
-          setBootProgress((prev) => Math.max(prev, blendedPct));
+          const weightRatio = settledWeight / totalWeight;
+          const timeRatio = 1 - Math.exp((-2.2 * elapsed) / estimatedMs);
+          const targetPct = allSettled
+            ? 100
+            : Math.min(99.2, (weightRatio * 0.65 + timeRatio * 0.35) * 99.2);
+
+          displayedProgress += (targetPct - displayedProgress) * (allSettled ? 0.35 : 0.14);
+          if (allSettled && displayedProgress > 99.6) {
+            displayedProgress = 100;
+          }
+          setBootProgress(displayedProgress);
+
+          if (!allSettled || displayedProgress < 100) {
+            rafId = requestAnimationFrame(tickProgress);
+          }
         };
 
-        const trackedTasks = tasks.map((p) =>
-          Promise.resolve(p).finally(() => {
-            settledCount += 1;
-            updateCalibratedProgress();
+        rafId = requestAnimationFrame(tickProgress);
+
+        const trackedTasks = taskItems.map((item) =>
+          item.promise.finally(() => {
+            settledWeight += item.weight;
           })
         );
-        const creepTimer = setInterval(updateCalibratedProgress, 120);
+
         try {
           await Promise.allSettled(trackedTasks);
         } finally {
-          clearInterval(creepTimer);
+          allSettled = true;
         }
+
         if (isCurrent()) {
           const actualMs = Math.round(performance.now() - startTime);
           try {
@@ -482,14 +568,22 @@ export default function OverviewDashboard({
           } catch {
             // ignore storage errors
           }
+          if (rafId) cancelAnimationFrame(rafId);
           setBootProgress(100);
           setTimeout(() => {
-            hasBootedRef.current = true;
-            setBootOverlayVisible(false);
-          }, 200);
+            if (!isCurrent()) return;
+            setBootFadingOut(true);
+            setTimeout(() => {
+              hasBootedRef.current = true;
+              setBootOverlayVisible(false);
+              setBootFadingOut(false);
+            }, 240);
+          }, 180);
+        } else if (rafId) {
+          cancelAnimationFrame(rafId);
         }
       } else {
-        await Promise.allSettled(tasks);
+        await Promise.allSettled(taskItems.map((item) => item.promise));
       }
     },
     [permMap, role, currentUser, selectedDate, applyVoiceStats]
@@ -498,6 +592,54 @@ export default function OverviewDashboard({
   useEffect(() => {
     loadPermittedTelemetry(false);
   }, [loadPermittedTelemetry]);
+
+  // Persist stale-while-revalidate snapshot for instant repeat loads
+  useEffect(() => {
+    if (!hasBootedRef.current) return undefined;
+    const timer = setTimeout(() => {
+      try {
+        localStorage.setItem(
+          snapshotKey,
+          JSON.stringify({
+            savedAt: Date.now(),
+            data: {
+              portfolio,
+              listings,
+              tickets,
+              pipeline,
+              teamSummary,
+              cleaningSummary,
+              inboundLeads,
+              outboundLeads,
+              outboundCalls,
+              voiceData,
+              voiceCostSummary,
+              bitrixListings,
+              n8nData,
+            },
+          })
+        );
+      } catch {
+        // ignore storage quota errors
+      }
+    }, 250);
+    return () => clearTimeout(timer);
+  }, [
+    snapshotKey,
+    portfolio,
+    listings,
+    tickets,
+    pipeline,
+    teamSummary,
+    cleaningSummary,
+    inboundLeads,
+    outboundLeads,
+    outboundCalls,
+    voiceData,
+    voiceCostSummary,
+    bitrixListings,
+    n8nData,
+  ]);
 
   // Refresh Overview ticket counter immediately when tickets change elsewhere in UI
   useEffect(() => {
@@ -627,7 +769,11 @@ export default function OverviewDashboard({
       {bootOverlayVisible &&
         typeof document !== 'undefined' &&
         createPortal(
-          <div className="fixed inset-0 z-[9999] bg-black flex flex-col items-center justify-center p-6 select-none">
+          <div
+            className={`fixed inset-0 z-[9999] bg-black flex flex-col items-center justify-center p-6 select-none transition-opacity duration-200 ${
+              bootFadingOut ? 'opacity-0 pointer-events-none' : 'opacity-100'
+            }`}
+          >
             <div className="w-64 sm:w-80 flex flex-col gap-2.5">
               <div className="flex items-center justify-between text-[11px] font-medium text-slate-400">
                 <span>Loading dashboard...</span>
@@ -637,9 +783,9 @@ export default function OverviewDashboard({
               </div>
               <div className="w-full h-1.5 rounded-full bg-white/[0.08] border border-white/10 overflow-hidden">
                 <div
-                  className="h-full rounded-full transition-[width] duration-200 ease-out"
+                  className="h-full rounded-full"
                   style={{
-                    width: `${Math.round(bootProgress)}%`,
+                    width: `${bootProgress.toFixed(2)}%`,
                     background: 'linear-gradient(90deg, rgba(183, 169, 144, 0.55) 0%, #b7a990 60%, #e2e0cc 100%)',
                     boxShadow: '0 0 12px rgba(183, 169, 144, 0.4)',
                   }}
