@@ -714,6 +714,10 @@ export default function OverviewDashboard({
 
   const handleRefresh = async () => {
     setRefreshing(true);
+    hasBootedRef.current = false;
+    setBootProgress(4);
+    setBootFadingOut(false);
+    setBootOverlayVisible(true);
     try {
       await loadPermittedTelemetry(true);
     } finally {
