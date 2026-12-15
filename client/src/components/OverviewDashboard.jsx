@@ -439,33 +439,54 @@ export default function OverviewDashboard({
       if (!hasBootedRef.current) {
         const totalTasks = Math.max(1, tasks.length);
         let settledCount = 0;
+        const startTime = performance.now();
+        let estimatedMs = 6500;
+        try {
+          const savedMs = Number(localStorage.getItem('asquared_overview_load_ms'));
+          if (Number.isFinite(savedMs) && savedMs >= 1000 && savedMs <= 30000) {
+            estimatedMs = savedMs;
+          }
+        } catch {
+          // ignore storage errors
+        }
+
+        const updateCalibratedProgress = () => {
+          if (!isCurrent()) return;
+          const elapsed = performance.now() - startTime;
+          const taskRatio = settledCount / totalTasks;
+          // Asymptotic time ratio that approaches 0.99 smoothly without ever stalling at a fixed %
+          const timeRatio = 1 - Math.exp((-2.4 * elapsed) / estimatedMs);
+          // Blend actual settled tasks (60%) with calibrated elapsed time (40%), capped at 99% until all tasks settle
+          const blendedPct = Math.min(99, Math.round((taskRatio * 0.6 + timeRatio * 0.4) * 99));
+          setBootProgress((prev) => Math.max(prev, blendedPct));
+        };
+
         const trackedTasks = tasks.map((p) =>
           Promise.resolve(p).finally(() => {
             settledCount += 1;
-            if (isCurrent()) {
-              const ratioPct = Math.round((settledCount / totalTasks) * 92);
-              setBootProgress((prev) => Math.max(prev, Math.min(94, ratioPct)));
-            }
+            updateCalibratedProgress();
           })
         );
-        const creepTimer = setInterval(() => {
-          if (!isCurrent()) return;
-          setBootProgress((prev) => {
-            if (prev >= 92) return prev;
-            return Math.min(92, prev + Math.max(0.6, (92 - prev) * 0.06));
-          });
-        }, 90);
+        const creepTimer = setInterval(updateCalibratedProgress, 120);
         try {
           await Promise.allSettled(trackedTasks);
         } finally {
           clearInterval(creepTimer);
         }
         if (isCurrent()) {
+          const actualMs = Math.round(performance.now() - startTime);
+          try {
+            if (actualMs >= 500 && actualMs <= 30000) {
+              localStorage.setItem('asquared_overview_load_ms', String(actualMs));
+            }
+          } catch {
+            // ignore storage errors
+          }
           setBootProgress(100);
           setTimeout(() => {
             hasBootedRef.current = true;
             setBootOverlayVisible(false);
-          }, 240);
+          }, 200);
         }
       } else {
         await Promise.allSettled(tasks);
