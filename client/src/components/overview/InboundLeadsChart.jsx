@@ -22,7 +22,40 @@ export default function InboundLeadsChart({
   const [hoveredKey, setHoveredKey] = useState(null);
   const [selectedKey, setSelectedKey] = useState(null);
   const [animProgress, setAnimProgress] = useState(0);
+  const [showLoader, setShowLoader] = useState(loading);
+  const [loadPct, setLoadPct] = useState(loading ? 10 : 100);
   const rafRef = useRef(null);
+  const prevLoadingRef = useRef(loading);
+
+  useEffect(() => {
+    let progressTimer = null;
+    let finishTimer = null;
+
+    if (loading) {
+      setShowLoader(true);
+      if (!prevLoadingRef.current) {
+        setLoadPct(10);
+      }
+      progressTimer = setInterval(() => {
+        setLoadPct((prev) => {
+          if (prev >= 92) return prev;
+          const step = Math.max(0.8, (92 - prev) * 0.1);
+          return Math.min(92, prev + step);
+        });
+      }, 90);
+    } else if (prevLoadingRef.current || showLoader) {
+      setLoadPct(100);
+      finishTimer = setTimeout(() => {
+        setShowLoader(false);
+      }, 220);
+    }
+
+    prevLoadingRef.current = loading;
+    return () => {
+      if (progressTimer) clearInterval(progressTimer);
+      if (finishTimer) clearTimeout(finishTimer);
+    };
+  }, [loading]);
 
   const channels = Array.isArray(data?.channels) ? data.channels : [];
   const totalInbound = Number(data?.totalInbound || 0);
@@ -121,9 +154,22 @@ export default function InboundLeadsChart({
         />
       </div>
 
-      {loading ? (
-        <div className={`flex-1 ${compact ? 'min-h-[200px]' : 'min-h-[260px]'} flex items-center justify-center text-xs text-slate-400`}>
-          Loading...
+      {showLoader ? (
+        <div className={`flex-1 ${compact ? 'min-h-[200px]' : 'min-h-[260px]'} flex flex-col items-center justify-center gap-2.5`}>
+          <div className="w-44 sm:w-52 flex items-center justify-between text-[11px] font-medium text-slate-400">
+            <span>Loading...</span>
+            <span className="tabular-nums text-[#e2e0cc] font-semibold">{Math.round(loadPct)}%</span>
+          </div>
+          <div className="w-44 sm:w-52 h-1.5 rounded-full bg-white/[0.08] border border-white/10 overflow-hidden">
+            <div
+              className="h-full rounded-full transition-[width] duration-200 ease-out"
+              style={{
+                width: `${Math.round(loadPct)}%`,
+                background: 'linear-gradient(90deg, rgba(183, 169, 144, 0.55) 0%, #b7a990 60%, #e2e0cc 100%)',
+                boxShadow: '0 0 10px rgba(183, 169, 144, 0.35)',
+              }}
+            />
+          </div>
         </div>
       ) : (
         <div className={`flex-1 flex flex-col sm:flex-row items-center ${compact ? 'gap-4' : 'gap-6'}`}>
