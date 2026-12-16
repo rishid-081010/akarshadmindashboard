@@ -253,7 +253,7 @@ export default function CallDirectory() {
   return (
     <div className="mb-6 shrink-0">
       {/* ─── Search & Filter Bar (Owners Data Style) ─────────────────── */}
-      <div className="bg-[#0c1829]/55 backdrop-blur-xl border border-white/15 rounded-2xl p-3 sm:p-4 mb-4">
+      <div className="relative z-30 bg-[#0c1829]/55 backdrop-blur-xl border border-white/15 rounded-2xl p-3 sm:p-4 mb-4">
         <div className="flex flex-col sm:flex-row gap-3 items-stretch sm:items-center">
           <div className="relative flex-1">
             <Search className="w-4 h-4 text-slate-400 absolute left-4 top-1/2 -translate-y-1/2 pointer-events-none" />

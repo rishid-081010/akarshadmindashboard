@@ -27,6 +27,7 @@ import {
   fetchBitrixOutboundLeadsSummary,
   fetchBitrixOutboundCallsSummary,
 } from '../utils/overviewRoleService';
+import { fetchWhatsAppOverviewSummary } from '../utils/whatsappAgentService';
 import { TICKETS_UPDATED_EVENT } from '../utils/ticketService';
 import AgentWorkbench from './overview/AgentWorkbench';
 import LeadershipOverview from './overview/LeadershipOverview';
@@ -65,7 +66,7 @@ export default function OverviewDashboard({
     const bump = () => setPermRevision((r) => r + 1);
     window.addEventListener(FEATURE_ACCESS_EVENT, bump);
     window.addEventListener('storage', bump);
-    return () => {
+  return () => {
       window.removeEventListener(FEATURE_ACCESS_EVENT, bump);
       window.removeEventListener('storage', bump);
     };
@@ -150,6 +151,15 @@ export default function OverviewDashboard({
   const [outboundCallsPeriod, setOutboundCallsPeriod] = useState('overall');
   const [loadingOutboundCalls, setLoadingOutboundCalls] = useState(false);
   const outboundCallsReqIdRef = useRef(0);
+
+  const [whatsappLeads, setWhatsappLeads] = useState({
+    period: 'overall',
+    totalInbound: 0,
+    channels: [],
+  });
+  const [whatsappPeriod, setWhatsappPeriod] = useState('overall');
+  const [loadingWhatsappLeads, setLoadingWhatsappLeads] = useState(false);
+  const whatsappReqIdRef = useRef(0);
 
   const [voiceData, setVoiceData] = useState({
     totalCallsToday: 0,
@@ -298,10 +308,23 @@ export default function OverviewDashboard({
               if (isCurrent() && outCallsReqId === outboundCallsReqIdRef.current) setLoadingOutboundCalls(false);
             })
         );
+
+        const waReqId = ++whatsappReqIdRef.current;
+        setLoadingWhatsappLeads(true);
+        tasks.push(
+          fetchWhatsAppOverviewSummary(whatsappPeriod)
+            .then((res) => {
+              if (isCurrent() && waReqId === whatsappReqIdRef.current && res) setWhatsappLeads(res);
+            })
+            .finally(() => {
+              if (isCurrent() && waReqId === whatsappReqIdRef.current) setLoadingWhatsappLeads(false);
+            })
+        );
       } else {
         setLoadingInboundLeads(false);
         setLoadingOutboundLeads(false);
         setLoadingOutboundCalls(false);
+        setLoadingWhatsappLeads(false);
       }
 
       if (shouldFetchPortfolio) {
@@ -450,7 +473,7 @@ export default function OverviewDashboard({
       });
     };
     window.addEventListener(TICKETS_UPDATED_EVENT, handleTicketRefresh);
-    return () => window.removeEventListener(TICKETS_UPDATED_EVENT, handleTicketRefresh);
+  return () => window.removeEventListener(TICKETS_UPDATED_EVENT, handleTicketRefresh);
   }, [permMap.tickets, currentUser]);
 
   // Subscribe to Voice Realtime WebSocket ONLY when Voice Centre is permitted
@@ -473,7 +496,7 @@ export default function OverviewDashboard({
       }
     });
 
-    return () => {
+  return () => {
       if (typeof unsubscribe === 'function') unsubscribe();
     };
   }, [permMap.voice, role, selectedDate, applyVoiceStats]);
@@ -501,7 +524,7 @@ export default function OverviewDashboard({
 
     window.addEventListener('focus', syncListings);
 
-    return () => {
+  return () => {
       window.removeEventListener('focus', syncListings);
       supabase.removeChannel(channel);
     };
@@ -558,11 +581,50 @@ export default function OverviewDashboard({
     }
   };
 
+  const handleWhatsappPeriodChange = async (nextPeriod) => {
+    setWhatsappPeriod(nextPeriod);
+    const reqId = ++whatsappReqIdRef.current;
+    setLoadingWhatsappLeads(true);
+    try {
+      const res = await fetchWhatsAppOverviewSummary(nextPeriod);
+      if (reqId === whatsappReqIdRef.current && res) {
+        setWhatsappLeads(res);
+      }
+    } finally {
+      if (reqId === whatsappReqIdRef.current) setLoadingWhatsappLeads(false);
+    }
+  };
+
   const safeNavigate = (tab) => {
     if (onNavigate && tab) onNavigate(tab);
   };
 
   const displayName = currentUser?.name || currentUser?.email?.split('@')[0] || 'Team Member';
+
+  const isOverviewLoading =
+    loadingInboundLeads ||
+    loadingOutboundLeads ||
+    loadingOutboundCalls ||
+    loadingWhatsappLeads ||
+    loadingListings ||
+    loadingTickets ||
+    loadingTeam ||
+    loadingCleaning ||
+    loadingVoiceSummary ||
+    loadingN8n;
+
+  const [loadPct, setLoadPct] = useState(2);
+  useEffect(() => {
+    if (!isOverviewLoading) {
+      setLoadPct(100);
+      return;
+    }
+    setLoadPct(2);
+    const id = setInterval(() => {
+      setLoadPct((p) => (p < 92 ? Math.min(92, p + Math.max(2, Math.round((92 - p) * 0.14))) : p));
+    }, 120);
+    return () => clearInterval(id);
+  }, [isOverviewLoading]);
 
   return (
     <div className="w-full flex flex-col gap-6 select-text text-white font-sans animate-fade-in pr-1 pb-16">
@@ -604,7 +666,22 @@ export default function OverviewDashboard({
       </div>
 
       {/* ─── ROLE-TAILORED BODY ────────────────────────────────────────────── */}
-      {role === 'agent' ? (
+      {isOverviewLoading ? (
+        <div className="fixed inset-0 z-50 bg-black flex items-center justify-center p-6">
+          <div className="w-full max-w-xs flex flex-col gap-2">
+            <div className="flex items-center justify-between text-xs font-medium text-slate-300 tabular-nums">
+              <span>Loading dashboard...</span>
+              <span>{loadPct}%</span>
+            </div>
+            <div className="w-full h-1 rounded-full bg-white/15 overflow-hidden">
+              <div
+                className="h-full rounded-full bg-gradient-to-r from-[#b7a990] to-white transition-all duration-150"
+                style={{ width: `${loadPct}%` }}
+              />
+            </div>
+          </div>
+        </div>
+      ) : role === 'agent' ? (
         <AgentWorkbench
           currentUser={currentUser}
           can={can}
@@ -648,6 +725,10 @@ export default function OverviewDashboard({
           loadingOutboundCalls={loadingOutboundCalls}
           outboundCallsPeriod={outboundCallsPeriod}
           onOutboundCallsPeriodChange={handleOutboundCallsPeriodChange}
+          whatsappLeads={whatsappLeads}
+          loadingWhatsappLeads={loadingWhatsappLeads}
+          whatsappPeriod={whatsappPeriod}
+          onWhatsappPeriodChange={handleWhatsappPeriodChange}
           voiceData={voiceData}
           voiceCostSummary={voiceCostSummary}
           loadingVoiceSummary={loadingVoiceSummary}

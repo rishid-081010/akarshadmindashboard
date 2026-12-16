@@ -22,6 +22,7 @@ const OmniSearch = lazy(() => import('./components/OmniSearch'));
 const WorkflowsDirectory = lazy(() => import('./components/WorkflowsDirectory'));
 const SourcesDirectory = lazy(() => import('./components/SourcesDirectory'));
 const VoiceAgent = lazy(() => import('./components/VoiceAgent'));
+const WhatsAppAgent = lazy(() => import('./components/WhatsAppAgent'));
 const AIAgent = lazy(() => import('./components/AIAgent'));
 const AccountSettings = lazy(() => import('./components/AccountSettings'));
 const RolesManagement = lazy(() => import('./components/RolesManagement'));
@@ -97,6 +98,7 @@ export function getRouteInfo() {
   if (target === 'datalibrary' || target === 'sources') return { tab: 'leads', id: listingId, autoOpenLibrary: true, query: queryObj };
   if (target === 'datacleaning' || target === 'leads') return { tab: 'leads', id: listingId, query: queryObj };
   if (target === 'voiceagent' || target === 'voice') return { tab: 'voice', id: listingId, query: queryObj };
+  if (target === 'whatsapp' || target === 'whatsapp-agent') return { tab: 'whatsapp', id: listingId, query: queryObj };
   if (target === 'agent' || target === 'ai-agent') return { tab: 'agent', id: listingId, query: queryObj };
   if (target === 'owners') return { tab: 'owners', id: listingId, query: queryObj };
   if (target === 'buildings') return { tab: 'buildings', id: listingId, query: queryObj };
@@ -380,11 +382,13 @@ export default function App() {
   };
 
   const handleSelectListing = (listing) => {
+    const listingId = typeof listing === 'string' ? listing : listing?.id;
+    if (!listingId) return;
     try {
-      localStorage.setItem('asquared_selected_listing_id', listing.id);
+      localStorage.setItem('asquared_selected_listing_id', listingId);
     } catch (e) {}
-    setSelectedListingId(listing.id);
-    setActiveTab(`detail?id=${listing.id}`);
+    setSelectedListingId(listingId);
+    setActiveTab(`detail?id=${listingId}`);
   };
 
   // If user is not authenticated, display luxury login screen
@@ -447,9 +451,7 @@ export default function App() {
           {/* Main Architectural Container: Frosted Glass Pavilion */}
           <main 
             ref={mainScrollRef}
-            className={`flex-1 rounded-2xl p-4 lg:p-6 pr-16 lg:pr-16 relative flex flex-col min-h-0 backdrop-blur-2xl border border-white/15 shadow-2xl ${
-              activeTab === 'overview' ? 'overflow-y-auto [&::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none]' : 'overflow-hidden'
-            }`}
+            className="flex-1 rounded-2xl p-4 lg:p-6 pr-16 lg:pr-16 relative flex flex-col min-h-0 backdrop-blur-2xl border border-white/15 shadow-2xl overflow-y-auto [&::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none]"
             style={{
               background: 'rgba(12, 24, 41, 0.48)',
               boxShadow: '0 30px 60px -15px rgba(0, 0, 0, 0.85), inset 0 1px 1px 0 rgba(255, 255, 255, 0.25)'
@@ -491,6 +493,8 @@ export default function App() {
               )}
 
               {activeTab === 'voice' && isAllowed('voice') && <VoiceAgent />}
+
+              {activeTab === 'whatsapp' && isAllowed('whatsapp') && <WhatsAppAgent />}
 
               {activeTab === 'agent' && isAllowed('agent') && <AIAgent setActiveTab={setActiveTab} />}
 

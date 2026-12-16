@@ -2,27 +2,7 @@ import React, { useRef, useEffect } from 'react';
 import { ChevronUp, ChevronDown } from 'lucide-react';
 
 function findScrollTarget(rootEl) {
-  if (!rootEl) return null;
-  if (rootEl.scrollHeight > rootEl.clientHeight + 2) {
-    const style = window.getComputedStyle(rootEl);
-    if (style.overflowY === 'auto' || style.overflowY === 'scroll') {
-      return rootEl;
-    }
-  }
-  const candidates = rootEl.querySelectorAll('*');
-  let best = null;
-  let bestRange = 0;
-  for (const el of candidates) {
-    const range = el.scrollHeight - el.clientHeight;
-    if (range > 8) {
-      const style = window.getComputedStyle(el);
-      if ((style.overflowY === 'auto' || style.overflowY === 'scroll') && range > bestRange) {
-        best = el;
-        bestRange = range;
-      }
-    }
-  }
-  return best || rootEl;
+  return rootEl || null;
 }
 
 export default function FloatingScrollControls({ containerRef }) {

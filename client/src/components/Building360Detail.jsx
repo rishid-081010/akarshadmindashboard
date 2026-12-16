@@ -805,7 +805,7 @@ export default function Building360Detail({
             <p className="text-xs text-slate-400 mt-1">Try adjusting your search query or filters.</p>
           </div>
         ) : viewMode === 'table' ? (
-          <div className="overflow-x-auto flex-1 custom-scrollbar">
+          <div className="overflow-x-auto flex-1 min-h-[360px] custom-scrollbar">
             <table className="w-full min-w-[880px] table-fixed text-left border-collapse">
               <thead className="sticky top-0 z-20 bg-[#071322] backdrop-blur-md shadow-md shadow-black/30">
                 <tr className="border-b border-[#233549] bg-[#071322] text-[11.5px] uppercase font-sans tabular-nums text-slate-400 tracking-wider">

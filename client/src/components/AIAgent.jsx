@@ -390,11 +390,11 @@ function FormattedMessage({ content }) {
     }
 
     // Headings
-    if (line.startsWith('### ')) {
+    if (line.startsWith('#### ') || line.startsWith('### ')) {
       flushList();
       elements.push(
         <h4 key={elKey++} className="text-sm font-bold text-white tracking-wide mt-3 mb-1.5 pb-1 border-b border-[#1b2b3d]">
-          {renderInline(line.replace(/^###\s+/, ''))}
+          {renderInline(line.replace(/^#{3,4}\s+/, ''))}
         </h4>
       );
       continue;
@@ -475,7 +475,20 @@ export default function AIAgent({ setActiveTab }) {
 
   useEffect(() => {
     scrollToBottom();
+    try {
+      localStorage.setItem('asquared_ai_agent_messages_v1', JSON.stringify(messages.slice(-50)));
+    } catch {}
   }, [messages, loading]);
+
+  useEffect(() => {
+    try {
+      const pending = localStorage.getItem('asquared_ai_agent_pending_prompt');
+      if (pending && pending.trim()) {
+        localStorage.removeItem('asquared_ai_agent_pending_prompt');
+        handleSend(pending);
+      }
+    } catch {}
+  }, []);
 
   const handleSend = async (textToSend) => {
     const query = (textToSend || input).trim();

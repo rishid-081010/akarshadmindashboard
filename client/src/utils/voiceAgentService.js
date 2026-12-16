@@ -396,10 +396,26 @@ export async function fetchVoiceOverview(filterParams) {
       })()
     ]);
 
-    const metrics = metricsRes.ok ? await metricsRes.json() : {};
+    let metrics = metricsRes.ok ? await metricsRes.json() : null;
     const rawSummaries = agentsRes.ok ? await agentsRes.json() : [];
     const hourlyBreakdown = hourlyRes.ok ? await hourlyRes.json() : [];
     const sampleCalls = recentCallsRes.ok ? await recentCallsRes.json() : [];
+
+    if (!metrics && Array.isArray(rawSummaries) && rawSummaries.length > 0) {
+      const sumCalls = rawSummaries.reduce((s, r) => s + (Number(r.total_calls) || 0), 0);
+      const sumAns = rawSummaries.reduce((s, r) => s + (Number(r.answered_calls) || 0), 0);
+      const sumDrop = rawSummaries.reduce((s, r) => s + (Number(r.dropped_calls) || 0), 0);
+      const sumQual = rawSummaries.reduce((s, r) => s + (Number(r.qualified_leads) || 0), 0);
+      const sumDur = rawSummaries.reduce((s, r) => s + (Number(r.avg_duration_seconds) || 0) * (Number(r.answered_calls) || 0), 0);
+      metrics = {
+        total_calls: sumCalls,
+        answered_calls: sumAns,
+        dropped_calls: sumDrop,
+        qualified_leads: sumQual,
+        avg_duration_seconds: sumAns > 0 ? Math.round(sumDur / sumAns) : 0,
+      };
+    }
+    metrics = metrics || {};
 
     const agentSummaryMap = {};
     (rawSummaries || []).forEach(s => {

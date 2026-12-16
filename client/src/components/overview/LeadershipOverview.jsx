@@ -1,5 +1,5 @@
-import React, { useState } from 'react';
-import { ShieldAlert, ArrowUpRight, Search, Sparkles, ChevronDown } from 'lucide-react';
+import React, { useState, useRef } from 'react';
+import { ShieldAlert, ArrowUpRight, Search, Sparkles, ChevronDown, Paperclip } from 'lucide-react';
 import InboundLeadsChart from './InboundLeadsChart';
 import {
   BITRIX_PROPERTY_LISTINGS_URL,
@@ -65,8 +65,59 @@ export default function LeadershipOverview({
   loadingOutboundCalls,
   outboundCallsPeriod,
   onOutboundCallsPeriodChange,
+  whatsappLeads,
+  loadingWhatsappLeads,
+  whatsappPeriod,
+  onWhatsappPeriodChange,
 }) {
   const [ticketsExpanded, setTicketsExpanded] = useState(false);
+  const [aiQuickInput, setAiQuickInput] = useState('');
+  const [searchQuickInput, setSearchQuickInput] = useState('');
+  const [aiAttachedFile, setAiAttachedFile] = useState(null);
+  const aiFileRef = useRef(null);
+
+  const handleSearchQuickSubmit = (e) => {
+    if (e) e.preventDefault();
+    const q = searchQuickInput.trim();
+    if (q) {
+      window.location.hash = `#search?q=${encodeURIComponent(q)}`;
+    }
+    setSearchQuickInput('');
+    onNavigate && onNavigate('search');
+  };
+
+  const handleAiQuickSubmit = async (e) => {
+    if (e) e.preventDefault();
+    const trimmed = aiQuickInput.trim();
+    if (!trimmed && !aiAttachedFile) {
+      onNavigate && onNavigate('agent');
+      return;
+    }
+    let fullPrompt = trimmed;
+    if (aiAttachedFile) {
+      fullPrompt = `${trimmed ? `${trimmed}\n\n` : ''}[Attached file: ${aiAttachedFile.name}]${
+        aiAttachedFile.preview ? `\n\`\`\`\n${aiAttachedFile.preview}\n\`\`\`` : ''
+      }`;
+    }
+    try {
+      localStorage.setItem('asquared_ai_agent_pending_prompt', fullPrompt);
+    } catch {}
+    setAiQuickInput('');
+    setAiAttachedFile(null);
+    onNavigate && onNavigate('agent');
+  };
+
+  const handleAiFileChange = (e) => {
+    const file = e.target.files?.[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = () => {
+      const text = typeof reader.result === 'string' ? reader.result.slice(0, 2000) : '';
+      setAiAttachedFile({ name: file.name, preview: text });
+    };
+    reader.readAsText(file);
+    e.target.value = '';
+  };
   // Build top 4 KPI slots: dedicated executive cards for SuperAdmin, role-gated ops cards for Admin
   const kpiCards = [];
 
@@ -410,21 +461,47 @@ export default function LeadershipOverview({
                       <ArrowUpRight className="w-3.5 h-3.5" />
                     </button>
                   </div>
-                  <div
-                    onClick={() => onNavigate && onNavigate('agent')}
-                    role="button"
-                    tabIndex={0}
-                    onKeyDown={(e) => {
-                      if (e.key === 'Enter' || e.key === ' ') {
-                        e.preventDefault();
-                        onNavigate && onNavigate('agent');
-                      }
-                    }}
-                    className="w-full bg-[#06111e]/80 hover:bg-[#0c1a2e] border border-white/15 hover:border-[#b7a990]/50 rounded-xl px-4 py-3 text-sm text-slate-400 flex items-center justify-between cursor-pointer transition-all"
+                  <form
+                    onSubmit={handleAiQuickSubmit}
+                    className="w-full bg-[#06111e]/80 focus-within:bg-[#0c1a2e] border border-white/15 focus-within:border-[#b7a990]/50 rounded-xl px-3 py-2 text-sm text-white flex items-center gap-2 transition-all"
                   >
-                    <span className="truncate">Ask AI anything about owners, calls, listings...</span>
-                    <ArrowUpRight className="w-4 h-4 text-[#b7a990] shrink-0" />
-                  </div>
+                    <input
+                      ref={aiFileRef}
+                      type="file"
+                      className="hidden"
+                      onChange={handleAiFileChange}
+                    />
+                    <button
+                      type="button"
+                      onClick={() => aiFileRef.current?.click()}
+                      title={aiAttachedFile ? `Attached: ${aiAttachedFile.name}` : 'Attach file'}
+                      className={`p-1 rounded-lg transition-colors cursor-pointer shrink-0 ${
+                        aiAttachedFile
+                          ? 'text-emerald-400 bg-emerald-500/15'
+                          : 'text-slate-400 hover:text-white hover:bg-white/10'
+                      }`}
+                    >
+                      <Paperclip className="w-3.5 h-3.5" />
+                    </button>
+                    <input
+                      type="text"
+                      value={aiQuickInput}
+                      onChange={(e) => setAiQuickInput(e.target.value)}
+                      placeholder={
+                        aiAttachedFile
+                          ? `Attached ${aiAttachedFile.name} — ask AI...`
+                          : 'Ask AI anything about owners, calls, listings...'
+                      }
+                      className="flex-1 min-w-0 bg-transparent text-sm text-white placeholder-slate-400 focus:outline-none"
+                    />
+                    <button
+                      type="submit"
+                      title="Send to AI Agent"
+                      className="p-1 rounded-lg text-[#b7a990] hover:text-white hover:bg-white/10 transition-colors cursor-pointer shrink-0"
+                    >
+                      <ArrowUpRight className="w-4 h-4" />
+                    </button>
+                  </form>
                 </div>
               )}
 
@@ -444,28 +521,32 @@ export default function LeadershipOverview({
                       <ArrowUpRight className="w-3.5 h-3.5" />
                     </button>
                   </div>
-                  <div
-                    onClick={() => onNavigate && onNavigate('search')}
-                    role="button"
-                    tabIndex={0}
-                    onKeyDown={(e) => {
-                      if (e.key === 'Enter' || e.key === ' ') {
-                        e.preventDefault();
-                        onNavigate && onNavigate('search');
-                      }
-                    }}
-                    className="w-full bg-[#06111e]/80 hover:bg-[#0c1a2e] border border-white/15 hover:border-blue-400/50 rounded-xl px-4 py-3 text-sm text-slate-400 flex items-center justify-between cursor-pointer transition-all"
+                  <form
+                    onSubmit={handleSearchQuickSubmit}
+                    className="w-full bg-[#06111e]/80 focus-within:bg-[#0c1a2e] border border-white/15 focus-within:border-blue-400/50 rounded-xl px-3 py-2 text-sm text-white flex items-center gap-2 transition-all"
                   >
-                    <span className="truncate">Search owners, phones, buildings...</span>
-                    <ArrowUpRight className="w-4 h-4 text-blue-400 shrink-0" />
-                  </div>
+                    <input
+                      type="text"
+                      value={searchQuickInput}
+                      onChange={(e) => setSearchQuickInput(e.target.value)}
+                      placeholder="Search owners, phones, buildings..."
+                      className="flex-1 min-w-0 bg-transparent text-sm text-white placeholder-slate-400 focus:outline-none"
+                    />
+                    <button
+                      type="submit"
+                      title="Search"
+                      className="p-1 rounded-lg text-blue-400 hover:text-white hover:bg-white/10 transition-colors cursor-pointer shrink-0"
+                    >
+                      <ArrowUpRight className="w-4 h-4" />
+                    </button>
+                  </form>
                 </div>
               )}
             </div>
           )}
 
           <InboundLeadsChart
-            title="Outbound Leads"
+            title="Outbound Leads (AI Voice Calling)"
             data={outboundLeads}
             loading={loadingOutboundLeads}
             period={outboundPeriod}
@@ -475,28 +556,142 @@ export default function LeadershipOverview({
         </div>
       </div>
 
-      {/* Sub-Page KPIs & Direct Navigation (3-Column Balanced Grid, Zero Truncation) */}
+      {/* Asymmetric Bento: Compact Sub-Page KPIs (Left) + WhatsApp Leads Pie Chart (Right) */}
       {(can('transactions') || can('leads') || can('owners') || can('buildings') || can('workflows') || can('voice')) && (
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-          {isSuperAdmin && can('transactions') && (
-            <KpiStatCard
-              label="DLD Transactions"
-              description="Dubai Land Department market & historical sales analytics."
-              href={TRANSACTIONAL_DASHBOARD_URL}
-            />
-          )}
+        <div className="grid grid-cols-1 xl:grid-cols-12 gap-5 items-start">
+          <div className="xl:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-4 content-start">
+            {isSuperAdmin && can('transactions') && (
+              <KpiStatCard
+                label="DLD Transactions"
+                description="Dubai Land Department market & historical sales analytics."
+                href={TRANSACTIONAL_DASHBOARD_URL}
+              />
+            )}
 
-          {can('leads') && (
-            <KpiStatCard
-              label="Data Cleaning (This Week)"
-              metrics={[
-                { label: 'Files Cleaned', value: Number(cleaningSummary?.totalFilesCleaned || 0).toLocaleString(), tone: 'default' },
-                { label: 'Clean Leads', value: Number(cleaningSummary?.totalCleanLeads || 0).toLocaleString(), tone: 'emerald' },
+            {can('leads') && (
+              <KpiStatCard
+                label="Data Cleaning (This Week)"
+                metrics={[
+                  { label: 'Files Cleaned', value: Number(cleaningSummary?.totalFilesCleaned || 0).toLocaleString(), tone: 'default' },
+                  { label: 'Clean Leads', value: Number(cleaningSummary?.totalCleanLeads || 0).toLocaleString(), tone: 'emerald' },
+                ]}
+                loading={loadingCleaning}
+                onClick={() => onNavigate && onNavigate('leads')}
+              />
+            )}
+
+            {can('buildings') && (
+              <KpiStatCard
+                label="Buildings"
+                metrics={[
+                  { label: 'Buildings', value: Number(portfolio?.buildingsCount || 0).toLocaleString(), tone: 'default' },
+                  { label: 'Properties', value: Number(portfolio?.verifiedPropertiesCount || 0).toLocaleString(), tone: 'emerald' },
+                ]}
+                loading={loadingPortfolio}
+                onClick={() => onNavigate && onNavigate('buildings')}
+              />
+            )}
+
+            {can('workflows') && (
+              <KpiStatCard
+                label="Workflows"
+                metrics={[
+                  { label: 'Active', value: Number(n8nData?.summary?.activeWorkflows || 0).toLocaleString(), tone: 'default' },
+                  { label: 'Runs Today', value: Number(n8nData?.summary?.totalExecutionsToday || 0).toLocaleString(), tone: 'emerald' },
+                ]}
+                loading={loadingN8n}
+                onClick={() => onNavigate && onNavigate('workflows')}
+              />
+            )}
+
+            {can('voice') && (
+              <KpiStatCard
+                label="Voice Agents (Today)"
+                className="sm:col-span-2"
+                metrics={(voiceData?.agents || []).slice(0, 4).map((ag, idx) => ({
+                  label: ag.name,
+                  value: Number(ag.rawCalls ?? ag.calls ?? 0).toLocaleString(),
+                  tone: idx % 2 === 1 ? 'emerald' : 'default',
+                }))}
+                onClick={() => onNavigate && onNavigate('voice')}
+              />
+            )}
+          </div>
+
+          <div className="xl:col-span-6 flex flex-col gap-5">
+            <InboundLeadsChart
+              title="WhatsApp Leads"
+              data={whatsappLeads}
+              loading={loadingWhatsappLeads}
+              period={whatsappPeriod}
+              onPeriodChange={onWhatsappPeriodChange}
+              periodOptions={[
+                { value: 'today', label: 'Today' },
+                { value: 'this_week', label: 'This Week' },
+                { value: 'this_month', label: 'This Month' },
+                { value: 'this_year', label: 'This Year' },
+                { value: 'overall', label: 'Overall' },
               ]}
-              loading={loadingCleaning}
-              onClick={() => onNavigate && onNavigate('leads')}
+              unitLabel="leads"
             />
-          )}
+
+            {showGovernanceCard && (
+              <div className="ds-card p-5 flex flex-col justify-between">
+                <div className="flex items-center justify-between gap-3 mb-3.5 pb-3 border-b border-[#1b2b3d]">
+                  <div className="flex items-center gap-2.5">
+                    <div className="p-2 rounded-xl bg-[#122238] border border-[#b7a990]/30 text-[#b7a990]">
+                      <ShieldAlert className="w-4 h-4" />
+                    </div>
+                    <h3 className="text-base font-bold text-white tracking-tight">
+                      Team &amp; Roles
+                    </h3>
+                  </div>
+                  {can('roles') && (
+                    <button
+                      type="button"
+                      onClick={() => onNavigate && onNavigate('roles')}
+                      className="ds-btn-secondary px-2.5 py-1.5 text-xs"
+                    >
+                      <span>Roles</span>
+                      <ArrowUpRight className="w-3.5 h-3.5" />
+                    </button>
+                  )}
+                </div>
+
+                <div className="grid grid-cols-3 gap-2.5">
+                  {[
+                    { label: 'SuperAdmin', val: teamSummary?.superadmins ?? 0 },
+                    { label: 'Admin', val: teamSummary?.admins ?? 0 },
+                    { label: 'Agents', val: teamSummary?.agents ?? 0 },
+                  ].map((r) => (
+                    <div key={r.label} className="p-3 ds-subcard text-center">
+                      <div className="text-[10px] font-bold uppercase tracking-wider text-slate-400">{r.label}</div>
+                      <div className="text-xl font-extrabold text-white tabular-nums mt-0.5">
+                        {loadingTeam ? '—' : r.val}
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )}
+          </div>
+        </div>
+      )}
+
+      {/* Bottom Split: Outbound Calls + Owners Data (Left) + Recent Listings (Right) */}
+      <div className="grid grid-cols-1 xl:grid-cols-12 gap-5 items-stretch">
+        {/* Left Column: Outbound Calls + Owners Data */}
+        <div className={`${can('listing') ? 'xl:col-span-5' : 'xl:col-span-12'} flex flex-col gap-5`}>
+
+          <InboundLeadsChart
+            title="Outbound Calls"
+            data={outboundCalls}
+            loading={loadingOutboundCalls}
+            period={outboundCallsPeriod}
+            onPeriodChange={onOutboundCallsPeriodChange}
+            compact
+            unitLabel="calls"
+          />
 
           {can('owners') && (
             <KpiStatCard
@@ -508,98 +703,6 @@ export default function LeadershipOverview({
               onClick={() => onNavigate && onNavigate('owners')}
             />
           )}
-
-          {can('buildings') && (
-            <KpiStatCard
-              label="Buildings"
-              metrics={[
-                { label: 'Buildings', value: Number(portfolio?.buildingsCount || 0).toLocaleString(), tone: 'default' },
-                { label: 'Properties', value: Number(portfolio?.verifiedPropertiesCount || 0).toLocaleString(), tone: 'emerald' },
-              ]}
-              loading={loadingPortfolio}
-              onClick={() => onNavigate && onNavigate('buildings')}
-            />
-          )}
-
-          {can('workflows') && (
-            <KpiStatCard
-              label="Workflows"
-              metrics={[
-                { label: 'Active', value: Number(n8nData?.summary?.activeWorkflows || 0).toLocaleString(), tone: 'default' },
-                { label: 'Runs Today', value: Number(n8nData?.summary?.totalExecutionsToday || 0).toLocaleString(), tone: 'emerald' },
-              ]}
-              loading={loadingN8n}
-              onClick={() => onNavigate && onNavigate('workflows')}
-            />
-          )}
-
-          {can('voice') && (
-            <KpiStatCard
-              label="Voice Agents (Today)"
-              metrics={(voiceData?.agents || []).slice(0, 4).map((ag, idx) => ({
-                label: ag.name,
-                value: Number(ag.rawCalls ?? ag.calls ?? 0).toLocaleString(),
-                tone: idx % 2 === 1 ? 'emerald' : 'default',
-              }))}
-              onClick={() => onNavigate && onNavigate('voice')}
-            />
-          )}
-        </div>
-      )}
-
-      {/* Bottom Split: Team & Roles + Outbound Calls (Left) + Recent Listings (Right) */}
-      <div className="grid grid-cols-1 xl:grid-cols-12 gap-5 items-stretch">
-        {/* Left Column: Compact Team & Roles + Smaller Outbound Calls */}
-        <div className={`${can('listing') ? 'xl:col-span-5' : 'xl:col-span-12'} flex flex-col gap-5`}>
-          {showGovernanceCard && (
-            <div className="ds-card p-5 flex flex-col justify-between">
-              <div className="flex items-center justify-between gap-3 mb-3.5 pb-3 border-b border-[#1b2b3d]">
-                <div className="flex items-center gap-2.5">
-                  <div className="p-2 rounded-xl bg-[#122238] border border-[#b7a990]/30 text-[#b7a990]">
-                    <ShieldAlert className="w-4 h-4" />
-                  </div>
-                  <h3 className="text-base font-bold text-white tracking-tight">
-                    Team &amp; Roles
-                  </h3>
-                </div>
-                {can('roles') && (
-                  <button
-                    type="button"
-                    onClick={() => onNavigate && onNavigate('roles')}
-                    className="ds-btn-secondary px-2.5 py-1.5 text-xs"
-                  >
-                    <span>Roles</span>
-                    <ArrowUpRight className="w-3.5 h-3.5" />
-                  </button>
-                )}
-              </div>
-
-              <div className="grid grid-cols-3 gap-2.5">
-                {[
-                  { label: 'SuperAdmin', val: teamSummary?.superadmins ?? 0 },
-                  { label: 'Admin', val: teamSummary?.admins ?? 0 },
-                  { label: 'Agents', val: teamSummary?.agents ?? 0 },
-                ].map((r) => (
-                  <div key={r.label} className="p-3 ds-subcard text-center">
-                    <div className="text-[10px] font-bold uppercase tracking-wider text-slate-400">{r.label}</div>
-                    <div className="text-xl font-extrabold text-white tabular-nums mt-0.5">
-                      {loadingTeam ? '—' : r.val}
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </div>
-          )}
-
-          <InboundLeadsChart
-            title="Outbound Calls"
-            data={outboundCalls}
-            loading={loadingOutboundCalls}
-            period={outboundCallsPeriod}
-            onPeriodChange={onOutboundCallsPeriodChange}
-            compact
-            unitLabel="calls"
-          />
         </div>
 
         {/* Right Half: Recent Listings (Top 10) */}
