@@ -636,10 +636,10 @@ export default function LeadershipOverview({
             />
 
             {showGovernanceCard && (
-              <div className="ds-card p-5 flex flex-col justify-between">
-                <div className="flex items-center justify-between gap-3 mb-3.5 pb-3 border-b border-[#1b2b3d]">
+              <div className="ds-card p-4 flex flex-col justify-between mt-auto">
+                <div className="flex items-center justify-between gap-3 mb-2.5 pb-2.5 border-b border-[#1b2b3d]">
                   <div className="flex items-center gap-2.5">
-                    <div className="p-2 rounded-xl bg-[#122238] border border-[#b7a990]/30 text-[#b7a990]">
+                    <div className="p-1.5 rounded-xl bg-[#122238] border border-[#b7a990]/30 text-[#b7a990]">
                       <ShieldAlert className="w-4 h-4" />
                     </div>
                     <h3 className="text-base font-bold text-white tracking-tight">
@@ -650,7 +650,7 @@ export default function LeadershipOverview({
                     <button
                       type="button"
                       onClick={() => onNavigate && onNavigate('roles')}
-                      className="ds-btn-secondary px-2.5 py-1.5 text-xs"
+                      className="ds-btn-secondary px-2.5 py-1 text-xs"
                     >
                       <span>Roles</span>
                       <ArrowUpRight className="w-3.5 h-3.5" />
@@ -664,7 +664,7 @@ export default function LeadershipOverview({
                     { label: 'Admin', val: teamSummary?.admins ?? 0 },
                     { label: 'Agents', val: teamSummary?.agents ?? 0 },
                   ].map((r) => (
-                    <div key={r.label} className="p-3 ds-subcard text-center">
+                    <div key={r.label} className="p-2.5 ds-subcard text-center">
                       <div className="text-[10px] font-bold uppercase tracking-wider text-slate-400">{r.label}</div>
                       <div className="text-xl font-extrabold text-white tabular-nums mt-0.5">
                         {loadingTeam ? '—' : r.val}
