@@ -607,7 +607,7 @@ export default function LeadershipOverview({
             {can('voice') && (
               <KpiStatCard
                 label="Voice Agents (Today)"
-                className="sm:col-span-2"
+                className="sm:col-span-2 min-h-[220px]"
                 metrics={(voiceData?.agents || []).slice(0, 4).map((ag, idx) => ({
                   label: ag.name,
                   value: Number(ag.rawCalls ?? ag.calls ?? 0).toLocaleString(),
