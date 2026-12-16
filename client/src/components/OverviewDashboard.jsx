@@ -28,6 +28,7 @@ import {
   fetchBitrixOutboundLeadsSummary,
   fetchBitrixOutboundCallsSummary,
 } from '../utils/overviewRoleService';
+import { fetchWhatsAppOverviewSummary } from '../utils/whatsappAgentService';
 import { TICKETS_UPDATED_EVENT } from '../utils/ticketService';
 import AgentWorkbench from './overview/AgentWorkbench';
 import LeadershipOverview from './overview/LeadershipOverview';
@@ -196,6 +197,15 @@ export default function OverviewDashboard({
   const [outboundCallsPeriod, setOutboundCallsPeriod] = useState('overall');
   const [loadingOutboundCalls, setLoadingOutboundCalls] = useState(false);
   const outboundCallsReqIdRef = useRef(0);
+
+  const [whatsappLeads, setWhatsappLeads] = useState({
+    period: 'overall',
+    totalInbound: 0,
+    channels: [],
+  });
+  const [whatsappPeriod, setWhatsappPeriod] = useState('overall');
+  const [loadingWhatsappLeads, setLoadingWhatsappLeads] = useState(false);
+  const whatsappReqIdRef = useRef(0);
 
   const [voiceData, setVoiceData] = useState(
     () =>
@@ -367,10 +377,25 @@ export default function OverviewDashboard({
             }),
           false
         );
+
+        const waReqId = ++whatsappReqIdRef.current;
+        setLoadingWhatsappLeads(true);
+        pushTask(
+          14,
+          fetchWhatsAppOverviewSummary(whatsappPeriod)
+            .then((res) => {
+              if (isCurrent() && waReqId === whatsappReqIdRef.current && res) setWhatsappLeads(res);
+            })
+            .finally(() => {
+              if (isCurrent() && waReqId === whatsappReqIdRef.current) setLoadingWhatsappLeads(false);
+            }),
+          false
+        );
       } else {
         setLoadingInboundLeads(false);
         setLoadingOutboundLeads(false);
         setLoadingOutboundCalls(false);
+        setLoadingWhatsappLeads(false);
       }
 
       if (shouldFetchPortfolio) {
@@ -767,6 +792,20 @@ export default function OverviewDashboard({
     }
   };
 
+  const handleWhatsappPeriodChange = async (nextPeriod) => {
+    setWhatsappPeriod(nextPeriod);
+    const reqId = ++whatsappReqIdRef.current;
+    setLoadingWhatsappLeads(true);
+    try {
+      const res = await fetchWhatsAppOverviewSummary(nextPeriod);
+      if (reqId === whatsappReqIdRef.current && res) {
+        setWhatsappLeads(res);
+      }
+    } finally {
+      if (reqId === whatsappReqIdRef.current) setLoadingWhatsappLeads(false);
+    }
+  };
+
   const safeNavigate = (tab) => {
     if (onNavigate && tab) onNavigate(tab);
   };
@@ -887,6 +926,10 @@ export default function OverviewDashboard({
           loadingOutboundCalls={loadingOutboundCalls}
           outboundCallsPeriod={outboundCallsPeriod}
           onOutboundCallsPeriodChange={handleOutboundCallsPeriodChange}
+          whatsappLeads={whatsappLeads}
+          loadingWhatsappLeads={loadingWhatsappLeads}
+          whatsappPeriod={whatsappPeriod}
+          onWhatsappPeriodChange={handleWhatsappPeriodChange}
           voiceData={voiceData}
           voiceCostSummary={voiceCostSummary}
           loadingVoiceSummary={loadingVoiceSummary}

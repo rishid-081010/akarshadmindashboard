@@ -15,6 +15,7 @@ export default function InboundLeadsChart({
   loading = false,
   period = 'overall',
   onPeriodChange,
+  periodOptions = PERIOD_OPTIONS,
   compact = false,
   unitLabel = 'leads',
   className = '',
@@ -150,7 +151,7 @@ export default function InboundLeadsChart({
           onChange={(val) => onPeriodChange && onPeriodChange(val)}
           menuAlign="right"
           className={compact ? 'min-w-[110px]' : 'min-w-[122px]'}
-          options={PERIOD_OPTIONS}
+          options={periodOptions}
         />
       </div>
 
@@ -187,7 +188,7 @@ export default function InboundLeadsChart({
               </button>
             )}
 
-            <div className={`relative ${compact ? 'w-44 h-44 sm:w-48 sm:h-48' : 'w-52 h-52 sm:w-56 sm:h-56 xl:w-60 xl:h-60'} shrink-0 flex items-center justify-center`}>
+            <div className={`relative ${compact ? 'w-60 h-60 sm:w-64 sm:h-64' : 'w-52 h-52 sm:w-56 sm:h-56 xl:w-60 xl:h-60'} shrink-0 flex items-center justify-center`}>
               {selectedChannel ? (
                 <>
                   <svg viewBox="0 0 280 280" className="w-full h-full">
@@ -305,7 +306,7 @@ export default function InboundLeadsChart({
           </div>
 
           {/* Right: Stacked Channel List */}
-          <div className="flex-1 w-full flex flex-col gap-1.5 min-w-0">
+          <div className={`flex-1 w-full flex flex-col ${compact ? 'gap-2.5' : 'gap-1.5'} min-w-0`}>
             {channels.map((ch) => {
               const pct = totalInbound > 0 ? ((ch.count / totalInbound) * 100).toFixed(1) : '0.0';
               const isSelected = selectedKey === ch.key;
@@ -317,7 +318,7 @@ export default function InboundLeadsChart({
                   onMouseEnter={() => setHoveredKey(ch.key)}
                   onMouseLeave={() => setHoveredKey(null)}
                   onClick={() => handleTogglePortal(ch.key)}
-                  className={`w-full rounded-lg ${compact ? 'px-2.5 py-1.5' : 'px-3 py-2'} flex items-center justify-between gap-2 border transition-colors cursor-pointer text-left ${
+                  className={`w-full rounded-lg ${compact ? 'px-2 py-1 text-[11px]' : 'px-3 py-2'} flex items-center justify-between gap-2 border transition-colors cursor-pointer text-left ${
                     isSelected
                       ? 'bg-white/[0.11] border-[#b7a990]/50'
                       : isHovered

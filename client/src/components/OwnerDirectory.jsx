@@ -761,7 +761,7 @@ export default function OwnerDirectory({ globalAgentId = '6', globalAgentName = 
   }
 
   return (
-    <div className="w-full flex flex-col h-full animate-fade-in relative text-white/80 overflow-y-auto custom-scrollbar pr-1">
+    <div className="w-full flex flex-col min-h-full animate-fade-in relative text-white/80 pr-1">
       {/* Page Header */}
       <div className="flex items-center justify-between mb-4">
         <div>

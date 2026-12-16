@@ -98,6 +98,13 @@ export const FEATURE_SECTIONS = [
         tab: 'voice'
       },
       {
+        key: 'whatsapp',
+        label: 'WhatsApp Agent',
+        description: 'WhatsApp lead qualification metrics and read-only conversations.',
+        iconName: 'MessageSquare',
+        tab: 'whatsapp'
+      },
+      {
         key: 'agent',
         label: 'AI Agent Copilot',
         description: 'Interactive natural-language market intelligence assistant.',
@@ -158,6 +165,7 @@ export const DEFAULT_FEATURE_ACCESS = {
     leads: true,
     listing: true,
     voice: true,
+    whatsapp: true,
     agent: true,
     activity: true,
     tickets: true,
@@ -174,6 +182,7 @@ export const DEFAULT_FEATURE_ACCESS = {
     leads: false,
     listing: true,
     voice: false,
+    whatsapp: false,
     agent: true,
     activity: true,
     tickets: true,

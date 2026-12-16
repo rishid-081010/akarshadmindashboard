@@ -403,7 +403,7 @@ export default function Buildings() {
   }
 
   return (
-    <div className="w-full flex flex-col h-full animate-fade-in text-white/90 relative">
+    <div className="w-full flex flex-col min-h-full animate-fade-in text-white/90 relative">
       {/* ── Top Header Bar ─────────────────────────────────────────── */}
       <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-4 flex-shrink-0">
         <div>
