@@ -7,6 +7,7 @@ import {
 } from 'lucide-react';
 import axios from 'axios';
 import Owner360Detail from './Owner360Detail';
+import FullScreenLoader from './FullScreenLoader';
 import SearchableCombobox from './SearchableCombobox';
 import SmoothSelect from './SmoothSelect';
 import ownerFiltersMetadata from '../data/ownerFiltersMetadata.json';
@@ -762,6 +763,7 @@ export default function OwnerDirectory({ globalAgentId = '6', globalAgentName = 
 
   return (
     <div className="w-full flex flex-col min-h-full animate-fade-in relative text-white/80 pr-1">
+      <FullScreenLoader loading={loading} label="Loading Owners Data..." cacheKey="owners" initialOnly={true} />
       {/* Page Header */}
       <div className="flex items-center justify-between mb-4">
         <div>

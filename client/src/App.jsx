@@ -11,6 +11,7 @@ import { featureAccessService, FEATURE_ACCESS_EVENT } from './utils/featureAcces
 import RaiseTicketModal from './components/RaiseTicketModal';
 import { ticketService, TICKETS_UPDATED_EVENT } from './utils/ticketService';
 import { clearSbCache } from './utils/supabaseClient';
+import FullScreenLoader from './components/FullScreenLoader';
 
 // Lazy-loaded routes for sub-400kB initial bundle and instant page startup
 const Dashboard = lazy(() => import('./components/Dashboard'));
@@ -30,15 +31,7 @@ const RolesManagement = lazy(() => import('./components/RolesManagement'));
 const SupportTickets = lazy(() => import('./components/SupportTickets'));
 
 function TabLoadingSkeleton() {
-  return (
-    <div className="flex flex-col items-center justify-center h-full min-h-[360px] w-full p-8 text-center animate-fade-in">
-      <div className="w-12 h-12 rounded-2xl bg-blue-500/10 border border-blue-500/25 flex items-center justify-center text-blue-400 mb-4 shadow-xl shadow-blue-500/10">
-        <Loader2 className="w-6 h-6 animate-spin text-blue-400" />
-      </div>
-      <div className="h-3.5 w-36 bg-white/10 rounded-full animate-pulse mb-2.5" />
-      <div className="h-2.5 w-24 bg-white/5 rounded-full animate-pulse" />
-    </div>
-  );
+  return <FullScreenLoader loading={true} label="Loading page..." cacheKey="route_chunk" />;
 }
 
 export const ROUTE_MAP = {

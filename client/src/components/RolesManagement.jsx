@@ -8,6 +8,7 @@ import {
   FileSpreadsheet, LifeBuoy
 } from 'lucide-react';
 import { authService } from '../utils/authService';
+import FullScreenLoader from './FullScreenLoader';
 import { 
   featureAccessService, 
   FEATURE_SECTIONS, 
@@ -446,6 +447,7 @@ export default function RolesManagement({ currentUser }) {
 
   return (
     <div className="w-full flex flex-col h-full min-h-0 animate-fade-in text-white/90 overflow-y-auto custom-scrollbar pr-1 -mr-1">
+      <FullScreenLoader loading={loading} label="Loading Roles..." cacheKey="roles" initialOnly={true} />
       {/* Top Header */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-5">
         <div>

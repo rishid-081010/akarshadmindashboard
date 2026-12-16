@@ -5,6 +5,7 @@ import {
   UserCheck, MessageSquare, X, FileText, AlertCircle
 } from 'lucide-react';
 import SmoothSelect from './SmoothSelect';
+import FullScreenLoader from './FullScreenLoader';
 import {
   TICKET_CATEGORIES,
   TICKET_PRIORITIES,
@@ -390,6 +391,7 @@ export default function SupportTickets({
 
   return (
     <div className="w-full h-full flex flex-col animate-fade-in text-white/85 min-h-0">
+      <FullScreenLoader loading={loading} label="Loading Support Tickets..." cacheKey="tickets" initialOnly={true} />
       {/* Header */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-5 shrink-0">
         <h1 className="ds-page-title">

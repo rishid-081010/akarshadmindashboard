@@ -3,6 +3,7 @@ import JSZip from 'jszip';
 import { saveAs } from 'file-saver';
 import { RefreshCw, AlertTriangle, ArrowLeft } from 'lucide-react';
 import Toast from './Toast';
+import FullScreenLoader from './FullScreenLoader';
 import ListingHeader from './listing-detail/ListingHeader';
 import PhotoStudio from './listing-detail/PhotoStudio';
 import CopyStudio from './listing-detail/CopyStudio';
@@ -602,12 +603,7 @@ export default function ListingDetail({ listingId, onBack }) {
 
   // Loading state
   if (loading) {
-    return (
-      <div className="max-w-7xl mx-auto py-16 px-4 text-center">
-        <RefreshCw className="w-8 h-8 text-blue-400 animate-spin mx-auto mb-3" />
-        <p className="text-white/60 text-sm font-sans">Loading property listing details...</p>
-      </div>
-    );
+    return <FullScreenLoader loading={true} label="Loading Listing..." cacheKey="listing_detail" />;
   }
 
   // Error state

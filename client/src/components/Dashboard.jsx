@@ -6,6 +6,7 @@ import {
 } from 'lucide-react';
 import axios from 'axios';
 import Toast from './Toast';
+import FullScreenLoader from './FullScreenLoader';
 import { sbFetch } from '../utils/supabaseClient';
 
 export default function Dashboard({ onNewListingClick, onSelectListing }) {
@@ -196,6 +197,7 @@ export default function Dashboard({ onNewListingClick, onSelectListing }) {
 
   return (
     <div className="w-full space-y-6">
+      <FullScreenLoader loading={loading} label="Loading Listing Studio..." cacheKey="listing" initialOnly={true} />
       {/* Toast Notification */}
       {toast.msg && (
         <Toast

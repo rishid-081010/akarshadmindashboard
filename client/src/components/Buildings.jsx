@@ -7,6 +7,7 @@ import {
 import axios from 'axios';
 import Owner360Detail from './Owner360Detail';
 import Building360Detail from './Building360Detail';
+import FullScreenLoader from './FullScreenLoader';
 import SearchableCombobox from './SearchableCombobox';
 import SmoothSelect from './SmoothSelect';
 import { authService } from '../utils/authService';
@@ -404,6 +405,7 @@ export default function Buildings() {
 
   return (
     <div className="w-full flex flex-col min-h-full animate-fade-in text-white/90 relative">
+      <FullScreenLoader loading={loading} label="Loading Buildings..." cacheKey="buildings" initialOnly={true} />
       {/* ── Top Header Bar ─────────────────────────────────────────── */}
       <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-4 flex-shrink-0">
         <div>

@@ -9,6 +9,7 @@ import {
 import axios from 'axios';
 import initialTelemetry from '../../public/n8n_telemetry.json';
 import SmoothSelect from './SmoothSelect';
+import FullScreenLoader from './FullScreenLoader';
 
 export default function WorkflowsDirectory() {
   const [data, setData] = useState(initialTelemetry || null);
@@ -400,6 +401,7 @@ export default function WorkflowsDirectory() {
 
   return (
     <div className="w-full flex flex-col h-full animate-fade-in text-white/90 gap-3.5 overflow-y-auto custom-scrollbar select-text pr-1 -mr-1">
+      <FullScreenLoader loading={loading} label="Loading Workflows..." cacheKey="workflows" initialOnly={true} />
       
       {/* ── 1. Top Header Bar ──────────────────────────────────────────────────────── */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 shrink-0 pt-1">

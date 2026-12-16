@@ -5,6 +5,7 @@ import {
   Headphones, Radio, PhoneCall
 } from 'lucide-react';
 import VoiceDateFilter from './VoiceDateFilter';
+import FullScreenLoader from './FullScreenLoader';
 import VoiceAgent360 from './VoiceAgent360';
 import CallDirectory from './CallDirectory';
 import {
@@ -232,6 +233,7 @@ export default function VoiceAgent() {
     <div
       className="w-full flex flex-col h-full animate-fade-in text-white/80 overflow-y-auto [&::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none] pr-1 -mr-1 select-text relative"
     >
+      <FullScreenLoader loading={loading} label="Loading Voice Agent..." cacheKey="voice" initialOnly={true} />
       {/* ─── Header Bar ────────────────────────────────────────────── */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between mb-6 gap-4 shrink-0">
         <h1 className="ds-page-title">Voice Agent Centre</h1>

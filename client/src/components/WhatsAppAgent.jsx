@@ -1,4 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
+import FullScreenLoader from './FullScreenLoader';
 import {
   Search,
   RefreshCw,
@@ -170,6 +171,7 @@ export default function WhatsAppAgent() {
 
   return (
     <div className="w-full min-h-full flex flex-col gap-5 text-white font-sans pr-1">
+      <FullScreenLoader loading={loading} label="Loading WhatsApp Agent..." cacheKey="whatsapp" />
       {/* Header */}
       <div className="flex items-center justify-between gap-4 pt-1 shrink-0">
         <h1 className="ds-page-title">WhatsApp Agent</h1>
